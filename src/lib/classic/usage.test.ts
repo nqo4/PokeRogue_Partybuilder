@@ -217,6 +217,12 @@ describe("player's category choice", () => {
     expect([spa.play, spa.offenseStat, spa.hybrid]).toEqual(["spa", "spa", false]);
     expect(spa.usage.category.reasons[0].text).toBe("특수형 직접 선택");
   });
+  it("natures follow the choice: a hybrid lowers a defense, not an attack stat", () => {
+    const down = (c: Candidate) => c.nature?.why.split(" ")[1];
+    expect(down(build("망나뇽", "spa"))).toBe("공격↓");
+    expect(down(build("망나뇽", "atk"))).toBe("특공↓");
+    expect(["방어↓", "특방↓"]).toContain(down(build("망나뇽", "hybrid")));
+  });
   it("forced forms and choices outside the options keep the decision", () => {
     expect(cand("대검귀").playOptions).toEqual(["atk"]);
     expect(build("대검귀", "spa").offenseStat).toBe("atk");

@@ -737,7 +737,7 @@ export class CandidateBuilder {
           r,
           {
             moveset: this.pickMoveset(r, types, st, activeAbilities, startList, listsFor(st), hybrid, skipCharge, form.stats),
-            nature: this.pickNature(owned.natures, st, r, bodyPressUser && build.focus === "defense"),
+            nature: this.pickNature(owned.natures, st, r, bodyPressUser && build.focus === "defense", hybrid ? form.stats : undefined),
             final: this.pickMoveset(r, types, st, activeAbilities, finalList, fullLists(st), hybrid, skipCharge, form.stats),
           },
         ];
@@ -772,9 +772,11 @@ export class CandidateBuilder {
     if (lockedEgg.length) notes.push(`알기술 미해금: ${lockedEgg.map((m) => m.name).join(", ")}`);
     quality += owned.ivTotal * w.ivPerPoint;
     quality += owned.luck * w.luckPerPoint;
-    const nature = primaryRole ? builds[primaryRole].nature : this.pickNature(owned.natures, offenseStat, null);
+    const nature = primaryRole
+      ? builds[primaryRole].nature
+      : this.pickNature(owned.natures, offenseStat, null, false, hybrid ? form.stats : undefined);
     if (nature) quality += w.goodNature;
-    else notes.push(`추천 성격(${offenseStat === "atk" ? "고집·명랑" : "조심·겁쟁이"}) 미해금`);
+    else notes.push(`추천 성격(${hybrid ? "성급·천진·촐랑·무사태평" : offenseStat === "atk" ? "고집·명랑" : "조심·겁쟁이"}) 미해금`);
 
     if (hybrid) notes.push("물리·특수 겸용 (두 분류 기술 모두 평가)");
     if (hybridNote) notes.push(hybridNote);
@@ -994,10 +996,20 @@ export class CandidateBuilder {
     role: Role | null,
     /** Defensive build whose attack is Body Press: raise defense */
     bodyPress = false,
+    /** Hybrid form's stats: it uses both attack stats, so lower the weaker defense instead */
+    hybridStats?: readonly number[],
   ): { index: number; name: string; why: string } | null {
     const bulkSide = bodyPress || role !== "specTank" ? "def" : "spd";
     const main = offenseStat === "atk" ? STAT_INDEX.atk : STAT_INDEX.spa;
-    const dump = offenseStat === "atk" ? STAT_INDEX.spa : STAT_INDEX.atk;
+    const offDump = offenseStat === "atk" ? STAT_INDEX.spa : STAT_INDEX.atk;
+    // Tanks keep their bulk, so a hybrid tank still lowers the unused-most attack stat
+    const defDumps =
+      hybridStats && !isTank(role)
+        ? hybridStats[STAT_INDEX.def] <= hybridStats[STAT_INDEX.spd]
+          ? [STAT_INDEX.def, STAT_INDEX.spd]
+          : [STAT_INDEX.spd, STAT_INDEX.def]
+        : [];
+    const dumps = [...defDumps, offDump];
     const bulk = STAT_INDEX[bulkSide];
     const order =
       isFast(role) || role === "support"
@@ -1006,19 +1018,24 @@ export class CandidateBuilder {
           ? [bulk, main, STAT_INDEX.spe]
           : [main, STAT_INDEX.spe];
     const label: Record<number, string> = {
+      [STAT_INDEX.atk]: "공격",
+      [STAT_INDEX.def]: "방어",
+      [STAT_INDEX.spa]: "특공",
+      [STAT_INDEX.spd]: "특방",
       [STAT_INDEX.spe]: "스피드",
-      [main]: offenseStat === "atk" ? "공격" : "특공",
-      [bulk]: bulkSide === "def" ? "방어" : "특방",
     };
-    for (const up of order) {
-      const n = natures.find((x) => {
-        const e = NATURE_EFFECT[x];
-        return e && e[0] === up && e[1] === dump;
-      });
-      if (n != null) {
-        const fallback = up === order[0] ? "" : ` (${label[order[0]]}↑ 성격 미해금)`;
-        const why = `${label[up]}↑ ${offenseStat === "atk" ? "특공" : "공격"}↓${fallback}${bodyPress && up === bulk ? " (바디프레스)" : ""}`;
-        return { index: n, name: NATURE_NAMES[n], why };
+    for (const dump of dumps) {
+      for (const up of order) {
+        if (up === dump) continue;
+        const n = natures.find((x) => {
+          const e = NATURE_EFFECT[x];
+          return e && e[0] === up && e[1] === dump;
+        });
+        if (n != null) {
+          const fallback = up === order[0] && dump === dumps[0] ? "" : " (더 나은 성격 미해금)";
+          const why = `${label[up]}↑ ${label[dump]}↓${fallback}${bodyPress && up === bulk ? " (바디프레스)" : ""}`;
+          return { index: n, name: NATURE_NAMES[n], why };
+        }
       }
     }
     return null;
