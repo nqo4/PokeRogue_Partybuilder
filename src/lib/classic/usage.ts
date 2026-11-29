@@ -357,6 +357,8 @@ export interface CategoryResult {
   /** Fixed by the user's forceCategory list */
   forced: boolean;
   scores: { atk: number; spa: number };
+  /** Usable moves of each category (see sideEvidence) */
+  decent: { atk: number; spa: number };
   reasons: Reason[];
   /** One-line note when the main category is not simply the higher stat */
   note: string | null;
@@ -376,10 +378,11 @@ export function decideCategory(ctx: MoveCtx, pool: PoolMove[]): CategoryResult {
   const [, atk, , spa] = form.stats;
   const ev = { atk: sideEvidence(ctx, pool, 0), spa: sideEvidence(ctx, pool, 1) };
   const scores = { atk: ev.atk.value, spa: ev.spa.value };
+  const decent = { atk: ev.atk.decent, spa: ev.spa.decent };
   const reasons: Reason[] = [];
   const forced = cfg.forceCategory.get(form.name);
   if (forced) {
-    return { stat: forced, hybrid: false, forced: true, scores, reasons: [{ text: `${catName(forced)}형 고정 (설정)` }], note: null };
+    return { stat: forced, hybrid: false, forced: true, scores, decent, reasons: [{ text: `${catName(forced)}형 고정 (설정)` }], note: null };
   }
   let note: string | null = null;
   let main: "atk" | "spa";
@@ -419,5 +422,5 @@ export function decideCategory(ctx: MoveCtx, pool: PoolMove[]): CategoryResult {
   const hybrid =
     scores[low] >= scores[main] * c.hybridRatio && ev[low].decent >= c.minLowMoves && evidence.length >= c.minHybridEvidence;
   if (hybrid) reasons.push({ text: `겸용: ${evidence.join(", ")}` });
-  return { stat: main, hybrid, forced: false, scores, reasons, note };
+  return { stat: main, hybrid, forced: false, scores, decent, reasons, note };
 }

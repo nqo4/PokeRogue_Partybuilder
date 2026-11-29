@@ -204,3 +204,21 @@ describe("movesets", () => {
     }
   });
 });
+
+describe("player's category choice", () => {
+  const build = (name: string, play: "atk" | "spa" | "hybrid") => {
+    const f = form(name);
+    const starter = dex.family(f.family).find((s) => s.starter && s.form === 0) ?? f;
+    return builder.build(fullyUnlocked(dex, starter), f, play);
+  };
+  it("hybrid forms offer all three; picking one category drops the other", () => {
+    expect(cand("망나뇽").playOptions).toEqual(expect.arrayContaining(["atk", "spa", "hybrid"]));
+    const spa = build("망나뇽", "spa");
+    expect([spa.play, spa.offenseStat, spa.hybrid]).toEqual(["spa", "spa", false]);
+    expect(spa.usage.category.reasons[0].text).toBe("특수형 직접 선택");
+  });
+  it("forced forms and choices outside the options keep the decision", () => {
+    expect(cand("대검귀").playOptions).toEqual(["atk"]);
+    expect(build("대검귀", "spa").offenseStat).toBe("atk");
+  });
+});

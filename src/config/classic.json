@@ -38,6 +38,8 @@
     "minLowMoves": 2,
     "decentMoveRatio": 0.6,
     "minHybridEvidence": 3,
+    "_choiceRatio": "파티 카드에서 낮은 쪽 분류도 고를 수 있게 하는 기준: 낮은 쪽 기대값이 높은 쪽의 choiceRatio 배 이상이고 쓸 만한 기술이 minLowMoves 개 이상. 겸용 판정이면 물리/특수/하이브리드 셋 다 고를 수 있다",
+    "choiceRatio": 0.7,
     "forceCategory": { "대검귀": "물리", "메가아쿠스타": "물리", "메가한카리아스Z": "특수" }
   },
 

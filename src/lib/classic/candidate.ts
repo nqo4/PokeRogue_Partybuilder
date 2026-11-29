@@ -118,6 +118,10 @@ export interface Candidate {
   specialForms: DexSpecies[];
   /** 물리·특수 겸용: 물리·특수 기술을 모두 역할·기술 평가에 넣는다 (아니면 주 공격 분류 기술만) */
   hybrid: boolean;
+  /** How it is played (the evidence decision, or the player's choice) */
+  play: Play;
+  /** Ways the player can choose from (one entry: no choice) */
+  playOptions: Play[];
   ability: AbilityPick;
   /** 특성을 고른 이유 */
   abilityWhy: string;
@@ -167,6 +171,10 @@ export type BuildFocus = "offense" | "defense" | "balanced";
 const STAT_INDEX = { hp: 0, atk: 1, def: 2, spa: 3, spd: 4, spe: 5 } as const;
 const clamp01 = (x: number) => Math.max(0, Math.min(1, x));
 
+/** How the player plays a form: physical, special or hybrid (both categories in the moveset) */
+export type Play = "atk" | "spa" | "hybrid";
+export const PLAY_NAMES: Record<Play, string> = { atk: "물리", spa: "특수", hybrid: "하이브리드" };
+
 /** Result of the physical / special decision for one form */
 export interface OffenseKind {
   /** Main attacking stat */
@@ -176,6 +184,8 @@ export interface OffenseKind {
   /** Why the main category is not simply the higher stat */
   note: string | null;
   category: CategoryResult;
+  /** Ways the player can choose to play it: all three when hybrid, both categories when the lower one is viable */
+  options: Play[];
 }
 
 /**
@@ -198,7 +208,7 @@ export function offenseKind(
   const ctx = ctxFor(form);
   const rule = ctx.cfg.raw.hybrid;
   const category = decideCategory(ctx, pool);
-  if (category.forced) return { offenseStat: category.stat, hybrid: false, note: null, category };
+  if (category.forced) return { offenseStat: category.stat, hybrid: false, note: null, category, options: [category.stat] };
   // A mega / form change played the other way (Garchomp → Mega Z) makes both categories real options.
   // Only forms with real offense (higher stat >= minOffense) count, so 60/60 → Mega 60/80 does not.
   const real = (f: DexSpecies) => Math.max(f.stats[1], f.stats[3]) >= rule.minOffense;
@@ -212,7 +222,13 @@ export function offenseKind(
   if (byForm) category.reasons.push({ text: "메가진화·폼 변화로 주 분류가 바뀜" });
   const hybrid = category.hybrid || listed || byForm;
   category.hybrid = hybrid;
-  return { offenseStat: category.stat, hybrid, note: category.note, category };
+  const main = category.stat;
+  const low = main === "atk" ? "spa" : "atk";
+  const c = ctx.cfg.raw.category;
+  const lowViable =
+    category.decent[low] >= c.minLowMoves && category.scores[low] >= category.scores[main] * c.choiceRatio;
+  const options: Play[] = hybrid ? [main, low, "hybrid"] : lowViable ? [main, low] : [main];
+  return { offenseStat: main, hybrid, note: category.note, category, options };
 }
 
 /** Learn-code → move source (egg moves 201-208, TMs 209-211, everything else level-up / evolution / relearn) */
@@ -290,13 +306,13 @@ export class CandidateBuilder {
   ) {}
 
   /** 진화 갈래가 여러 개면(이브이 등) 가장 점수가 높은 갈래를 고른다. only 를 주면 그 형태로만 평가한다 */
-  build(owned: OwnedStarter, only?: DexSpecies): Candidate {
+  build(owned: OwnedStarter, only?: DexSpecies, play?: Play): Candidate {
     let best: Candidate | null = null;
     for (const form of only ? [only] : this.targetForms(owned)) {
-      let c = this.evaluate(owned, form, "offense");
+      let c = this.evaluate(owned, form, "offense", play);
       // 막이·서포터가 주 역할이면 그 역할에 맞는 특성으로 다시 평가해 본다
       if (isTank(c.primaryRole) || c.primaryRole === "support") {
-        const again = this.evaluate(owned, form, c.primaryRole);
+        const again = this.evaluate(owned, form, c.primaryRole, play);
         if (again.ability.fid !== c.ability.fid && again.primaryRole === c.primaryRole) c = again;
       }
       if (!best || c.value > best.value) best = c;
@@ -338,7 +354,7 @@ export class CandidateBuilder {
     return forms.length ? [forms[0]] : [owned.dex];
   }
 
-  private evaluate(owned: OwnedStarter, form: DexSpecies, focus: AbilityFocus): Candidate {
+  private evaluate(owned: OwnedStarter, form: DexSpecies, focus: AbilityFocus, chosenPlay?: Play): Candidate {
     const { dex, cfg } = this;
     const raw = cfg.raw;
     const [, atk, , spa, , spe] = form.stats;
@@ -399,6 +415,21 @@ export class CandidateBuilder {
       f === form ? ctx : { ...ctx, form: f, abilities: passiveActive ? [f.abilities.a1, passiveFid!] : [f.abilities.a1] },
       owned.family.find((f) => f.id === form.id && f.form === 0)?.name,
     );
+    // The player's choice (only among the options for this form) replaces the evidence decision
+    const defaultPlay: Play = kind.hybrid ? "hybrid" : kind.offenseStat;
+    const play = chosenPlay && kind.options.includes(chosenPlay) ? chosenPlay : defaultPlay;
+    if (play !== defaultPlay) {
+      kind.offenseStat = play === "hybrid" ? kind.offenseStat : play;
+      kind.hybrid = play === "hybrid";
+      kind.note = null;
+      kind.category = {
+        ...kind.category,
+        stat: kind.offenseStat,
+        hybrid: kind.hybrid,
+        note: null,
+        reasons: [{ text: `${PLAY_NAMES[play]}형 직접 선택` }, ...kind.category.reasons],
+      };
+    }
     const { offenseStat, hybrid, note: hybridNote } = kind;
     const mainCat = offenseStat === "atk" ? 0 : 1;
 
@@ -770,6 +801,8 @@ export class CandidateBuilder {
       types,
       specialForms,
       hybrid,
+      play,
+      playOptions: kind.options,
       ability,
       abilityWhy,
       passive: { fid: passiveFid, name: dex.name(passiveFid), active: passiveActive },

@@ -3,7 +3,7 @@ import type { Dex, DexSpecies } from "../dex";
 import type { Official } from "../official";
 import type { OwnedStarter } from "../starters";
 import { buildTypeMatrix, type TypeMatrix } from "../typeChart";
-import { CandidateBuilder, attackScore, type Candidate } from "./candidate";
+import { CandidateBuilder, attackScore, type Candidate, type Play } from "./candidate";
 import { resolveConfig, type ClassicConfig, type ResolvedConfig } from "./config";
 import { CLASSIC, cleared, eligible, formAllowed, type ClearCriterion } from "../ribbons";
 import { ROLE_THRESHOLD, analyzeParty, type FixedPosition, type PartyAnalysis } from "./party";
@@ -90,16 +90,18 @@ export class ClassicRecommender {
     for (const c of this.candidates) this.byId.set(c.owned.speciesId, c);
   }
 
-  /** formIdx 를 주면 그 최종 형태(메가진화 등 포함)로 평가한 후보 */
-  candidate(speciesId: number, formIdx?: number): Candidate | undefined {
+  /** formIdx 를 주면 그 최종 형태(메가진화 등 포함)로, play 를 주면 그 분류(물리/특수/하이브리드)로 평가한 후보 */
+  candidate(speciesId: number, formIdx?: number, play?: Play): Candidate | undefined {
     const base = this.byId.get(speciesId);
-    if (!base || formIdx == null || base.form.idx === formIdx) return base;
-    const key = `${speciesId}:${formIdx}`;
+    if (!base) return base;
+    const idx = formIdx ?? base.form.idx;
+    if (idx === base.form.idx && (play == null || play === base.play)) return base;
+    const key = `${speciesId}:${idx}:${play ?? ""}`;
     let c = this.byForm.get(key);
     if (!c) {
-      const form = this.forms(speciesId).find((f) => f.idx === formIdx);
+      const form = this.forms(speciesId).find((f) => f.idx === idx);
       if (!form) return base;
-      c = this.builder.build(base.owned, form);
+      c = this.builder.build(base.owned, form, play);
       this.byForm.set(key, c);
     }
     return c;

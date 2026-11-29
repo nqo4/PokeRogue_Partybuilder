@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { typeStyle } from "../lib/color";
 import { typesInGameOrder, type Dex, type DexSpecies } from "../lib/dex";
 import type { OwnedStarter } from "../lib/starters";
-import { ROLES, ROLE_NAMES, type Candidate, type MovePick, type Reason } from "../lib/classic/candidate";
+import { PLAY_NAMES, ROLES, ROLE_NAMES, type Candidate, type MovePick, type Play, type Reason } from "../lib/classic/candidate";
 import { ClassicRecommender, hasFormChange, type PartyRecommendation } from "../lib/classic/recommend";
 import { ROLE_THRESHOLD, type FixedPosition, type PartyAnalysis } from "../lib/classic/party";
 import { Sprite } from "./Sprite";
@@ -316,15 +316,18 @@ export function PartyCard({
 }) {
   // 사용자가 고른 형태 (SpeciesId → Dex idx). 고르면 그 형태로 다시 평가하고 파티 분석도 새로 한다
   const [chosen, setChosen] = useState<Record<number, number>>({});
+  // 사용자가 고른 분류 (SpeciesId → 물리/특수/하이브리드). 형태를 바꾸면 고를 수 있는 분류가 달라져 지운다
+  const [plays, setPlays] = useState<Record<number, Play>>({});
   const a = useMemo(() => {
-    if (!recommender || !Object.keys(chosen).length) return rec.analysis;
+    if (!recommender || !(Object.keys(chosen).length || Object.keys(plays).length)) return rec.analysis;
     const members = rec.analysis.members.map((m) => {
-      const f = chosen[m.owned.speciesId];
-      return f == null ? m : (recommender.candidate(m.owned.speciesId, f) ?? m);
+      const id = m.owned.speciesId;
+      const f = chosen[id];
+      return f == null && plays[id] == null ? m : (recommender.candidate(id, f ?? m.form.idx, plays[id]) ?? m);
     });
     const fixed = rec.fixed && new Map([...rec.fixed].map(([c, p]) => [members.find((x) => x.owned.speciesId === c.owned.speciesId) ?? c, p]));
     return recommender.analyze(members, fixed);
-  }, [rec, recommender, chosen]);
+  }, [rec, recommender, chosen, plays]);
   const forms = a.members.filter(hasFormChange).length;
   // 근거는 기본으로 접어 두고, 요약 줄에서 누른 포켓몬(또는 전부)만 펼친다
   const [open, setOpen] = useState<Set<number>>(() => new Set());
@@ -409,7 +412,11 @@ export function PartyCard({
               typeBadge={typeBadge}
               warning={warn(m.owned)}
               forms={recommender?.forms(m.owned.speciesId) ?? []}
-              onForm={(f) => setChosen((prev) => ({ ...prev, [m.owned.speciesId]: f }))}
+              onForm={(f) => {
+                setChosen((prev) => ({ ...prev, [m.owned.speciesId]: f }));
+                setPlays(({ [m.owned.speciesId]: _, ...rest }) => rest);
+              }}
+              onPlay={recommender ? (p) => setPlays((prev) => ({ ...prev, [m.owned.speciesId]: p })) : undefined}
             />
           ) : null,
         )}
@@ -520,6 +527,7 @@ function MemberCard({
   warning,
   forms = [],
   onForm,
+  onPlay,
 }: {
   m: Candidate;
   roles: (typeof ROLES)[number][];
@@ -530,6 +538,8 @@ function MemberCard({
   /** 고를 수 있는 최종 형태 (2개 이상이면 고르는 버튼을 보여 준다) */
   forms?: DexSpecies[];
   onForm?: (formIdx: number) => void;
+  /** 물리/특수/하이브리드 고르기 (고를 수 있는 분류가 2개 이상일 때만 버튼을 보여 준다) */
+  onPlay?: (play: Play) => void;
 }) {
   const o = m.owned;
   const basis = position ?? m.primaryRole;
@@ -555,7 +565,7 @@ function MemberCard({
           <div>
             {m.types.map(typeBadge)}
             <span className={`atk-kind ${m.offenseStat === "atk" ? "phys" : "spec"}`}>
-              {m.offenseStat === "atk" ? "물리형" : "특수형"}
+              {m.play === "hybrid" ? "하이브리드형" : m.offenseStat === "atk" ? "물리형" : "특수형"}
             </span>
             {o.luck > 0 && <span className={`luck luck-${o.luck}`}>럭 {o.luck}</span>}
             {hasFormChange(m) && <span className="form-badge">폼 변화</span>}
@@ -565,6 +575,15 @@ function MemberCard({
               {forms.map((f) => (
                 <button key={f.idx} className={f.idx === m.form.idx ? "active" : ""} aria-pressed={f.idx === m.form.idx} onClick={() => onForm(f.idx)}>
                   {f.name}
+                </button>
+              ))}
+            </div>
+          )}
+          {m.playOptions.length > 1 && onPlay && (
+            <div className="form-pick" role="group" aria-label={`${m.form.name} 공격 분류`}>
+              {m.playOptions.map((p) => (
+                <button key={p} className={p === m.play ? "active" : ""} aria-pressed={p === m.play} onClick={() => onPlay(p)}>
+                  {PLAY_NAMES[p]}
                 </button>
               ))}
             </div>
