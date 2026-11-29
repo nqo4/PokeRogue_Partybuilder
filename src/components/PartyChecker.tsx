@@ -245,7 +245,7 @@ export function PartyChecker({
               ))}
             </ul>
           </section>
-          <PartyCard index={0} title="내 파티" rec={result} dex={dex} status={status} typeBadge={typeBadge} warn={warn} />
+          <PartyCard key={result.key} index={0} title="내 파티" rec={result} dex={dex} status={status} typeBadge={typeBadge} warn={warn} recommender={recommender} />
         </>
       )}
 

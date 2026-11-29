@@ -577,6 +577,7 @@ test(
           },
           stats: [...src.baseStats],
           bst: src.baseTotal,
+          weight: src.weight,
           eggMoves: eggMoves.map(moveFid),
           cost,
           starter: speciesDataRegistry.isStarter(id),

@@ -20,6 +20,8 @@ export interface DexSpecies {
   /** [HP, 공격, 방어, 특공, 특방, 스피드] */
   stats: [number, number, number, number, number, number];
   bst: number;
+  /** Weight in kg (form weight for forms) */
+  weight: number;
   /** 알기술 fid 4개. 마지막은 레어 알기술 */
   eggMoves: [number, number, number, number];
   /** 기본 코스트 (감소 전) */

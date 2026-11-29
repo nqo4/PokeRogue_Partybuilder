@@ -1,0 +1,8356 @@
+[
+ {
+  "name": "이상해꽃",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "메가이상해꽃",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "spread",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "거다이맥스 이상해꽃",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "specTank",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "리자몽",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "spread",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "메가리자몽X",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "메가리자몽Y",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "거다이맥스 리자몽",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "거북왕",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가거북왕",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "거다이맥스 거북왕",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "버터플",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "거다이맥스 버터플",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "독침붕",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "메가독침붕",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "피죤투",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "메가피죤투",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "레트라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ]
+ },
+ {
+  "name": "깨비드릴조",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "아보크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "라이츄",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "메가라이츄X",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "support",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "메가라이츄Y",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "고지",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ]
+ },
+ {
+  "name": "니드퀸",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "니드킹",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ]
+ },
+ {
+  "name": "나인테일",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "크로뱃",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "라플레시아",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "아르코",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "파라섹트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "도나리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "닥트리오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread"
+  ]
+ },
+ {
+  "name": "페르시온",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ]
+ },
+ {
+  "name": "골덕",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "저승갓숭",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "윈디",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "support"
+  ]
+ },
+ {
+  "name": "강챙이",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "왕구리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": []
+ },
+ {
+  "name": "후딘",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "support"
+  ]
+ },
+ {
+  "name": "메가후딘",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "괴력몬",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "거다이맥스 괴력몬",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "우츠보트",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "메가우츠보트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "독파리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "딱구리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "날쌩마",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "야도란",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "메가야도란",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "야도킹",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "자포코일",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "파오리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "두트리오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "쥬레곤",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "질뻐기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "파르셀",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "팬텀",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "fastSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "메가팬텀",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "거다이맥스 팬텀",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "강철톤",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가강철톤",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "슬리퍼",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "킹크랩",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "거다이맥스 킹크랩",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "붐볼",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "나시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "텅구리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ]
+ },
+ {
+  "name": "내룸벨트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "또도가스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": null,
+  "roles": []
+ },
+ {
+  "name": "거대코뿌리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "spread",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "덩쿠림보",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "physTank"
+  ]
+ },
+ {
+  "name": "캥카",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "메가캥카",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "킹드라",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "왕콘치",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아쿠스타",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "메가아쿠스타",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "핫삼",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가핫삼",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "사마자르",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "쁘사이저",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "메가쁘사이저",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "켄타로스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "갸라도스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "메가갸라도스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "라프라스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "거다이맥스 라프라스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "메타몽",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "샤미드",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "쥬피썬더",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "부스터",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "에브이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "블래키",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "리피아",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "글레이시아",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "님피아",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "폴리곤Z",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "암스타",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "투구푸스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "프테라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "메가프테라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "프리져",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "썬더",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "파이어",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "망나뇽",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "메가망나뇽",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "뮤츠",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "메가뮤츠X",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "메가뮤츠Y",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "specTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "뮤",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "메가니움",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "메가메가니움",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "블레이범",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "fastSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "장크로다일",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "메가장크로다일",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "다꼬리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "야부엉",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "레디안",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "아리아도스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss",
+   "support"
+  ]
+ },
+ {
+  "name": "랜턴",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "픽시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "sweeperSpec",
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "메가픽시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "푸크린",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "토게키스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "네이티오",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "support"
+  ]
+ },
+ {
+  "name": "전룡",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가전룡",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "솜솜코",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ]
+ },
+ {
+  "name": "겟핸보숭",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "해루미",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "메가자리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "누오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "boss",
+   "specTank"
+  ]
+ },
+ {
+  "name": "돈크로우",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "무우마직",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "안농 (A)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": []
+ },
+ {
+  "name": "키키링",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "boss"
+  ]
+ },
+ {
+  "name": "쏘콘",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "support"
+  ]
+ },
+ {
+  "name": "노고고치 (두 마디 폼)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "글라이온",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ]
+ },
+ {
+  "name": "그랑블루",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "침바루",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "단단지",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "헤라크로스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "메가헤라크로스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "포푸니라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "다투곰",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "마그카르고",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "맘모꾸리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "코산호",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ]
+ },
+ {
+  "name": "대포무노",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "딜리버드",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "spread"
+  ]
+ },
+ {
+  "name": "무장조",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가무장조",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "헬가",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "메가헬가",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "코리갑",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "신비록",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "루브도",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "시라소몬",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "홍수몬",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "카포에라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "루주라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "에레키블",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "마그마번",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "밀탱크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ]
+ },
+ {
+  "name": "라이코",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "앤테이",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "스이쿤",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "마기라스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "메가마기라스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "루기아",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "칠색조",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperPhys",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "세레비",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "나무킹",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "메가나무킹",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "번치코",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "메가번치코",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "대짱이",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "boss",
+   "specTank"
+  ]
+ },
+ {
+  "name": "메가대짱이",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "그라에나",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "직구리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "뷰티플라이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "독케일",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "로파파",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "다탱구",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "스왈로",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": []
+ },
+ {
+  "name": "패리퍼",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "가디안",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "메가가디안",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "엘레이드",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "메가엘레이드",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "비나방",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "support"
+  ]
+ },
+ {
+  "name": "버섯모",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "게을킹",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아이스크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "껍질몬",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "폭음룡",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "하리뭉",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "마릴리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": []
+ },
+ {
+  "name": "대코파스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "델케티",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ]
+ },
+ {
+  "name": "깜까미",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "메가깜까미",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "입치트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ]
+ },
+ {
+  "name": "메가입치트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "physTank",
+   "support"
+  ]
+ },
+ {
+  "name": "보스로라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가보스로라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "요가램",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": []
+ },
+ {
+  "name": "메가요가램",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "썬더볼트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "메가썬더볼트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "플러시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "마이농",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "볼비트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "네오비트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "꿀꺽몬",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "샤크니아",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "메가샤크니아",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "고래왕",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "폭타",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "메가폭타",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "코터스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "피그킹",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "얼루기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": null,
+  "roles": []
+ },
+ {
+  "name": "플라이곤",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread",
+   "boss"
+  ]
+ },
+ {
+  "name": "밤선인",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "파비코리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가파비코리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "physTank"
+  ]
+ },
+ {
+  "name": "쟝고",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "세비퍼",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "루나톤",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "specTank"
+  ]
+ },
+ {
+  "name": "솔록",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메깅",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "boss",
+   "specTank"
+  ]
+ },
+ {
+  "name": "가재장군",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "점토도리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "릴리요",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank"
+  ]
+ },
+ {
+  "name": "아말도",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "밀로틱",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "캐스퐁",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "캐스퐁 (태양의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "캐스퐁 (빗방울의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": []
+ },
+ {
+  "name": "캐스퐁 (설운의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "켈리몬",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "다크펫",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "메가다크펫",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "야느와르몽",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "트로피우스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ]
+ },
+ {
+  "name": "앱솔",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "메가앱솔",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "메가앱솔Z",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "마자용",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "얼음귀신",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "메가얼음귀신",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "눈여아",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "메가눈여아",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "씨카이저",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "헌테일",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "분홍장이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "시라칸",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "사랑동이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": null,
+  "roles": []
+ },
+ {
+  "name": "보만다",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "메가보만다",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메타그로스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가메타그로스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "레지락",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ]
+ },
+ {
+  "name": "레지아이스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "레지스틸",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "라티아스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "메가라티아스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "라티오스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "메가라티오스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "가이오가",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "원시가이오가",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "그란돈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "원시그란돈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "레쿠쟈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "메가레쿠쟈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "지라치",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "테오키스 (노말폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "테오키스 (어택폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "테오키스 (디펜스폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "테오키스 (스피드폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "토대부기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ]
+ },
+ {
+  "name": "초염몽",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "엠페르트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ]
+ },
+ {
+  "name": "찌르호크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "메가찌르호크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "비버통",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "귀뚤톡크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ]
+ },
+ {
+  "name": "렌트라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ]
+ },
+ {
+  "name": "로즈레이드",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "support"
+  ]
+ },
+ {
+  "name": "램펄드",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "바리톱스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "나메일",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "비퀸",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "파치리스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "플로젤",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "체리버",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": []
+ },
+ {
+  "name": "깝질무 (동쪽바다의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "둥실라이드",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "sweeperSpec",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "이어롭",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": []
+ },
+ {
+  "name": "메가이어롭",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "몬냥이",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "치렁",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "메가치렁",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "스컹탱크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ]
+ },
+ {
+  "name": "동탁군",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ]
+ },
+ {
+  "name": "꼬지모",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "마임맨",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "마임꽁꽁",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "physTank",
+   "support"
+  ]
+ },
+ {
+  "name": "해피너스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "페라페",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "화강돌",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "한카리아스",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가한카리아스",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "메가한카리아스Z",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "boss"
+  ]
+ },
+ {
+  "name": "잠만보",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "거다이맥스 잠만보",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "루카리오",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "boss"
+  ]
+ },
+ {
+  "name": "메가루카리오",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "boss"
+  ]
+ },
+ {
+  "name": "메가루카리오Z",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "boss"
+  ]
+ },
+ {
+  "name": "하마돈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "드래피온",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "독개굴",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "무스틈니",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "네오라이트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "만타인",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "눈설왕",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ]
+ },
+ {
+  "name": "메가눈설왕",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ]
+ },
+ {
+  "name": "로토무",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "유크시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank"
+  ]
+ },
+ {
+  "name": "엠라이트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "아그놈",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "디아루가",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "디아루가 (오리진폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "펄기아",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "펄기아 (오리진폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "히드런",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "boss"
+  ]
+ },
+ {
+  "name": "메가히드런",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "boss",
+   "specTank"
+  ]
+ },
+ {
+  "name": "레지기가스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "기라티나 (어나더폼)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "기라티나 (오리진폼)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "크레세리아",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "피오네",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "마나피",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "다크라이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "메가다크라이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "쉐이미 (랜드폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "쉐이미 (스카이폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "아르세우스 (노말)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (격투)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (비행)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (독)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (땅)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (바위)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (벌레)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (고스트)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (강철)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (불꽃)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (물)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (풀)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (전기)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (에스퍼)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (얼음)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (드래곤)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (악)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "아르세우스 (페어리)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "비크티니",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "샤로다",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "염무왕",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "메가염무왕",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "대검귀",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "보르그",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ]
+ },
+ {
+  "name": "바랜드",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "support"
+  ]
+ },
+ {
+  "name": "레파르다스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "야나키",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "바오키",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "앗차키",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "몽얌나",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "켄호로우",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "제브라이카",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "기가이어스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "맘박쥐",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": null,
+  "roles": []
+ },
+ {
+  "name": "몰드류",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ]
+ },
+ {
+  "name": "메가몰드류",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "다부니",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "메가다부니",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "노보청",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "두빅굴",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "던지미",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "타격귀",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "모아머",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "펜드라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "메가펜드라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "엘풍",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "드레디어",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "배쓰나이 (적색근의 모습)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "악비아르",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread"
+  ]
+ },
+ {
+  "name": "불비달마",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "불비달마 (달마모드)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "마라카치",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "암팰리스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "곤율거니",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "메가곤율거니",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "심보러",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "데스니칸",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "늑골라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "아케오스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "더스트나",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank"
+  ]
+ },
+ {
+  "name": "거다이맥스 더스트나",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "조로아크",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "치라치노",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "고디모아젤",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": null,
+  "roles": []
+ },
+ {
+  "name": "란쿨루스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "스완나",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "배바닐라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "사철록 (봄의 모습)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ]
+ },
+ {
+  "name": "에몽가",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "슈바르고",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "뽀록나",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "탱탱겔",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "맘복치",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "전툴라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "너트령",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ]
+ },
+ {
+  "name": "기기기어르",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "저리더프",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "메가저리더프",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "벰크",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "샹델라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "메가샹델라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "액스라이즈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "툰베어",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "프리지오",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "어지리더",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "메더",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "비조도",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "크리만",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "골루그",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "메가골루그",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "대도각참",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "버프론",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "워글",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "버랜지나",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "앤티골",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "아이앤트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "삼삼드래",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "불카모스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "코바르온",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "테라키온",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "비리디온",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss",
+   "specTank"
+  ]
+ },
+ {
+  "name": "토네로스 (화신폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "토네로스 (영물폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "볼트로스 (화신폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "볼트로스 (영물폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "레시라무",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "제크로무",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "랜드로스 (화신폼)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread"
+  ]
+ },
+ {
+  "name": "랜드로스 (영물폼)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ]
+ },
+ {
+  "name": "큐레무",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "큐레무 (블랙큐레무)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "큐레무 (화이트큐레무)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "케르디오 (평상시 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "케르디오 (각오의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "메로엣타 (보이스폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "게노세크트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "게노세크트 (라이트닝폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "게노세크트 (블레이즈폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "게노세크트 (프리즈폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "게노세크트 (아쿠아폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "브리가론",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가브리가론",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "마폭시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "boss"
+  ]
+ },
+ {
+  "name": "메가마폭시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "boss"
+  ]
+ },
+ {
+  "name": "개굴닌자",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec"
+  ]
+ },
+ {
+  "name": "메가개굴닌자",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "파르토",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "spread"
+  ]
+ },
+ {
+  "name": "파이어로",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "분떠도리 (화원의 모양)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": []
+ },
+ {
+  "name": "화염레오",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "메가화염레오",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "플라베베 (빨간 꽃)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "고고트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "부란다",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "트리미앙",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "냐오닉스 (수컷의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "메가냐오닉스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec"
+  ]
+ },
+ {
+  "name": "킬가르도 (실드폼)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "킬가르도 (블레이드폼)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "프레프티르",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "support"
+  ]
+ },
+ {
+  "name": "나루림",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ]
+ },
+ {
+  "name": "칼라마네로",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "메가칼라마네로",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank"
+  ]
+ },
+ {
+  "name": "거북손데스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "메가거북손데스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "드래캄",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "메가드래캄",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "블로스터",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "일레도리자드",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "fastSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "견고라스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "아마루르가",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "루차불",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "메가루차불",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "데덴네",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "멜리시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "physTank",
+   "support"
+  ]
+ },
+ {
+  "name": "미끄래곤",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "클레피",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "대로트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "sweeperPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "펌킨인",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "크레베이스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "음번",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "제르네아스 (릴랙스모드)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "제르네아스 (액티브모드)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "이벨타르",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "지가르데 (50%폼)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "지가르데 (퍼펙트폼)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "지가르데 (10Complete)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "메가지가르데",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "지가르데 (스웜체인지 50%폼)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "디안시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "메가디안시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "support"
+  ]
+ },
+ {
+  "name": "후파",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "specTank"
+  ]
+ },
+ {
+  "name": "후파 (굴레를 벗어난 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "볼케니온",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "모크나이퍼",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "어흥염",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "누리레느",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "왕큰부리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ]
+ },
+ {
+  "name": "형사구스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "투구뿌논",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "모단단게",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가모단단게",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "춤추새 (이글이글스타일)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "에리본",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "루가루암 (한낮의 모습)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "약어리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "약어리 (군집의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "더시마사리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "만마드",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "깨비물거미",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ]
+ },
+ {
+  "name": "라란티스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ]
+ },
+ {
+  "name": "마셰이드",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "염뉴트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "이븐곰",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ]
+ },
+ {
+  "name": "달코퀸",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "큐아링",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "하랑우탄",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "내던숭이",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "갑주무사",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가갑주무사",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "모래성이당",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "physTank"
+  ]
+ },
+ {
+  "name": "해무기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "실버디 (노말)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "boss"
+  ]
+ },
+ {
+  "name": "실버디 (격투)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (비행)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (독)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (땅)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (바위)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (벌레)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (고스트)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (강철)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (불꽃)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (물)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (풀)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (전기)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (에스퍼)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (얼음)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (드래곤)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (악)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "실버디 (페어리)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "메테노 (빨간색 코어)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread"
+  ]
+ },
+ {
+  "name": "자말라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ]
+ },
+ {
+  "name": "폭거북스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "토게데마루",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": null,
+  "roles": []
+ },
+ {
+  "name": "따라큐 (둔갑한 모습)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "따라큐 (들킨 모습)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "치갈기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "할비롱",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "메가할비롱",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "타타륜",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "짜랑고우거",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "카푸꼬꼬꼭",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "카푸나비나",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "카푸브루루",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "카푸느지느",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "솔가레오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "루나아라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "텅비드",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "specTank"
+  ]
+ },
+ {
+  "name": "매시붕",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "페로코체",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "전수목",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "철화구야",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "physTank"
+  ]
+ },
+ {
+  "name": "종이신도",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "악식킹",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "네크로즈마",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank"
+  ]
+ },
+ {
+  "name": "네크로즈마 (황혼의 갈기)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "네크로즈마 (새벽의 날개)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "네크로즈마 (울트라네크로즈마)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "마기아나",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가마기아나",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "마샤도",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "아고용",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "차곡차곡",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "두파팡",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "제라오라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "메가제라오라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "멜메탈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "거다이맥스 멜메탈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "고릴타",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "거다이맥스 고릴타",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "에이스번",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "거다이맥스 에이스번",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "인텔리레온",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "거다이맥스 인텔리레온",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "요씽리스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "아머까오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ]
+ },
+ {
+  "name": "거다이맥스 아머까오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "이올브",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "거다이맥스 이올브",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "폭슬라이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": []
+ },
+ {
+  "name": "백솜모카",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "배우르",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ]
+ },
+ {
+  "name": "갈가부기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "거다이맥스 갈가부기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "펄스멍",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "석탄산",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "거다이맥스 석탄산",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "애프룡",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "거다이맥스 애프룡",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "단지래플",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "거다이맥스 단지래플",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "과미드라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "support"
+  ]
+ },
+ {
+  "name": "사다이사",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ]
+ },
+ {
+  "name": "거다이맥스 사다이사",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "윽우지",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank"
+  ]
+ },
+ {
+  "name": "윽우지 (그대로 삼킨 모습)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank"
+  ]
+ },
+ {
+  "name": "윽우지 (통째로 삼킨 모습)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank"
+  ]
+ },
+ {
+  "name": "꼬치조",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "스트린더 (하이한 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "거다이맥스 스트린더",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "다태우지네",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "거다이맥스 다태우지네",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "specTank"
+  ]
+ },
+ {
+  "name": "케오퍼스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "포트데스 (위작품)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "포트데스 (진작품)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "브리무음",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "거다이맥스 브리무음",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "오롱털",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "거다이맥스 오롱털",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "specTank"
+  ]
+ },
+ {
+  "name": "마휘핑 (밀키바닐라)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "거다이맥스 마휘핑",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "대여르",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가대여르",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "찌르성게",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "모스노우",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "돌헨진",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "빙큐보",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "boss",
+   "specTank"
+  ]
+ },
+ {
+  "name": "빙큐보 (나이스페이스)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ]
+ },
+ {
+  "name": "에써르 (수컷의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "모르페코 (배부른 모양)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "모르페코 (배고픈 모양)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "대왕끼리동",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ]
+ },
+ {
+  "name": "거다이맥스 대왕끼리동",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "파치래곤",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "파치르돈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ]
+ },
+ {
+  "name": "어래곤",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "어치르돈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "브리두라스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "드래펄트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "자시안 (역전의 용사)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "자시안 (검왕)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "자마젠타 (역전의 용사)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "자마젠타 (방패왕)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "무한다이노",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "무한다이맥스 무한다이노",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "우라오스 (일격의 태세)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "거다이맥스 우라오스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "자루도",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "레지에레키",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "레지드래고",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "블리자포스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "레이스포스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "버드렉스",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "버드렉스 (백마 탄 모습)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "버드렉스 (흑마 탄 모습)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "러브로스 (화신폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "러브로스 (영물폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "마스카나",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "라우드본",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "support"
+  ]
+ },
+ {
+  "name": "웨이니발",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "퍼퓨돈 (수컷의 모습)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "트래피더",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "엑스레그",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "빠르모트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "두리쥐",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ]
+ },
+ {
+  "name": "바우첼",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "올리르바",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "시비꼬 (그린 페더)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "콜로솔트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "카디나르마",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "파라블레이즈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "찌리배리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "찌리비크",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "마피티프",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "태깅구르",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "boss",
+   "support"
+  ]
+ },
+ {
+  "name": "공푸리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ]
+ },
+ {
+  "name": "육파리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": []
+ },
+ {
+  "name": "절벼게",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "스코빌런",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "메가스코빌런",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "베라카스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "클레스퍼트라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "두드리짱",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": []
+ },
+ {
+  "name": "바닥트리오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "떨구새",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "맨돌핀",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "부르르룸",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "모토마",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "꿈트렁",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ]
+ },
+ {
+  "name": "킬라플로르",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가킬라플로르",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "묘두기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ]
+ },
+ {
+  "name": "꼬이밍고",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ]
+ },
+ {
+  "name": "우락고래",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "가비루사",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "어써러셔",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "메가싸리용",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "위대한엄니",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "support"
+  ]
+ },
+ {
+  "name": "우렁찬꼬리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "사나운버섯",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "날개치는머리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "땅을기는날개",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "모래털가죽",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "무쇠바퀴",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "무쇠보따리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "무쇠손",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "무쇠머리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "무쇠독나방",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "무쇠가시",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "드닐레이브",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "메가드닐레이브",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "타부자고",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "총지엔",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "파오젠",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "딩루",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "위유이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "고동치는달",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "specTank"
+  ]
+ },
+ {
+  "name": "무쇠무인",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "코라이돈 (완전형태)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "미라이돈 (컴플리트모드)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "굽이치는물결",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "무쇠잎새",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "차데스 (가짜배기의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": []
+ },
+ {
+  "name": "조타구",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "이야후",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "boss"
+  ]
+ },
+ {
+  "name": "기로치",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss",
+   "specTank"
+  ]
+ },
+ {
+  "name": "오거폰 (벽록의가면)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "오거폰 (우물의가면)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "오거폰 (화덕의가면)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "오거폰 (주춧돌의가면)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "오거폰 (벽록의가면 테라스탈)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "오거폰 (우물의가면 테라스탈)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "오거폰 (화덕의가면 테라스탈)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "오거폰 (주춧돌의가면 테라스탈)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ]
+ },
+ {
+  "name": "꿰뚫는화염",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "날뛰는우레",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "무쇠암석",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "무쇠감투",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "테라파고스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": []
+ },
+ {
+  "name": "테라파고스 (테라스탈폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "테라파고스 (스텔라폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "복숭악동",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank"
+  ]
+ },
+ {
+  "name": "알로라 레트라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ]
+ },
+ {
+  "name": "알로라 고지",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "알로라 나인테일",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "알로라 닥트리오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread"
+  ]
+ },
+ {
+  "name": "알로라 페르시온",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": []
+ },
+ {
+  "name": "알로라 딱구리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "알로라 질뻐기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "유대변화 개굴닌자",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ]
+ },
+ {
+  "name": "영원의 꽃 플라엣테",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "메가플라엣테",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "나이킹",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ]
+ },
+ {
+  "name": "가라르 날쌩마",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "가라르 야도란",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "가라르 야도킹",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "specTank",
+   "support"
+  ]
+ },
+ {
+  "name": "창파나이트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "가라르 프리져",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "support"
+  ]
+ },
+ {
+  "name": "가라르 썬더",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "가라르 파이어",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ]
+ },
+ {
+  "name": "산호르곤",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "가로막구리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ]
+ },
+ {
+  "name": "가라르 불비달마",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "데스판",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ]
+ },
+ {
+  "name": "가라르 메더",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "히스이 윈디",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "히스이 붐볼",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "support"
+  ]
+ },
+ {
+  "name": "장침바루",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ]
+ },
+ {
+  "name": "포푸니크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "대쓰여너 (Male)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ]
+ },
+ {
+  "name": "히스이 조로아크",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ]
+ },
+ {
+  "name": "켄타로스 (컴뱃종)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ]
+ },
+ {
+  "name": "토오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "specTank"
+  ]
+ },
+ {
+  "name": "붉은 달 다투곰",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ]
+ }
+]

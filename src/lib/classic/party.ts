@@ -2,14 +2,14 @@
 import type { Dex } from "../dex";
 import type { TypeMatrix } from "../typeChart";
 import { typeMultiplier } from "../typeChart";
-import { ATTACK_ROLES, ROLES, type Candidate, type Role } from "./candidate";
+import { ATTACK_ROLES, ROLES, ROLE_THRESHOLD, type Candidate, type Role } from "./candidate";
 import type { ResolvedConfig } from "./config";
 
 /** 사용자가 고정 포켓몬에 정한 포지션. "free"는 역할 없이 데려가는 포켓몬 (클리어·럭 채우기용) */
 export type FixedPosition = Role | "free";
 
-/** 역할을 "맡았다"고 보는 최소 점수 */
-export const ROLE_THRESHOLD = 0.5;
+/** 역할을 "맡았다"고 보는 최소 점수 (candidate.ts 에 정의) */
+export { ROLE_THRESHOLD };
 
 export interface TypeRow {
   type: number;
@@ -36,6 +36,8 @@ export interface PartyAnalysis {
   positions: (Role | null)[];
   /** 역할 없이 데려가는 멤버 (사용자가 "역할 없음"으로 정함) */
   free: boolean[];
+  /** 주 포지션과 함께 맡는 보조 포지션 (방해 기술이 많은 방어 특화 막이 → 서포터). 없으면 null */
+  secondary: (Role | null)[];
   /** 포지션별 인원 */
   roleCoverage: Record<Role, number>;
   hasAttacker: boolean;
@@ -85,6 +87,27 @@ export function assignPositions(
   return positions;
 }
 
+/**
+ * Secondary positions: after the main positions, a member whose usage allows a second role (a defensive tank that
+ * also disrupts) takes that position if it is still open. User-fixed members keep only what the user chose.
+ */
+export function assignSecondary(
+  members: Candidate[],
+  positions: (Role | null)[],
+  max: Record<Role, number>,
+  fixed?: Map<Candidate, FixedPosition>,
+): (Role | null)[] {
+  const left = { ...max };
+  for (const p of positions) if (p) left[p]--;
+  return members.map((m, i) => {
+    if (fixed?.has(m) || positions[i] == null) return null;
+    const r = m.usage.secondaryRoles.find((x) => x !== positions[i] && left[x] > 0);
+    if (!r) return null;
+    left[r]--;
+    return r;
+  });
+}
+
 export function analyzeParty(
   members: Candidate[],
   dex: Dex,
@@ -98,8 +121,10 @@ export function analyzeParty(
   const memberRoles = members.map(memberRolesOf);
   const positions = assignPositions(members, pw.max, fixed);
   const free = members.map((m) => fixed?.get(m) === "free");
+  const secondary = assignSecondary(members, positions, pw.max, fixed);
+  // Secondary positions count for coverage (support in party etc.), not for the distinct-position bonus
   const roleCoverage = Object.fromEntries(
-    ROLES.map((r) => [r, positions.filter((p) => p === r).length]),
+    ROLES.map((r) => [r, positions.filter((p) => p === r).length + secondary.filter((p) => p === r).length]),
   ) as Record<Role, number>;
   const hasAttacker = ATTACK_ROLES.some((r) => roleCoverage[r] > 0);
 
@@ -172,6 +197,7 @@ export function analyzeParty(
     memberRoles,
     positions,
     free,
+    secondary,
     roleCoverage,
     hasAttacker,
     typeTable,

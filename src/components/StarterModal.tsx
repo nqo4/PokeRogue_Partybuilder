@@ -19,7 +19,7 @@ import { CandyIcon } from "./CandyIcon";
 import { friendshipCap } from "../lib/rules";
 import { adviseNature, natureCaption } from "../lib/natureAdvice";
 import { ribbonStates } from "../lib/ribbons";
-import { speciesOffenseKind } from "../lib/classic/candidate";
+import { reasonText, speciesOffenseKind } from "../lib/classic/candidate";
 import { resolveConfig, type ResolvedConfig } from "../lib/classic/config";
 
 /** Recommender config per dex (name → fid lookups are built once) */
@@ -119,7 +119,7 @@ export function SpeciesModal({ species, dex, owned, status, shiny, onClose }: Pr
             )}
             <div>
               {species.types.map(typeBadge)}
-              <span className={`atk-kind ${kind.hybrid ? "hybrid" : kind.offenseStat === "atk" ? "phys" : "spec"}`} title={kind.note ?? undefined}>
+              <span className={`atk-kind ${kind.hybrid ? "hybrid" : kind.offenseStat === "atk" ? "phys" : "spec"}`} title={[kind.note, ...kind.category.reasons.map((r) => reasonText(r, (x) => dex.name(x)))].filter(Boolean).join("\n") || undefined}>
                 {kind.hybrid ? "물리·특수 겸용" : kind.offenseStat === "atk" ? "물리형" : "특수형"}
               </span>
               {/* 잡지 못한 형태도 이로치 색을 볼 수 있다 (보유 표시는 세이브 기준) */}

@@ -44,6 +44,8 @@ export interface PartyRecommendation {
   key: string;
   analysis: PartyAnalysis;
   suggestions: Suggestion[];
+  /** 사용자가 정한 고정 포켓몬 포지션 (다시 분석할 때 그대로 쓴다) */
+  fixed?: Map<Candidate, FixedPosition>;
 }
 
 export const hasFormChange = (c: Candidate) => c.specialForms.length > 0;
@@ -208,6 +210,7 @@ export class ClassicRecommender {
       // 표시 순서대로 다시 분석해서 멤버별 정보(역할·상성표)의 순서를 맞춘다
       analysis: this.analyze(sortMembers(s.members), fixed),
       suggestions: this.suggest(s.members, pool, size, maxForm, 3, new Set(required), fixed),
+      fixed,
     }));
   }
 

@@ -6,6 +6,33 @@ import type { OwnedStarter } from "../starters";
 import type { TypeMatrix } from "../typeChart";
 import { typeMultiplier } from "../typeChart";
 import type { ResolvedConfig } from "./config";
+import {
+  OHKO_TAG,
+  SELF_ALL,
+  SELF_ATK,
+  SELF_DEF,
+  SELF_SPA,
+  SELF_SPD,
+  SELF_SPE,
+  SELF_STAT_MAX,
+  chargeSkipped,
+  decideCategory,
+  effectiveMove,
+  isHybridStats,
+  isRecoil,
+  isSupportMove,
+  procsFor,
+  setupMoves,
+  statMult,
+  type CategoryResult,
+  type HybridRule,
+  type MoveCtx,
+  type MoveSource,
+  type PoolMove,
+  type Reason,
+} from "./usage";
+
+export { isHybridStats, type HybridRule, type Reason };
 
 export type Role =
   | "fastPhys"
@@ -46,6 +73,8 @@ export const roleStat = (r: Role | null): "atk" | "spa" | null =>
   r === "fastPhys" || r === "sweeperPhys" ? "atk" : r === "fastSpec" || r === "sweeperSpec" ? "spa" : null;
 const isFast = (r: Role | null) => r === "fastPhys" || r === "fastSpec";
 /** 공격 역할 점수 중 가장 높은 것 */
+/** 역할을 "맡았다"고 보는 최소 점수 */
+export const ROLE_THRESHOLD = 0.5;
 export const attackScore = (c: { roles: Record<Role, RoleResult> }) =>
   Math.max(...ATTACK_ROLES.map((r) => c.roles[r].score));
 
@@ -53,12 +82,6 @@ export interface RoleResult {
   /** 0~1 */
   score: number;
   reasons: Reason[];
-}
-
-/** 판정 이유. refs 는 클릭하면 설명을 볼 수 있는 특성·기술 fid */
-export interface Reason {
-  text: string;
-  refs?: number[];
 }
 
 export function reasonText(r: Reason, name: (fid: number) => string): string {
@@ -122,41 +145,21 @@ export interface Candidate {
   notes: string[];
   /** 시작 형태와 평가 형태의 타입이 다를 때 설명 */
   typeChange: string | null;
+  /** How this Pokemon is usually played: attack category, offense / defense build, extra positions */
+  usage: Usage;
 }
+
+/** Usage judgment (prompts/role-logic-redesign.md): category → build → roles */
+export interface Usage {
+  category: CategoryResult;
+  build: { focus: BuildFocus; scores: { offense: number; defense: number }; reasons: Reason[] };
+  /** Positions this Pokemon can hold together with its main one (a defensive tank that also disrupts → support) */
+  secondaryRoles: Role[];
+}
+export type BuildFocus = "offense" | "defense" | "balanced";
 
 const STAT_INDEX = { hp: 0, atk: 1, def: 2, spa: 3, spd: 4, spe: 5 } as const;
-/** 효과 번호: 사용자 공격·특공·스피드, 전 능력치 */
-const SELF_ATK = 0;
-const SELF_DEF = 1;
-const SELF_SPA = 2;
-const SELF_SPD = 3;
-const SELF_SPE = 4;
-const SELF_ALL = 22;
-/** 효과 번호 0~6 은 사용자 능력치 (공격·방어·특공·특방·스피드·명중·회피) */
-const SELF_STAT_MAX = 6;
-/** 반동 태그 범위 (반동 HP 50% ~ 반동 피해의 25%) */
-const RECOIL_TAGS = [10, 13] as const;
-const OHKO_TAG = 68;
-
 const clamp01 = (x: number) => Math.max(0, Math.min(1, x));
-
-export interface HybridRule {
-  minOffense: number;
-  closeRatio: number;
-  highMin: number;
-  highRatio: number;
-}
-
-/**
- * Whether attack and sp. attack are close enough to use either category (stats: [HP, Atk, Def, SpA, SpD, Spe]).
- * Low-offense Pokemon (higher stat below minOffense) are never hybrid.
- */
-export function isHybridStats(stats: readonly number[], rule: HybridRule): boolean {
-  const lo = Math.min(stats[1], stats[3]);
-  const hi = Math.max(stats[1], stats[3]);
-  if (hi < rule.minOffense) return false;
-  return lo >= hi * rule.closeRatio || (lo >= rule.highMin && lo >= hi * rule.highRatio);
-}
 
 /** Result of the physical / special decision for one form */
 export interface OffenseKind {
@@ -166,127 +169,107 @@ export interface OffenseKind {
   hybrid: boolean;
   /** Why the main category is not simply the higher stat */
   note: string | null;
-}
-
-/**
- * Strength of the best attacking set in one category: the strongest STAB move (counted twice) plus the two
- * strongest moves of other types, each power × accuracy (×1.5 STAB, ×0.9 recoil), times the attacking stat,
- * ×1.15 with a sure setup move for that stat (Swords Dance, Nasty Plot, Dragon Dance, Calm Mind...).
- * Two-turn charging moves (Sky Attack, Skull Bash...) are left out.
- * `pool` is every move the form can learn (level-up, evolution, relearn, egg moves, TMs).
- */
-export function attackSetStrength(
-  form: DexSpecies,
-  cat: 0 | 1,
-  pool: readonly MoveEntry[],
-  exclude: Set<number>,
-): number {
-  const best = new Map<number, number>();
-  for (const [fid, m] of pool) {
-    if (m.cat !== cat || m.power <= 0 || exclude.has(fid) || m.tags.includes(OHKO_TAG) || m.tags.includes(TAG.CHARGING)) {
-      continue;
-    }
-    const recoil = m.tags.some((t) => t >= RECOIL_TAGS[0] && t <= RECOIL_TAGS[1]);
-    const v = m.power * (m.acc > 0 ? m.acc / 100 : 1) * (form.types.includes(m.type) ? 1.5 : 1) * (recoil ? 0.9 : 1);
-    if (v > (best.get(m.type) ?? 0)) best.set(m.type, v);
-  }
-  const stab = Math.max(0, ...form.types.map((t) => best.get(t) ?? 0));
-  const rest = [...best.values()].sort((a, b) => b - a);
-  if (stab > 0) rest.splice(rest.indexOf(stab), 1);
-  const sure = (c: number) => c === -1 || c >= 100;
-  const off = cat === 0 ? SELF_ATK : SELF_SPA;
-  // Setup for this stat: +2 (Swords Dance, Nasty Plot), all stats, or +1 with another stat of the user
-  // (Dragon Dance, Calm Mind, Take Heart, Bulk Up, Quiver Dance)
-  const setup = pool.some(([, m]) => {
-    if (m.cat !== 2) return false;
-    const ups = m.procs.filter(([c, e, s]) => sure(c) && s > 0 && e <= SELF_STAT_MAX);
-    return (
-      m.procs.some(([c, e, s]) => sure(c) && s > 0 && e === SELF_ALL) ||
-      ups.some(([, e, s]) => e === off && s >= 2) ||
-      (ups.some(([, e]) => e === off) && ups.length >= 2)
-    );
-  });
-  const stat = cat === 0 ? form.stats[1] : form.stats[3];
-  return stat * (stab * 2 + (rest[0] ?? 0) + (rest[1] ?? 0)) * (setup ? 1.15 : 1);
+  category: CategoryResult;
 }
 
 /**
  * Physical / special split, shared by the recommender and the species detail. In PokeRogue the nature is
  * picked before the run, so a Pokemon is played as one or the other; "hybrid" means either is a real option.
- *   - Config exception list (hybrid.species, e.g. Dragonite: physical or special sets) → hybrid.
+ *   - category.forceCategory (user list) fixes the category.
+ *   - Config exception list (hybrid.species, e.g. Dragonite) → hybrid.
  *   - A mega / form change whose own main category differs (e.g. Garchomp → Mega Z) → hybrid.
- *   - Attack ≠ sp. attack → the higher one, unless the other category's best set is flipRatio times stronger
- *     (Blastoise 83/85 stays special even with Wave Crash).
- *   - Attack = sp. attack → the category with the stronger best set (Mew, Jirachi → special).
+ *   - Otherwise the evidence decision (decideCategory).
+ * `ctxFor` gives the move context (form + its abilities) of each form.
  */
 export function offenseKind(
   form: DexSpecies,
   specialForms: DexSpecies[],
-  pool: readonly MoveEntry[],
-  cfg: Pick<ResolvedConfig, "hybridSpecies" | "movesetExclude"> & { raw: { hybrid: HybridRule & { flipRatio: number } } },
+  pool: PoolMove[],
+  ctxFor: (f: DexSpecies) => MoveCtx,
+  /** Name of the base form (same species, form 0) for the exception list */
+  baseName?: string,
 ): OffenseKind {
-  const rule = cfg.raw.hybrid;
-  const name = (k: "atk" | "spa") => (k === "atk" ? "물리" : "특수");
-  /** Main category of one form by its stats and best attacking sets */
-  const decide = (f: DexSpecies): { stat: "atk" | "spa"; note: string | null } => {
-    const [, atk, , spa] = f.stats;
-    const phys = attackSetStrength(f, 0, pool, cfg.movesetExclude);
-    const spec = attackSetStrength(f, 1, pool, cfg.movesetExclude);
-    if (atk === spa) {
-      const stat = phys >= spec ? "atk" : "spa";
-      return { stat, note: `공격·특공이 같아 기술 구성이 더 강한 ${name(stat)}형으로 평가` };
-    }
-    const high: "atk" | "spa" = atk > spa ? "atk" : "spa";
-    const [mine, other] = high === "atk" ? [phys, spec] : [spec, phys];
-    if (other < mine * rule.flipRatio) return { stat: high, note: null };
-    const stat = high === "atk" ? "spa" : "atk";
-    return { stat, note: `${name(high)} 능력치가 높지만 ${name(stat)} 기술 구성이 ${rule.flipRatio}배 이상 강해 ${name(stat)}형으로 평가` };
-  };
-  const own = decide(form);
+  const ctx = ctxFor(form);
+  const rule = ctx.cfg.raw.hybrid;
+  const category = decideCategory(ctx, pool);
+  if (category.forced) return { offenseStat: category.stat, hybrid: false, note: null, category };
   // A mega / form change played the other way (Garchomp → Mega Z) makes both categories real options.
   // Only forms with real offense (higher stat >= minOffense) count, so 60/60 → Mega 60/80 does not.
-  const byForm =
-    specialForms.filter((f) => Math.max(f.stats[1], f.stats[3]) >= rule.minOffense).some((f) => decide(f).stat !== own.stat) &&
-    Math.max(form.stats[1], form.stats[3]) >= rule.minOffense;
-  return { offenseStat: own.stat, hybrid: cfg.hybridSpecies.has(form.name) || byForm, note: own.note };
+  const real = (f: DexSpecies) => Math.max(f.stats[1], f.stats[3]) >= rule.minOffense;
+  // Forms keep the earlier rule: the higher stat (the evidence decision only on a tie)
+  const formStat = (f: DexSpecies) =>
+    f.stats[1] > f.stats[3] ? "atk" : f.stats[3] > f.stats[1] ? "spa" : decideCategory(ctxFor(f), pool).stat;
+  const byForm = real(form) && specialForms.filter(real).some((f) => formStat(f) !== category.stat);
+  // The exception list names a species; its megas / form changes (Mega Dragonite) stay hybrid too
+  const listed = ctx.cfg.hybridSpecies.has(form.name) || (baseName != null && ctx.cfg.hybridSpecies.has(baseName));
+  if (listed) category.reasons.push({ text: "겸용 예외 목록" });
+  if (byForm) category.reasons.push({ text: "메가진화·폼 변화로 주 분류가 바뀜" });
+  const hybrid = category.hybrid || listed || byForm;
+  category.hybrid = hybrid;
+  return { offenseStat: category.stat, hybrid, note: category.note, category };
 }
 
-/** TMs a form can learn (learn codes 201-203, 205-207 and 209-211 carry a TM tier) */
-function tmMovesOf(form: DexSpecies, dex: Dex): MoveEntry[] {
-  return Object.entries(form.moves)
-    .filter(([, c]) => (c >= 201 && c <= 203) || (c >= 205 && c <= 207) || (c >= 209 && c <= 211))
-    .map(([k]) => [Number(k), dex.move(Number(k))] as const)
-    .filter((x): x is readonly [number, MoveInfo] => !!x[1] && !x[1].tags.includes(TAG.NOT_IMPLEMENTED));
+/** Learn-code → move source (egg moves 201-208, TMs 209-211, everything else level-up / evolution / relearn) */
+const sourceOfCode = (code: number): MoveSource => (code >= 209 ? "tm" : code >= 201 ? "egg" : "level");
+const SOURCE_RANK: Record<MoveSource, number> = { tm: 0, level: 1, egg: 2 };
+
+function addMove(out: Map<number, MoveSource>, fid: number, s: MoveSource) {
+  const cur = out.get(fid);
+  if (cur == null || SOURCE_RANK[s] > SOURCE_RANK[cur]) out.set(fid, s);
+}
+
+function toPool(src: Map<number, MoveSource>, dex: Dex): PoolMove[] {
+  const out: PoolMove[] = [];
+  for (const [fid, source] of src) {
+    const m = dex.move(fid);
+    if (m && !m.tags.includes(TAG.NOT_IMPLEMENTED)) out.push({ fid, m, source });
+  }
+  return out;
 }
 
 /**
- * Every move a form can learn: level-up, evolution and relearn of the form and its earlier stages, all four
- * egg moves of the line and its TMs. Used to judge physical / special (not the start moveset).
+ * Every move a form can learn with its source: level-up, evolution and relearn of the form and its earlier
+ * stages, all four egg moves of the line (unlocked or not) and its TMs. Used to judge physical / special.
  */
-export function learnablePool(form: DexSpecies, family: DexSpecies[], dex: Dex): MoveEntry[] {
+export function learnablePool(form: DexSpecies, family: DexSpecies[], dex: Dex): PoolMove[] {
   const base = family.find((f) => f.id === form.id && f.form === 0) ?? form;
   const lineage = family.filter((f) => f.form === 0 && (f === base || f.starter || (!f.starter && !f.final)));
-  const fids = new Set<number>();
-  for (const f of [form, ...lineage]) for (const [k, code] of Object.entries(f.moves)) if (code <= 200) fids.add(Number(k));
-  for (const fid of form.eggMoves) fids.add(fid);
-  for (const [fid] of tmMovesOf(form, dex)) fids.add(fid);
-  return [...fids]
-    .map((fid) => [fid, dex.move(fid)] as const)
-    .filter((x): x is readonly [number, MoveInfo] => !!x[1] && !x[1].tags.includes(TAG.NOT_IMPLEMENTED));
+  const src = new Map<number, MoveSource>();
+  for (const f of [form, ...lineage]) {
+    for (const [k, code] of Object.entries(f.moves)) addMove(src, Number(k), sourceOfCode(code));
+    for (const fid of f.eggMoves) addMove(src, fid, "egg");
+  }
+  return toPool(src, dex);
+}
+
+/** Abilities a form would have with everything unlocked: the one giving the strongest attacking side, + passive */
+function bestAbilities(dex: Dex, cfg: ResolvedConfig, form: DexSpecies, family: DexSpecies[], pool: PoolMove[]): number[] {
+  const starter = family.find((f) => f.starter) ?? form;
+  const passive = form.abilities.passive ?? starter.abilities.passive;
+  const options = [form.abilities.a1, form.abilities.a2, form.abilities.ha].filter((a): a is number => a != null);
+  let best: number[] = [form.abilities.a1];
+  let bestV = -1;
+  for (const a of options) {
+    const abilities = passive != null && passive !== a ? [a, passive] : [a];
+    const c = decideCategory({ dex, cfg, form, abilities }, pool);
+    const v = Math.max(c.scores.atk, c.scores.spa);
+    if (v > bestV) {
+      bestV = v;
+      best = abilities;
+    }
+  }
+  return best;
 }
 
 /**
- * offenseKind for one form in the species detail. A base form also looks at its megas / form changes
- * (Raichu: Mega X physical, Mega Y special → mixed); a mega's own detail looks only at itself.
+ * offenseKind for one form in the species detail (no save: abilities as if unlocked). A base form also looks at
+ * its megas / form changes (Raichu: Mega X physical, Mega Y special → mixed); a mega's own detail looks only at itself.
  */
-export function speciesOffenseKind(
-  form: DexSpecies,
-  family: DexSpecies[],
-  dex: Dex,
-  cfg: Parameters<typeof offenseKind>[3],
-): OffenseKind {
+export function speciesOffenseKind(form: DexSpecies, family: DexSpecies[], dex: Dex, cfg: ResolvedConfig): OffenseKind {
   const specialForms = form.form === 0 ? family.filter((f) => f.id === form.id && f.form >= 1 && f.form <= 4) : [];
-  return offenseKind(form, specialForms, learnablePool(form, family, dex), cfg);
+  const pool = learnablePool(form, family, dex);
+  const baseName = family.find((f) => f.id === form.id && f.form === 0)?.name;
+  return offenseKind(form, specialForms, pool, (f) => ({ dex, cfg, form: f, abilities: bestAbilities(dex, cfg, f, family, pool) }), baseName);
 }
 
 export class CandidateBuilder {
@@ -355,8 +338,9 @@ export class CandidateBuilder {
     const [, atk, , spa, , spe] = form.stats;
     const types = form.types;
 
-    // ── 기술: 레벨업(진화 전 형태 포함)·진화·기억버섯 + 해금 알기술
+    // ── 기술: 레벨업(진화 전 형태 포함)·진화·기억버섯 + 해금 알기술 (기술머신은 역할 판정에 넣지 않는다)
     const moves = new Set<number>();
+    const src = new Map<number, MoveSource>();
     // 메가진화 등 폼 변화 형태로 평가할 때는 그 기본 형태의 기술도 쓴다
     const lineage = owned.family.filter(
       (f) =>
@@ -364,19 +348,13 @@ export class CandidateBuilder {
         (f === owned.dex || f === form || (f.id === form.id && f.img === String(f.id)) || (!f.starter && !f.final)),
     );
     for (const f of lineage) {
-      for (const [k, code] of Object.entries(f.moves)) if (code <= 200) moves.add(Number(k));
+      for (const [k, code] of Object.entries(f.moves)) if (code <= 200) addMove(src, Number(k), "level");
     }
-    owned.eggMoves.forEach((m) => m.unlocked && moves.add(m.fid));
-    const moveList = [...moves]
-      .map((fid) => [fid, dex.move(fid)] as const)
-      .filter((x): x is readonly [number, MoveInfo] => !!x[1] && !x[1].tags.includes(TAG.NOT_IMPLEMENTED));
-
-    // ── Physical / special split (see offenseKind)
-    const specialForms = owned.family.filter((f) => f.id === form.id && f.form >= 1 && f.form <= 4 && this.allow(f));
-    const { offenseStat, hybrid, note: hybridNote } = offenseKind(form, specialForms, learnablePool(form, owned.family, dex), cfg);
-    const mainCat = offenseStat === "atk" ? 0 : 1;
-    /** 역할·기술 평가에 쓰는 기술: 변화기 + 쓸 분류의 공격기 */
-    const usableList = moveList.filter(([, m]) => m.cat === 2 || hybrid || m.cat === mainCat);
+    owned.eggMoves.forEach((m) => m.unlocked && addMove(src, m.fid, "egg"));
+    const rolePool = toPool(src, dex);
+    rolePool.forEach((p) => moves.add(p.fid));
+    const rawList: MoveEntry[] = rolePool.map((p) => [p.fid, p.m] as const);
+    const learnable = learnablePool(form, owned.family, dex);
 
     // ── 특성: 해금된 칸 중 가장 쓸모 있는 것 + 패시브
     const passiveFid = form.abilities.passive ?? owned.dex.abilities.passive;
@@ -386,11 +364,12 @@ export class CandidateBuilder {
       ["특성2", form.abilities.a2, !!owned.abilities.a2?.unlocked],
       ["숨겨진 특성", form.abilities.ha, !!owned.abilities.hidden?.unlocked],
     ];
+    const fids = new Set(rolePool.map((p) => p.fid));
     let ability: AbilityPick | null = null;
     let abilityScore = -Infinity;
     for (const [slot, fid, unlocked] of slots) {
       if (fid == null || !unlocked) continue;
-      const s = this.abilityValue(fid, passiveActive ? passiveFid : null, focus);
+      const s = this.abilityValue(fid, passiveActive ? passiveFid : null, focus, fids);
       if (s > abilityScore) {
         abilityScore = s;
         ability = { fid, name: dex.name(fid), slot };
@@ -398,20 +377,53 @@ export class CandidateBuilder {
     }
     if (!ability) ability = { fid: form.abilities.a1, name: dex.name(form.abilities.a1), slot: "특성1" };
     const activeAbilities = passiveActive ? [ability.fid, passiveFid!] : [ability.fid];
+    const ctx: MoveCtx = { dex, cfg, form, abilities: activeAbilities, ivs: owned.ivs };
+
+    // ── Physical / special split (see offenseKind). Special forms use their own fixed ability + the passive
+    const specialForms = owned.family.filter((f) => f.id === form.id && f.form >= 1 && f.form <= 4 && this.allow(f));
+    // A mega / form change judged on its own does not look at the other forms (like the species detail)
+    const kind = offenseKind(form, form.form === 0 ? specialForms : [], learnable, (f) =>
+      f === form ? ctx : { ...ctx, form: f, abilities: passiveActive ? [f.abilities.a1, passiveFid!] : [f.abilities.a1] },
+      owned.family.find((f) => f.id === form.id && f.form === 0)?.name,
+    );
+    const { offenseStat, hybrid, note: hybridNote } = kind;
+    const mainCat = offenseStat === "atk" ? 0 : 1;
+
+    // Moves as they really work for this Pokemon: special calculations, skins, ability boosts and charging are
+    // folded into power / type / category; Body Press and Foul Play (not the user's attack) get power 0 here.
+    const hasSetup = setupMoves(ctx, rolePool, SELF_ATK, 0).length + setupMoves(ctx, rolePool, SELF_SPA, 1).length > 0;
+    const adjust = (fid: number, m: MoveInfo): MoveInfo => {
+      if (m.cat === 2) return { ...m, procs: procsFor(ctx, fid, m) };
+      const e = effectiveMove(ctx, fid, m, hasSetup);
+      if (!e || e.statKind) return { ...m, power: 0 };
+      // STAB beyond ×1.5 (Adaptability) is folded into power so the role code's ×1.5 stays right
+      const extra = e.stab > 1.5 ? e.stab / 1.5 : 1;
+      return { ...m, cat: e.neutral ? mainCat : e.cat, type: e.type, power: Math.round(e.power * e.mult * extra) };
+    };
+    const moveList: MoveEntry[] = rawList.map(([fid, m]) => [fid, adjust(fid, m)] as const);
+    /** 역할·기술 평가에 쓰는 기술: 변화기 + 쓸 분류의 공격기 */
+    const usableList = moveList.filter(([, m]) => m.cat === 2 || hybrid || m.cat === mainCat);
+    /** Body Press / Foul Play: attacks that do not use the user's attack (defensive builds' attack) */
+    const statAttacks = rawList.filter(([fid]) => {
+      const k = cfg.variableCalc.get(fid);
+      return k === "userDefense" || k === "targetAttack";
+    });
 
     // ── 역할 판정
     const roles = {} as Record<Role, RoleResult>;
     const healAbs = activeAbilities.filter((a) => cfg.healAbilities.has(a));
-    // 역할 판정에서 찾은 기술 목록 (기술 추천에 다시 쓴다)
     // 물리·특수 공격 역할별로 찾은 기술 (기술 추천에 다시 쓴다)
     const prioMoves: Record<"atk" | "spa", MoveEntry[]> = { atk: [], spa: [] };
-    const setupMoves: Record<"atk" | "spa", MoveEntry[]> = { atk: [], spa: [] };
+    const setupList: Record<"atk" | "spa", MoveEntry[]> = { atk: [], spa: [] };
     let spreadMoves: MoveEntry[] = [];
     let multiHitMoves: MoveEntry[] = [];
     const recMoves = moveList.filter(([f]) => cfg.recoveryMoves.has(f));
-    const supMoves = moveList.filter(([f]) => cfg.supportMoves.has(f));
+    const supMoves = moveList.filter(([f]) => isSupportMove(ctx, f));
+    // Disruption for a tank that also supports: support moves only (Curse counts only for Ghost types; for others
+    // it is an attack / defense setup move)
+    const disruptMoves = supMoves;
 
-    // 물리·특수 공격 역할: 겸용이면 둘 다, 아니면 능력치가 높은 쪽만 판정한다 (다른 쪽은 점수 0)
+    // 물리·특수 공격 역할: 겸용이면 둘 다, 아니면 주 분류만 판정한다 (다른 쪽은 점수 0)
     const cats: ("atk" | "spa")[] = hybrid ? ["atk", "spa"] : [offenseStat];
     const syn = this.synergy(activeAbilities);
     for (const k of ["atk", "spa"] as const) {
@@ -423,7 +435,7 @@ export class CandidateBuilder {
         continue;
       }
       const catNo = k === "atk" ? 0 : 1;
-      const offK = k === "atk" ? atk : spa;
+      const offK = Math.round((k === "atk" ? atk : spa) * statMult(ctx, k).mult);
       const statName = k === "atk" ? "공격" : "특공";
 
       // 선공형: 자속 선공기, 또는 높은 스피드 + 높은 화력
@@ -468,7 +480,7 @@ export class CandidateBuilder {
           m.procs.filter(([, eff, st]) => st > 0 && (eff === offProc || eff === SELF_SPE)).length >= 2,
         );
         // 강한 랭크업기(칼춤·나쁜음모·껍질깨기 등)를 앞에 둔다
-        setupMoves[k] = [...strongSetup, ...setup.filter((x) => !strongSetup.includes(x))];
+        setupList[k] = [...strongSetup, ...setup.filter((x) => !strongSetup.includes(x))];
         if (offK >= raw.sweeper.setupMinOffense && setup.length) {
           score = Math.max(score, strongSetup.length ? 0.7 : 0.5);
           const shown = (strongSetup.length ? strongSetup : setup).slice(0, 3);
@@ -482,22 +494,24 @@ export class CandidateBuilder {
       }
     }
 
-    // 광역기: 상대 둘(더블배틀)을 한 번에 치는 기술
+    // 광역기: 상대 둘(더블배틀)을 한 번에 치는 기술. 주 분류만 보고, 겸용이면 부 분류를 낮게 본다
     {
       const reasons: Reason[] = [];
       let score = 0;
-      const spread = usableList.filter(
+      const spread = moveList.filter(
         ([fid, m]) =>
-          m.cat !== 2 && m.power >= raw.multi.spreadMinPower && !cfg.excludeMultiMoves.has(fid) &&
+          m.cat !== 2 && (m.cat === mainCat || hybrid) && m.power >= raw.multi.spreadMinPower &&
+          !cfg.excludeMultiMoves.has(fid) &&
           (m.tags.includes(TAG.TARGET_ALL_ENEMIES) || m.tags.includes(TAG.TARGET_ALL_FIELD)),
       );
-      const stabSpread = spread.filter(([, m]) => types.includes(m.type));
+      const scaleOf = (m: MoveInfo) => (m.cat === mainCat ? 1 : raw.multi.lowSideScale);
+      const stabSpread = spread.filter(([, m]) => types.includes(m.type)).sort((a, b) => scaleOf(b[1]) - scaleOf(a[1]));
       spreadMoves = [...stabSpread, ...spread.filter((x) => !stabSpread.includes(x))];
       if (stabSpread.length) {
-        score = 0.7;
+        score = 0.7 * scaleOf(stabSpread[0][1]);
         reasons.push({ text: "자속 광역기", refs: stabSpread.slice(0, 3).map(([f]) => f) });
       } else if (spread.length) {
-        score = 0.4;
+        score = 0.4 * Math.max(...spread.map(([, m]) => scaleOf(m)));
         reasons.push({ text: "광역기", refs: spread.slice(0, 2).map(([f]) => f) });
       }
       roles.spread = { score: clamp01(score), reasons };
@@ -528,12 +542,12 @@ export class CandidateBuilder {
     // 물리막이·특수막이: 내구(HP×방어 / HP×특방), 받는 피해를 줄이는 특성, 방어 랭크업기, 회복기
     const [hp, , def, , spd] = form.stats;
     const sure = (c: number) => c === -1 || c >= 100;
-    // 방어(특방)를 2단계 이상, 또는 방어·특방을 함께 올리는 변화기 (철벽·녹기·코튼가드·망각술·코스믹파워 등)
+    // 방어(특방)를 2단계 이상, 또는 다른 능력치와 함께 올리는 변화기 (철벽·녹기·코튼가드·망각술·코스믹파워·저주 등)
     const bulkUp = (eff: number) =>
       moveList.filter(([, m]) => {
         if (m.cat !== 2) return false;
-        const up = (e: number, min: number) => m.procs.some(([c, pe, st]) => pe === e && st >= min && sure(c));
-        return up(eff, 2) || (up(eff, 1) && up(SELF_DEF, 1) && up(SELF_SPD, 1));
+        const ups = m.procs.filter(([c, , st]) => st > 0 && sure(c));
+        return ups.some(([, e, st]) => e === eff && st >= 2) || (ups.some(([, e]) => e === eff) && ups.length >= 2);
       });
     const defSetup = bulkUp(SELF_DEF);
     const spdSetup = bulkUp(SELF_SPD);
@@ -571,7 +585,7 @@ export class CandidateBuilder {
     roles.physTank = tankRole(def, "방어", cfg.physTankAbilities, defSetup);
     roles.specTank = tankRole(spd, "특방", cfg.specTankAbilities, spdSetup);
 
-    // 서포터: 방해·강화 기술, 서포트 특성
+    // 서포터: 방해·강화 기술 (고스트의 저주, 독의 맹독 포함), 서포트 특성
     {
       const reasons: Reason[] = [];
       const sup = supMoves;
@@ -584,6 +598,24 @@ export class CandidateBuilder {
       }
       roles.support = { score: clamp01(score), reasons };
     }
+
+    // ── 빌드 방향: 공격 특화 / 방어 특화. 방어 특화면 공격 역할을 낮추고 막이·서포터를 올린다
+    const build = this.buildFocus({
+      offStat: (offenseStat === "atk" ? atk : spa) * statMult(ctx, offenseStat).mult,
+      spe,
+      setup: setupList[offenseStat],
+      prio: prioMoves[offenseStat],
+      offenseAbilities: kind.category.reasons.flatMap((r) => (r.text === "특성 시너지" ? (r.refs ?? []) : [])),
+      bulk: Math.max(hp * def, hp * spd),
+      rec: recMoves,
+      healAbs,
+      tankAbs: activeAbilities.filter((a) => cfg.physTankAbilities.has(a) || cfg.specTankAbilities.has(a)),
+      defSetup: [...defSetup, ...spdSetup],
+      disrupt: disruptMoves,
+      statAttacks,
+    });
+    const roleScale = build.focus === "balanced" ? {} : (raw.build.roleScale[build.focus] as Partial<Record<Role, number>>);
+    for (const r of ROLES) if (roleScale[r] != null) roles[r].score = clamp01(roles[r].score * roleScale[r]!);
 
     // 단점 특성(게으름·슬로스타트 등)은 모든 역할 점수와 종족값 평가를 깎는다
     const drawback = cfg.drawbackAbilities.get(ability.fid) ?? 1;
@@ -601,6 +633,13 @@ export class CandidateBuilder {
       (best, r) => (roles[r].score > 0 && (!best || roles[r].score > roles[best].score) ? r : best),
       null,
     );
+    // A defensive tank with enough disruption also holds the support position (and a defensive supporter a tank one)
+    const secondaryRoles: Role[] = [];
+    if (build.focus === "defense" && disruptMoves.length >= raw.support.minDisruptForSecondary && primaryRole) {
+      const bestTank: Role = roles.physTank.score >= roles.specTank.score ? "physTank" : "specTank";
+      if (isTank(primaryRole) && roles.support.score >= ROLE_THRESHOLD) secondaryRoles.push("support");
+      else if (primaryRole === "support" && roles[bestTank].score >= ROLE_THRESHOLD) secondaryRoles.push(bestTank);
+    }
     // 기술 추천은 스타터 화면에서 고를 수 있는 기술만: 스타터 형태의 레벨 1~5 기술 + 해금 알기술
     // (게임의 getStarterMoves 와 같은 범위. 레벨 0 은 진화 기술이라 빠진다)
     const startSet = new Set(owned.eggMoves.filter((m) => m.unlocked).map((m) => m.fid));
@@ -609,14 +648,17 @@ export class CandidateBuilder {
     const startList = onlyStart(usableList);
     const listsFor = (k: "atk" | "spa") => ({
       prio: onlyStart(prioMoves[k]),
-      setup: onlyStart(setupMoves[k]),
+      setup: onlyStart(setupList[k]),
       defSetup: onlyStart(defSetup),
       spdSetup: onlyStart(spdSetup),
       spread: onlyStart(spreadMoves),
       multiHit: onlyStart(multiHitMoves),
       rec: onlyStart(recMoves),
       sup: onlyStart(supMoves),
+      statAttacks: onlyStart(statAttacks),
     });
+    const skipCharge = chargeSkipped(ctx);
+    const bodyPressUser = statAttacks.some(([f]) => cfg.variableCalc.get(f) === "userDefense");
     // 물리·특수 공격 역할은 그 분류의 공격 능력치 기준으로 기술·성격을 고른다
     const builds = Object.fromEntries(
       ROLES.map((r) => {
@@ -624,21 +666,21 @@ export class CandidateBuilder {
         return [
           r,
           {
-            moveset: this.pickMoveset(r, types, st, activeAbilities, startList, listsFor(st), hybrid),
-            nature: this.pickNature(owned.natures, st, r),
+            moveset: this.pickMoveset(r, types, st, activeAbilities, startList, listsFor(st), hybrid, skipCharge, form.stats),
+            nature: this.pickNature(owned.natures, st, r, bodyPressUser && build.focus === "defense"),
           },
         ];
       }),
     ) as Candidate["builds"];
     const moveset = primaryRole
       ? builds[primaryRole].moveset
-      : this.pickMoveset(null, types, offenseStat, activeAbilities, startList, listsFor(offenseStat), hybrid);
+      : this.pickMoveset(null, types, offenseStat, activeAbilities, startList, listsFor(offenseStat), hybrid, skipCharge, form.stats);
     const abilityWhy =
       isTank(focus)
         ? `${ROLE_NAMES[focus]} 역할: 받는 피해를 줄이는 특성`
         : focus === "support"
           ? "서포터 역할: 보조에 도움이 되는 특성"
-          : this.abilityValue(ability.fid, passiveActive ? passiveFid : null, "offense") > 0
+          : this.abilityValue(ability.fid, passiveActive ? passiveFid : null, "offense", fids) > 0
             ? "화력·패시브 시너지가 가장 큰 특성"
             : "해금된 특성 중 가장 쓸모 있는 것";
 
@@ -662,6 +704,7 @@ export class CandidateBuilder {
 
     if (hybrid) notes.push("물리·특수 겸용 (두 분류 기술 모두 평가)");
     if (hybridNote) notes.push(hybridNote);
+    if (build.focus !== "balanced") notes.push(`${build.focus === "defense" ? "방어" : "공격"} 특화 빌드`);
     if (specialForms.length) {
       quality += 1;
       notes.push(`${specialForms.map((f) => f.name).join("·")} 가능`);
@@ -701,12 +744,66 @@ export class CandidateBuilder {
       value,
       notes,
       typeChange,
+      usage: { category: kind.category, build, secondaryRoles },
     };
   }
 
+  /**
+   * Offense vs defense build from evidence (each item 0-1 × weight). Close scores → balanced.
+   * Body Press with a defense setup move counts strongly for defense (raising defense raises its damage).
+   */
+  private buildFocus(e: {
+    offStat: number;
+    spe: number;
+    setup: MoveEntry[];
+    prio: MoveEntry[];
+    offenseAbilities: number[];
+    bulk: number;
+    rec: MoveEntry[];
+    healAbs: number[];
+    tankAbs: number[];
+    defSetup: MoveEntry[];
+    disrupt: MoveEntry[];
+    statAttacks: MoveEntry[];
+  }): Usage["build"] {
+    const b = this.cfg.raw.build;
+    const name = (k: number) => this.dex.name(k);
+    const bodyPress = e.statAttacks.find(([f]) => this.cfg.variableCalc.get(f) === "userDefense");
+    const off: [number, number, Reason | null][] = [
+      [b.offense.stat, clamp01(e.offStat / b.offenseStatFull), { text: `공격 능력치 ${Math.round(e.offStat)}` }],
+      [b.offense.speed, clamp01((e.spe - b.speedFloor) / (b.speedFull - b.speedFloor)), { text: `스피드 ${e.spe}` }],
+      [b.offense.setup, e.setup.length ? 1 : 0, e.setup.length ? { text: "공격 랭크업", refs: [e.setup[0][0]] } : null],
+      [b.offense.priority, e.prio.length ? 1 : 0, e.prio.length ? { text: "선공기", refs: [e.prio[0][0]] } : null],
+      [b.offense.ability, e.offenseAbilities.length ? 1 : 0, e.offenseAbilities.length ? { text: "화력 특성", refs: e.offenseAbilities } : null],
+    ];
+    const def: [number, number, Reason | null][] = [
+      [b.defense.bulk, clamp01(e.bulk / b.bulkFull), { text: `내구 (HP×방어·특방 ${e.bulk})` }],
+      [b.defense.recovery, e.rec.length ? 1 : 0, e.rec.length ? { text: "회복기", refs: [e.rec[0][0]] } : null],
+      [b.defense.healAbility, e.healAbs.length ? 1 : 0, e.healAbs.length ? { text: "회복 특성", refs: e.healAbs } : null],
+      [b.defense.tankAbility, e.tankAbs.length ? 1 : 0, e.tankAbs.length ? { text: "방어 특성", refs: e.tankAbs } : null],
+      [b.defense.setup, e.defSetup.length ? 1 : 0, e.defSetup.length ? { text: "방어 랭크업", refs: [e.defSetup[0][0]] } : null],
+      [b.defense.disrupt, clamp01(e.disrupt.length / 3), e.disrupt.length ? { text: `방해 기술 ${e.disrupt.length}개`, refs: e.disrupt.slice(0, 3).map(([f]) => f) } : null],
+      [b.defense.bodyPress, e.statAttacks.length ? 1 : 0, e.statAttacks.length ? { text: `${e.statAttacks.map(([f]) => name(f)).join("·")} (방어로 싸우는 공격기)` } : null],
+      [b.defense.bodyPressSetup, bodyPress && e.defSetup.length ? 1 : 0, null],
+    ];
+    const sum = (l: [number, number, Reason | null][]) => l.reduce((a, [w, v]) => a + w * v, 0);
+    const offense = sum(off);
+    const defense = sum(def);
+    const focus: BuildFocus =
+      defense - offense > b.balancedMargin ? "defense" : offense - defense > b.balancedMargin ? "offense" : "balanced";
+    const pick = focus === "defense" ? def : off;
+    const reasons = pick.filter(([w, v, r]) => r && w * v > 0).map(([, , r]) => r!);
+    return { focus, scores: { offense, defense }, reasons };
+  }
+
   /** 특성 선택용 점수: 화력 특성, 패시브와의 시너지, 방어 효과, 서포트 */
-  private abilityValue(fid: number, passive: number | null, focus: AbilityFocus): number {
+  private abilityValue(fid: number, passive: number | null, focus: AbilityFocus, moves?: Set<number>): number {
     const { cfg } = this;
+    // Heavy Metal powers Heavy Slam / Heat Crash; Light Metal weakens them (the user wants to be heavy)
+    if (moves && [...cfg.weightMoves].some((m) => moves.has(m))) {
+      const wm = cfg.weightMultiplier.get(fid);
+      if (wm != null) return (wm > 1 ? 3 : -3) + (passive != null ? this.synergy([fid, passive]).bonus : 0);
+    }
     let s = (cfg.offenseAbilities.get(fid) ?? 0) * (focus === "offense" ? 1 : 0.3);
     const drawback = cfg.drawbackAbilities.get(fid);
     if (drawback != null) s -= 10 * (1 - drawback);
@@ -817,8 +914,10 @@ export class CandidateBuilder {
     natures: number[],
     offenseStat: "atk" | "spa",
     role: Role | null,
+    /** Defensive build whose attack is Body Press: raise defense */
+    bodyPress = false,
   ): { index: number; name: string; why: string } | null {
-    const bulkSide = role === "specTank" ? "spd" : "def";
+    const bulkSide = bodyPress || role !== "specTank" ? "def" : "spd";
     const main = offenseStat === "atk" ? STAT_INDEX.atk : STAT_INDEX.spa;
     const dump = offenseStat === "atk" ? STAT_INDEX.spa : STAT_INDEX.atk;
     const bulk = STAT_INDEX[bulkSide];
@@ -840,7 +939,7 @@ export class CandidateBuilder {
       });
       if (n != null) {
         const fallback = up === order[0] ? "" : ` (${label[order[0]]}↑ 성격 미해금)`;
-        const why = `${label[up]}↑ ${offenseStat === "atk" ? "특공" : "공격"}↓${fallback}`;
+        const why = `${label[up]}↑ ${offenseStat === "atk" ? "특공" : "공격"}↓${fallback}${bodyPress && up === bulk ? " (바디프레스)" : ""}`;
         return { index: n, name: NATURE_NAMES[n], why };
       }
     }
@@ -866,19 +965,25 @@ export class CandidateBuilder {
       multiHit: MoveEntry[];
       rec: MoveEntry[];
       sup: MoveEntry[];
+      /** Body Press / Foul Play */
+      statAttacks: MoveEntry[];
     },
     /** 물리·특수 겸용이면 다른 분류 공격기도 거의 같게 친다 (아니면 moveList 에 주 분류 공격기만 들어온다) */
     hybrid = false,
+    /** Charging moves this Pokemon's own weather fires in one turn (not excluded) */
+    skipCharge: Set<number> = new Set(),
+    stats?: readonly number[],
   ): MovePick[] {
     const { cfg, dex } = this;
     const mainCat = offenseStat === "atk" ? 0 : 1;
     const noRecoil = abilities.some((a) => cfg.recoilImmuneAbilities.has(a));
     // Config exclusions plus every two-turn charging move (Sky Attack, Skull Bash, Bounce...)
-    const ok = (fid: number) => !cfg.movesetExclude.has(fid) && !this.dex.move(fid)?.tags.includes(TAG.CHARGING);
+    const ok = (fid: number) =>
+      skipCharge.has(fid) || (!cfg.movesetExclude.has(fid) && !this.dex.move(fid)?.tags.includes(TAG.CHARGING));
     const value = (m: MoveInfo) => {
       if (m.cat === 2 || m.power <= 0 || m.tags.includes(OHKO_TAG)) return 0;
       let v = m.power * (m.acc > 0 ? m.acc / 100 : 1) * (types.includes(m.type) ? 1.5 : 1) * (m.cat === mainCat ? 1 : hybrid ? 0.9 : 0.6);
-      if (!noRecoil && m.tags.some((t) => t >= RECOIL_TAGS[0] && t <= RECOIL_TAGS[1])) v *= 0.85;
+      if (!noRecoil && isRecoil(m)) v *= 0.85;
       if (m.procs.some(([c, e, st]) => st < 0 && e <= SELF_STAT_MAX && (c === -1 || c >= 100))) v *= 0.85;
       return v;
     };
@@ -893,14 +998,29 @@ export class CandidateBuilder {
     const used = new Set<number>();
     const covered = new Set<number>();
     // cover=false: 선공기는 타입을 "채운" 것으로 치지 않는다 (주력 자속기를 따로 넣기 위해)
+    // Body Purge lowers weight: never with Heavy Slam / Heat Crash
+    const clash = (fid: number) =>
+      (fid === cfg.bodyPurge && [...used].some((u) => cfg.weightMoves.has(u))) ||
+      (cfg.weightMoves.has(fid) && used.has(cfg.bodyPurge));
     const add = (fid: number | undefined, why: string, cover = true) => {
-      if (fid == null || picks.length >= 4 || used.has(fid)) return;
+      if (fid == null || picks.length >= 4 || used.has(fid) || clash(fid)) return;
       used.add(fid);
       const m = dex.move(fid);
       if (cover && m && m.cat !== 2) covered.add(m.type);
       picks.push({ fid, why });
     };
-    const first = (l: MoveEntry[]) => l.find(([fid]) => ok(fid) && !used.has(fid))?.[0];
+    const first = (l: MoveEntry[]) => l.find(([fid]) => ok(fid) && !used.has(fid) && !clash(fid))?.[0];
+    // Body Press (defense) / Foul Play (target's attack) as a defensive build's attack, best first
+    const statAttack = () => {
+      const def = stats?.[2] ?? 0;
+      const best = [...lists.statAttacks].sort(
+        ([a], [b]) => Number(cfg.variableCalc.get(b) === "userDefense") - Number(cfg.variableCalc.get(a) === "userDefense"),
+      );
+      const f = first(best);
+      if (f == null) return;
+      const press = cfg.variableCalc.get(f) === "userDefense";
+      add(f, press ? `방어로 공격 (방어 ${def})` : "상대 공격으로 공격");
+    };
     const stab = () =>
       add(attacks.find((a) => !used.has(a.fid) && types.includes(a.m.type) && !covered.has(a.m.type))?.fid, "자속 주력기");
     // 견제기는 가장 센 공격기의 절반 이상 위력일 때만 (할퀴기 같은 약한 기술로 칸을 채우지 않는다)
@@ -938,6 +1058,7 @@ export class CandidateBuilder {
       case "specTank":
         add(first(lists.rec), "회복기");
         add(first(role === "physTank" ? lists.defSetup : lists.spdSetup), role === "physTank" ? "방어 랭크업" : "특방 랭크업");
+        statAttack();
         stab();
         add(first(lists.sup), "보조기");
         break;

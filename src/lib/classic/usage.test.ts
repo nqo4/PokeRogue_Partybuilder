@@ -1,0 +1,167 @@
+// Usage judgment checks from prompts/role-logic-redesign.md (section 8), on the real dex with everything unlocked.
+import fs from "node:fs";
+import path from "node:path";
+import { describe, expect, it } from "vitest";
+import { Dex, type DexData } from "../dex";
+import { buildTypeMatrix } from "../typeChart";
+import { CandidateBuilder, ROLE_THRESHOLD, type Candidate } from "./candidate";
+import { resolveConfig } from "./config";
+import { fullyUnlocked } from "./fixtures";
+import { effectiveMove, hiddenPowerType, isSupportMove, type MoveCtx } from "./usage";
+
+const root = path.resolve(import.meta.dirname, "../../..");
+const dex = new Dex(JSON.parse(fs.readFileSync(path.join(root, "public/data/dex.json"), "utf8")) as DexData);
+const cfg = resolveConfig(dex);
+const builder = new CandidateBuilder(dex, cfg, buildTypeMatrix(dex));
+
+const form = (name: string) => {
+  const f = dex.species.find((s) => s.name === name);
+  if (!f) throw new Error(`no ${name}`);
+  return f;
+};
+const cache = new Map<string, Candidate>();
+const cand = (name: string): Candidate => {
+  if (!cache.has(name)) {
+    const f = form(name);
+    const starter = dex.family(f.family).find((s) => s.starter && s.form === 0) ?? f;
+    cache.set(name, builder.build(fullyUnlocked(dex, starter), f));
+  }
+  return cache.get(name)!;
+};
+const kind = (name: string) => (cand(name).hybrid ? "hybrid" : cand(name).offenseStat);
+const mv = (n: string) => dex.fid("move", n);
+const ab = (n: string) => dex.fid("ability", n);
+const ctxOf = (name: string, abilities: string[]): MoveCtx => ({ dex, cfg, form: form(name), abilities: abilities.map(ab) });
+const eff = (name: string, abilities: string[], move: string) => effectiveMove(ctxOf(name, abilities), mv(move), dex.move(mv(move))!);
+
+describe("physical / special / hybrid by usage", () => {
+  it.each([
+    ["보스로라", "atk"], // TM Meteor Beam / Steel Beam do not make it special
+    ["피죤투", "spa"], // egg moves Boomburst, Hurricane, Calm Mind; charging Sky Attack is discounted
+    ["심보러", "spa"],
+    ["기가이어스", "atk"], // TM Meteor Beam
+    ["메가리자몽Y", "spa"],
+    ["체리꼬 (네거폼)", "spa"],
+    ["강챙이", "atk"],
+    ["거북왕", "spa"], // 83/85 even with Wave Crash
+    ["뮤", "spa"],
+    ["지라치", "spa"],
+    ["솔가레오", "atk"], // Photon Geyser is a physical STAB move for it
+    ["마릴리", "atk"],
+    ["제라오라", "atk"], // passive Iron Fist + punches
+    ["폭음룡", "spa"], // passive Punk Rock + sound moves
+    ["무쇠감투", "spa"], // Sharpness powers both sides; the stat gap keeps it special
+    ["칼라마네로", "atk"], // one special move (Psycho Boost) never flips it
+    ["덩쿠림보", "spa"], // Growth raises both sides: not evidence for physical
+    ["윈디", "atk"], // no particular reason to play it special
+    ["대검귀", "atk"], // Swords Dance: played physical (forceCategory)
+    ["메가아쿠스타", "atk"], // Huge Power (forceCategory: only Aqua Break left as a usable physical move)
+    ["얼음귀신", "spa"], // egg Nasty Plot, mostly special moves; Explosion does not count
+    ["메가얼음귀신", "spa"],
+    ["메가한카리아스Z", "spa"], // one of the few Garchomp forms played special (forceCategory)
+  ])("%s → %s", (name, want) => {
+    expect(kind(name)).toBe(want);
+  });
+
+  it.each(["망나뇽", "루카리오", "한카리아스", "라이츄", "메가망나뇽"])("%s → hybrid", (name) => {
+    expect(kind(name)).toBe("hybrid");
+  });
+});
+
+describe("special calculations", () => {
+  it("Photon Geyser is physical when attack is higher", () => {
+    const e = eff("솔가레오", [], "포톤가이저")!;
+    expect(e.cat).toBe(0);
+    expect(e.stab).toBe(1.5);
+    expect(eff("뮤", [], "포톤가이저")!.cat).toBe(1);
+  });
+
+  it("Shell Side Arm hits with the higher attack stat; Explosion / Self-Destruct are not evaluated", () => {
+    expect(eff("메가한카리아스", [], "셸암즈")!.cat).toBe(0); // 170 / 120
+    expect(eff("대검귀", [], "셸암즈")!.cat).toBe(1); // 100 / 108
+    expect(eff("메가얼음귀신", [], "대폭발")).toBeNull();
+    expect(eff("메가얼음귀신", [], "자폭")).toBeNull();
+  });
+
+  it("Body Press is not physical evidence, but a defensive build's attack", () => {
+    expect(eff("보스로라", [], "바디프레스")!.statKind).toBe("def");
+    expect(cand("보스로라").usage.category.reasons.some((r) => r.refs?.includes(mv("바디프레스")))).toBe(false);
+    expect(cand("보스로라").usage.build.focus).toBe("defense");
+    expect(cand("보스로라").builds.physTank.moveset.map((m) => m.fid)).toContain(mv("바디프레스"));
+  });
+
+  it("charging moves are discounted unless the user's own weather skips the charge", () => {
+    expect(eff("메가리자몽Y", ["터보블레이즈"], "솔라빔")!.mult).toBe(cfg.raw.charge.plain);
+    expect(eff("메가리자몽Y", ["가뭄"], "솔라빔")!.mult).toBe(1);
+    expect(eff("체리꼬 (네거폼)", ["플라워기프트", "가뭄"], "솔라빔")!.stab).toBe(1.5);
+    expect(eff("피죤투", [], "불새")!.mult).toBeLessThan(1);
+  });
+
+  it("skins change the type and STAB (Mega Dragonite Aerilate Hyper Voice is a STAB spread move)", () => {
+    const e = eff("메가망나뇽", ["스카이스킨"], "하이퍼보이스")!;
+    expect(e.type).toBe(dex.fid("type", "비행"));
+    expect(e.stab).toBe(1.5);
+    expect(cand("메가망나뇽").roles.spread.score).toBeGreaterThanOrEqual(ROLE_THRESHOLD);
+  });
+
+  it("only the main category's spread moves count; Synchronoise never does", () => {
+    expect(cand("강챙이").roles.spread.score).toBeLessThan(ROLE_THRESHOLD); // Surf / Muddy Water are special
+    for (const n of ["슬리퍼", "심보러"]) {
+      const refs = cand(n).roles.spread.reasons.flatMap((r) => r.refs ?? []);
+      expect(refs, n).not.toContain(mv("싱크로노이즈"));
+    }
+  });
+
+  it("weight: Heavy Metal powers Heavy Slam, Light Metal weakens it", () => {
+    expect(form("보스로라").weight).toBe(360);
+    const heavy = eff("보스로라", ["헤비메탈"], "헤비봄버")!;
+    expect(heavy.power).toBe(120);
+    expect(heavy.stab).toBe(1.5);
+    const light = eff("레지스틸", ["라이트메탈"], "헤비봄버")!.power;
+    expect(light).toBeLessThan(eff("레지스틸", ["클리어바디"], "헤비봄버")!.power);
+  });
+
+  it("Body Purge is never recommended with Heavy Slam / Heat Crash", () => {
+    const weight = new Set([mv("헤비봄버"), mv("히트스탬프")]);
+    for (const s of dex.species.filter((x) => x.starter && x.form === 0)) {
+      const owned = fullyUnlocked(dex, s);
+      for (const f of builder.pickableForms(owned)) {
+        const c = builder.build(owned, f);
+        for (const b of [c.moveset, ...Object.values(c.builds).map((x) => x.moveset)]) {
+          const fids = b.map((m) => m.fid);
+          expect(fids.includes(mv("바디퍼지")) && fids.some((x) => weight.has(x)), f.name).toBe(false);
+        }
+      }
+    }
+  });
+
+  it("Hidden Power type follows the IVs", () => {
+    expect(hiddenPowerType(dex, [31, 31, 31, 31, 31, 31])).toBe(dex.fid("type", "악"));
+    expect(hiddenPowerType(dex, [30, 30, 30, 30, 30, 30])).toBe(dex.fid("type", "격투"));
+  });
+});
+
+describe("type-dependent moves and build", () => {
+  it("Curse is a support move only for Ghost types", () => {
+    expect(isSupportMove(ctxOf("팬텀", []), mv("저주"))).toBe(true);
+    expect(isSupportMove(ctxOf("야도란", []), mv("저주"))).toBe(false);
+  });
+
+  it("non-Ghost Curse is attack and defense setup (Slowbro: physical tank setup, not disruption)", () => {
+    const slowbro = cand("야도란");
+    expect(slowbro.usage.build.focus).toBe("defense");
+    expect(slowbro.roles.physTank.reasons.some((r) => r.refs?.includes(mv("저주")))).toBe(true);
+    expect(slowbro.roles.support.reasons.some((r) => r.refs?.includes(mv("저주")))).toBe(false);
+  });
+
+  it("a defensive tank with 3+ disruption moves also supports (Articuno); fewer stays a tank", () => {
+    const articuno = cand("프리져");
+    expect(articuno.usage.build.focus).toBe("defense");
+    expect(["physTank", "specTank"]).toContain(articuno.primaryRole);
+    expect(articuno.usage.secondaryRoles).toEqual(["support"]);
+    for (const n of ["블래키", "해피너스", "야도란"]) {
+      expect(cand(n).usage.build.focus, n).toBe("defense");
+      expect(cand(n).usage.secondaryRoles, n).toEqual([]);
+    }
+  });
+});

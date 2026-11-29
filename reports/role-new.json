@@ -1,0 +1,9946 @@
+[
+ {
+  "name": "이상해꽃",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 꽃잎댄스·오물웨이브 · 랭크업 성장 · 특성 시너지 심록 · 메가진화·폼 변화로 주 분류가 바뀜"
+ },
+ {
+  "name": "메가이상해꽃",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 꽃잎댄스·오물웨이브 · 랭크업 성장"
+ },
+ {
+  "name": "거다이맥스 이상해꽃",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 더스트슈트·쑥쑥봄버 · 랭크업 성장"
+ },
+ {
+  "name": "리자몽",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "spread",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 에어로블라스트·화염방사 · 랭크업 분발 · 특성 시너지 맹화 · 메가진화·폼 변화로 주 분류가 바뀜"
+ },
+ {
+  "name": "메가리자몽X",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 원념의칼·드래곤클로 · 랭크업 용의춤 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "메가리자몽Y",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 에어로블라스트·화염방사 · 랭크업 분발"
+ },
+ {
+  "name": "거다이맥스 리자몽",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 에어로블라스트·화염방사 · 랭크업 분발"
+ },
+ {
+  "name": "거북왕",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 근원의파동·아머캐논 · 랭크업 껍질깨기 · 특성 시너지 급류"
+ },
+ {
+  "name": "메가거북왕",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 근원의파동·파동탄 · 랭크업 껍질깨기 · 특성 시너지 메가런처"
+ },
+ {
+  "name": "거다이맥스 거북왕",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 근원의파동·아머캐논 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "버터플",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 찬바람폭풍·벌레의야단법석 · 랭크업 나비춤"
+ },
+ {
+  "name": "거다이맥스 버터플",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 찬바람폭풍·벌레의야단법석 · 랭크업 나비춤"
+ },
+ {
+  "name": "독침붕",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 공격지령·포이즌액셀 · 랭크업 승리의춤 · 특성 시너지 벌레의알림"
+ },
+ {
+  "name": "메가독침붕",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 포이즌액셀·공격지령 · 랭크업 승리의춤"
+ },
+ {
+  "name": "피죤투",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 능력치가 높지만 특수 기술 구성이 2.1배 강해 특수형으로 평가 · 특수 주력기 폭음파·찬바람폭풍 · 랭크업 명상 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "메가피죤투",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 폭음파·찬바람폭풍 · 랭크업 명상 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "레트라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 이판사판태클·사이코팽 · 랭크업 칼춤 · 특성 시너지 의욕·옹골찬턱"
+ },
+ {
+  "name": "깨비드릴조",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 하이퍼드릴·둥실둥실폴 · 랭크업 칼춤"
+ },
+ {
+  "name": "아보크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "sweeperPhys",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 더스트슈트·파워휩 · 랭크업 용의춤"
+ },
+ {
+  "name": "라이츄",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 볼트태클·웨이브태클 · 랭크업 벌크업 · 특성 시너지 트랜지스터 · 메가진화·폼 변화로 주 분류가 바뀜"
+ },
+ {
+  "name": "메가라이츄X",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 볼트태클·웨이브태클 · 랭크업 벌크업"
+ },
+ {
+  "name": "메가라이츄Y",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 10만볼트·문포스 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "고지",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 지진·파워풀에지 · 랭크업 칼춤"
+ },
+ {
+  "name": "니드퀸",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 사우전드웨이브·독침천발 · 랭크업 저주 · 특성 시너지 우격다짐 · 겸용 예외 목록"
+ },
+ {
+  "name": "니드킹",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 포이즌액셀·단애의칼 · 랭크업 용의춤 · 특성 시너지 근성·우격다짐 · 겸용 예외 목록"
+ },
+ {
+  "name": "나인테일",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [],
+  "focus": "balanced",
+  "note": "특수 주력기 불대문자·문포스 · 랭크업 반딧불"
+ },
+ {
+  "name": "크로뱃",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "sweeperPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 둥실둥실폴·페이탈클로 · 랭크업 칼춤"
+ },
+ {
+  "name": "라플레시아",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 꽃잎댄스·오물폭탄 · 랭크업 성장"
+ },
+ {
+  "name": "아르코",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 꽃잎댄스·오물폭탄 · 랭크업 성장"
+ },
+ {
+  "name": "파라섹트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 쑥쑥봄버·흡혈 · 랭크업 성장"
+ },
+ {
+  "name": "도나리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 오물폭탄·벌레의야단법석 · 랭크업 나비춤"
+ },
+ {
+  "name": "닥트리오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 들이받기·베어가르기 · 랭크업 칼춤"
+ },
+ {
+  "name": "페르시온",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 베어가르기·하트스탬프 · 랭크업 칼춤 · 특성 시너지 테크니션·단단한발톱"
+ },
+ {
+  "name": "골덕",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 파도타기·신비의힘 · 랭크업 신비의힘"
+ },
+ {
+  "name": "저승갓숭",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·코멧펀치 · 랭크업 배수의진 · 특성 시너지 철주먹"
+ },
+ {
+  "name": "윈디",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 성스러운불꽃·역린 · 랭크업 용의춤"
+ },
+ {
+  "name": "강챙이",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 엄청난힘·이판사판태클 · 랭크업 배북"
+ },
+ {
+  "name": "왕구리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [],
+  "focus": "balanced",
+  "note": "특수 주력기 하이드로펌프·번개폭풍"
+ },
+ {
+  "name": "후딘",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 사이코브레이크·냉동빔 · 랭크업 명상"
+ },
+ {
+  "name": "메가후딘",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 사이코브레이크·냉동빔 · 랭크업 명상"
+ },
+ {
+  "name": "괴력몬",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 드레인펀치·빙산바람 · 랭크업 벌크업 · 특성 시너지 근성"
+ },
+ {
+  "name": "거다이맥스 괴력몬",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 드레인펀치·빙산바람 · 랭크업 벌크업 · 특성 시너지 근성"
+ },
+ {
+  "name": "우츠보트",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 더스트슈트·쑥쑥봄버 · 랭크업 똬리틀기 · 특성 시너지 플라워기프트 · 메가진화·폼 변화로 주 분류가 바뀜"
+ },
+ {
+  "name": "메가우츠보트",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 리프스톰·오물웨이브 · 랭크업 성장 · 겸용: 능력치 근접, 쓸 만한 물리기 5개, 물리 랭크업"
+ },
+ {
+  "name": "독파리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 악독사슬·파도타기"
+ },
+ {
+  "name": "딱구리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "boss",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 양날박치기·지진 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "날쌩마",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 불꽃채찍·들이받기 · 랭크업 승리의춤 · 특성 시너지 불꽃의갈기"
+ },
+ {
+  "name": "야도란",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 미래예지·참방참방서핑 · 랭크업 신비의힘"
+ },
+ {
+  "name": "메가야도란",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 미래예지·참방참방서핑 · 랭크업 신비의힘"
+ },
+ {
+  "name": "야도킹",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 미래예지·참방참방서핑 · 랭크업 신비의힘"
+ },
+ {
+  "name": "자포코일",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "spread",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 10만볼트·러스터캐논"
+ },
+ {
+  "name": "파오리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 브레이브버드·덩굴방망이 · 랭크업 승리의춤"
+ },
+ {
+  "name": "두트리오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 하이퍼드릴·둥실둥실폴 · 랭크업 칼춤"
+ },
+ {
+  "name": "쥬레곤",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 참방참방서핑·냉동빔 · 특성 시너지 수포"
+ },
+ {
+  "name": "질뻐기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 포이즌액셀·기습 · 랭크업 저주"
+ },
+ {
+  "name": "파르셀",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 고드름떨구기·셸블레이드 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "팬텀",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "fastSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 오물웨이브·섀도볼 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "메가팬텀",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 오물웨이브·섀도볼 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "거다이맥스 팬텀",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 오물웨이브·섀도볼 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "강철톤",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 지진·다이아스톰 · 랭크업 똬리틀기 · 특성 시너지 바위나르기"
+ },
+ {
+  "name": "메가강철톤",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 지진·다이아스톰 · 랭크업 똬리틀기 · 특성 시너지 모래의힘"
+ },
+ {
+  "name": "슬리퍼",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": null,
+  "roles": [],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 미래예지·아그아그존 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "킹크랩",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 집게해머·페이탈클로 · 랭크업 칼춤 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "거다이맥스 킹크랩",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 집게해머·드래곤해머 · 랭크업 칼춤 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "붐볼",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 라이트닝드라이브·크로스플레임 · 랭크업 나쁜음모 · 특성 시너지 트랜지스터"
+ },
+ {
+  "name": "나시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 리프스톰·루미나콜리전 · 랭크업 성장"
+ },
+ {
+  "name": "텅구리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 분함의발구르기·양날박치기 · 랭크업 칼춤"
+ },
+ {
+  "name": "내룸벨트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 이판사판태클·불꽃채찍 · 랭크업 벌크업"
+ },
+ {
+  "name": "또도가스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [],
+  "focus": "defense",
+  "note": "물리 능력치가 높지만 특수 기술 구성이 2.0배 강해 특수형으로 평가 · 특수 주력기 악독사슬·열탕"
+ },
+ {
+  "name": "거대코뿌리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "spread",
+   "boss",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 암석포·지진 · 랭크업 칼춤"
+ },
+ {
+  "name": "덩쿠림보",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 기가드레인·파괴광선 · 랭크업 성장"
+ },
+ {
+  "name": "캥카",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 비장의무기·역린 · 랭크업 그로우펀치 · 특성 시너지 테크니션"
+ },
+ {
+  "name": "메가캥카",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 비장의무기·역린 · 랭크업 그로우펀치 · 특성 시너지 테크니션"
+ },
+ {
+  "name": "킹드라",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 드래곤에너지·노려맞히기 · 랭크업 브레이브차지 · 겸용 예외 목록"
+ },
+ {
+  "name": "왕콘치",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 아가미물기·썬더다이브 · 랭크업 용의춤"
+ },
+ {
+  "name": "아쿠스타",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 파도타기·사이코키네시스 · 랭크업 신비의힘"
+ },
+ {
+  "name": "메가아쿠스타",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "물리형 고정 (설정)"
+ },
+ {
+  "name": "핫삼",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 마지막일침·아이언헤드 · 랭크업 칼춤 · 특성 시너지 테크니션·단단한발톱"
+ },
+ {
+  "name": "메가핫삼",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 마지막일침·아이언헤드 · 랭크업 칼춤 · 특성 시너지 테크니션·단단한발톱"
+ },
+ {
+  "name": "사마자르",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 파워풀에지·시저크로스 · 랭크업 칼춤 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "쁘사이저",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 흡혈·들이받기 · 랭크업 칼춤"
+ },
+ {
+  "name": "메가쁘사이저",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 난동부리기·들이받기 · 랭크업 칼춤 · 특성 시너지 스카이스킨"
+ },
+ {
+  "name": "켄타로스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 기가임팩트·플레어드라이브 · 랭크업 분발 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "갸라도스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 화룡점정·아쿠아테일 · 랭크업 용의춤"
+ },
+ {
+  "name": "메가갸라도스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 탁쳐서떨구기·화룡점정 · 랭크업 용의춤"
+ },
+ {
+  "name": "라프라스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 열탕·냉동빔 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "거다이맥스 라프라스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 열탕·냉동빔 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "메타몽",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기"
+ },
+ {
+  "name": "샤미드",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 파도타기·폭음파 · 랭크업 배수의진"
+ },
+ {
+  "name": "쥬피썬더",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 10만볼트·폭음파 · 랭크업 배수의진 · 특성 시너지 트랜지스터"
+ },
+ {
+  "name": "부스터",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 플레어드라이브·비장의무기 · 랭크업 배수의진 · 특성 시너지 근성"
+ },
+ {
+  "name": "에브이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 미래예지·폭음파 · 랭크업 배수의진"
+ },
+ {
+  "name": "블래키",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 깨물어부수기·비장의무기 · 랭크업 배수의진"
+ },
+ {
+  "name": "리피아",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 리프블레이드·비장의무기 · 랭크업 배수의진"
+ },
+ {
+  "name": "글레이시아",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 냉동빔·폭음파 · 랭크업 배수의진"
+ },
+ {
+  "name": "님피아",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 폭음파·꽁꽁프로스트 · 랭크업 배수의진 · 특성 시너지 페어리스킨"
+ },
+ {
+  "name": "폴리곤Z",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 테크노버스터·화염방사 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "암스타",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 스팀버스트·파워젬 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "투구푸스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 파워풀에지·집게해머 · 랭크업 칼춤 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "프테라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 화룡점정·양날박치기 · 랭크업 저주"
+ },
+ {
+  "name": "메가프테라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 양날박치기·화룡점정 · 랭크업 저주 · 특성 시너지 단단한발톱·바위나르기"
+ },
+ {
+  "name": "프리져",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "secondary": [
+   "support"
+  ],
+  "note": "특수 주력기 에어로블라스트·냉동빔 · 랭크업 명상"
+ },
+ {
+  "name": "썬더",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 찬바람폭풍·10만볼트 · 랭크업 명상"
+ },
+ {
+  "name": "파이어",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 에어로블라스트·오버히트 · 랭크업 명상"
+ },
+ {
+  "name": "망나뇽",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 드래곤해머·신속 · 랭크업 용의춤 · 특성 시너지 스카이스킨 · 겸용: 쓸 만한 특수기 2개, 특수 랭크업, 특수 특성 시너지 · 겸용 예외 목록 · 메가진화·폼 변화로 주 분류가 바뀜"
+ },
+ {
+  "name": "메가망나뇽",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "specTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 파괴광선·용의파동 · 랭크업 명상 · 특성 시너지 스카이스킨 · 겸용 예외 목록"
+ },
+ {
+  "name": "뮤츠",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 포톤가이저·문포스 · 랭크업 명상 · 메가진화·폼 변화로 주 분류가 바뀜"
+ },
+ {
+  "name": "메가뮤츠X",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 포톤가이저·천둥차기 · 랭크업 저주"
+ },
+ {
+  "name": "메가뮤츠Y",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 포톤가이저·문포스 · 랭크업 명상"
+ },
+ {
+  "name": "뮤",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 포톤가이저·아스트랄비트 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "메가니움",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 꽃잎댄스·문포스 · 랭크업 성장 · 특성 시너지 심록"
+ },
+ {
+  "name": "메가메가니움",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 꽃잎댄스·문포스 · 랭크업 성장"
+ },
+ {
+  "name": "블레이범",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "fastSpec",
+   "spread"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 오버히트·라이트닝드라이브 · 랭크업 분발"
+ },
+ {
+  "name": "장크로다일",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 아쿠아테일·필살앞니 · 랭크업 용의춤 · 특성 시너지 우격다짐·옹골찬턱"
+ },
+ {
+  "name": "메가장크로다일",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 필살앞니·아쿠아테일 · 랭크업 용의춤 · 특성 시너지 드래곤스킨·옹골찬턱"
+ },
+ {
+  "name": "다꼬리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 이판사판태클·힘껏펀치 · 랭크업 정리정돈"
+ },
+ {
+  "name": "야부엉",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 폭음파·싱크로노이즈 · 랭크업 브레이브차지 · 특성 시너지 스카이스킨"
+ },
+ {
+  "name": "레디안",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 꽃가루경단·에어슬래시"
+ },
+ {
+  "name": "아리아도스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 공격지령·독찌르기 · 랭크업 칼춤 · 특성 시너지 벌레의알림"
+ },
+ {
+  "name": "랜턴",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "spread",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 썬더프리즌·하이드로펌프 · 랭크업 반딧불"
+ },
+ {
+  "name": "픽시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 문포스·대지의힘 · 랭크업 명상"
+ },
+ {
+  "name": "메가픽시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 문포스·대지의힘 · 랭크업 명상"
+ },
+ {
+  "name": "푸크린",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ],
+  "focus": "offense",
+  "note": "특수 능력치가 높지만 물리 기술 구성이 1.9배 강해 물리형으로 평가 · 물리 주력기 이판사판태클·치근거리기 · 랭크업 저주 · 특성 시너지 천하장사"
+ },
+ {
+  "name": "토게키스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 옛노래·참방참방서핑 · 랭크업 나쁜음모 · 특성 시너지 페어리스킨"
+ },
+ {
+  "name": "네이티오",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 미래예지·문포스 · 랭크업 나쁜음모 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "전룡",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 파라볼라차지·코어퍼니셔 · 랭크업 반딧불"
+ },
+ {
+  "name": "메가전룡",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 코어퍼니셔·파라볼라차지 · 랭크업 반딧불"
+ },
+ {
+  "name": "솜솜코",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 쑥쑥봄버·둥실둥실폴 · 랭크업 칼춤"
+ },
+ {
+  "name": "겟핸보숭",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 비장의무기·힘껏펀치 · 랭크업 칼춤"
+ },
+ {
+  "name": "해루미",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 솔라빔·불꽃춤 · 랭크업 나비춤"
+ },
+ {
+  "name": "메가자리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 찬바람폭풍·벌레의야단법석 · 랭크업 나쁜음모 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "누오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "boss",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 지진·아쿠아테일 · 랭크업 저주"
+ },
+ {
+  "name": "돈크로우",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 둥실둥실폴·암흑강타 · 랭크업 정리정돈"
+ },
+ {
+  "name": "무우마직",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 섀도레이·문포스 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "안농 (A)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 신비의힘·원시의힘 · 랭크업 신비의힘"
+ },
+ {
+  "name": "키키링",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 폭음파·사이코키네시스 · 랭크업 신비의힘"
+ },
+ {
+  "name": "쏘콘",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 휠스핀·흡혈 · 랭크업 저주"
+ },
+ {
+  "name": "노고고치 (두 마디 폼)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 하이퍼드릴·매지컬액셀 · 랭크업 똬리틀기"
+ },
+ {
+  "name": "글라이온",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 지진·파워풀에지 · 랭크업 칼춤 · 특성 시너지 독폭주"
+ },
+ {
+  "name": "그랑블루",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 비장의무기·역린 · 랭크업 칼춤 · 특성 시너지 페어리스킨"
+ },
+ {
+  "name": "침바루",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 아가미물기·더스트슈트 · 랭크업 칼춤"
+ },
+ {
+  "name": "단단지",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 스톤에지·벌레먹기 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "헤라크로스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·메가혼 · 랭크업 칼춤 · 특성 시너지 테크니션"
+ },
+ {
+  "name": "메가헤라크로스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·메가혼 · 랭크업 칼춤 · 특성 시너지 테크니션"
+ },
+ {
+  "name": "포푸니라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 DD래리어트·인파이트 · 랭크업 손톱갈기 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "다투곰",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 단애의칼·난동부리기 · 랭크업 칼춤"
+ },
+ {
+  "name": "마그카르고",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 파워젬·솔라빔 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "맘모꾸리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 단애의칼·빙산바람 · 랭크업 저주"
+ },
+ {
+  "name": "코산호",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 열탕·파워젬 · 랭크업 명상"
+ },
+ {
+  "name": "대포무노",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 하이드로펌프·파괴광선 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "딜리버드",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 능력치가 높지만 물리 기술 구성이 3.5배 강해 물리형으로 평가 · 물리 주력기 블리자드랜스·둥실둥실폴 · 랭크업 승리의춤 · 특성 시너지 천하장사"
+ },
+ {
+  "name": "무장조",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 거수참·부리캐논 · 랭크업 칼춤 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "메가무장조",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 거수참·부리캐논 · 랭크업 칼춤 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "헬가",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 타오르는분노·화염방사 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "메가헬가",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 타오르는분노·화염방사 · 랭크업 나쁜음모 · 특성 시너지 선파워"
+ },
+ {
+  "name": "코리갑",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 지진·비장의무기 · 랭크업 벌크업"
+ },
+ {
+  "name": "신비록",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 레이징불·무릎차기 · 랭크업 칼춤"
+ },
+ {
+  "name": "루브도",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 소금절이 · 특성 시너지 테크니션"
+ },
+ {
+  "name": "시라소몬",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 천둥차기·코멧펀치 · 랭크업 승리의춤 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "홍수몬",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 힘껏펀치·코멧펀치 · 랭크업 승리의춤 · 특성 시너지 철주먹"
+ },
+ {
+  "name": "카포에라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·DD래리어트 · 랭크업 승리의춤 · 특성 시너지 테크니션"
+ },
+ {
+  "name": "루주라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 러스터퍼지·프리즈드라이 · 랭크업 나비춤"
+ },
+ {
+  "name": "에레키블",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 번개펀치·불꽃채찍 · 랭크업 기어체인지 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "마그마번",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 푸른불꽃·에너지볼 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "밀탱크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 누르기·10만마력 · 랭크업 벌크업"
+ },
+ {
+  "name": "라이코",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 라이트닝드라이브·신통력 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "앤테이",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 성스러운불꽃·지진 · 랭크업 용의춤"
+ },
+ {
+  "name": "스이쿤",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 스팀버스트·냉동빔 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "마기라스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 다이아스톰·기가임팩트 · 랭크업 용의춤"
+ },
+ {
+  "name": "메가마기라스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 다이아스톰·기가임팩트 · 랭크업 용의춤"
+ },
+ {
+  "name": "루기아",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 어시스트파워·에어로블라스트 · 랭크업 명상 · 겸용 예외 목록"
+ },
+ {
+  "name": "칠색조",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 부리캐논·성스러운불꽃 · 랭크업 용의춤"
+ },
+ {
+  "name": "세레비",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 포톤가이저·리프스톰 · 랭크업 나비춤"
+ },
+ {
+  "name": "나무킹",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 시드플레어·스케일노이즈 · 랭크업 나쁜음모 · 특성 시너지 심록"
+ },
+ {
+  "name": "메가나무킹",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 스케일노이즈·시드플레어 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "번치코",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 화염볼·인파이트 · 랭크업 벌크업"
+ },
+ {
+  "name": "메가번치코",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 화염볼·인파이트 · 랭크업 벌크업"
+ },
+ {
+  "name": "대짱이",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "boss",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 웨이브태클·단애의칼 · 랭크업 저주 · 특성 시너지 급류"
+ },
+ {
+  "name": "메가대짱이",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 단애의칼·웨이브태클 · 랭크업 저주"
+ },
+ {
+  "name": "그라에나",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 탁쳐서떨구기·인파이트 · 랭크업 승리의춤 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "직구리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 이판사판태클·10만마력 · 랭크업 정리정돈"
+ },
+ {
+  "name": "뷰티플라이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 벌레의야단법석·찬바람폭풍 · 랭크업 나비춤 · 특성 시너지 벌레의알림"
+ },
+ {
+  "name": "독케일",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 악독사슬·벌레의야단법석 · 랭크업 나비춤"
+ },
+ {
+  "name": "로파파",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 잠재댄스·사과산 · 랭크업 나비춤"
+ },
+ {
+  "name": "다탱구",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 도각참·리프블레이드 · 랭크업 칼춤 · 특성 시너지 예리함"
+ },
+ {
+  "name": "스왈로",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 브레이브버드·들이받기 · 랭크업 배수의진 · 특성 시너지 근성"
+ },
+ {
+  "name": "패리퍼",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 스팀버스트·폭풍 · 랭크업 명상"
+ },
+ {
+  "name": "가디안",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 미래예지·문포스 · 랭크업 배수의진"
+ },
+ {
+  "name": "메가가디안",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 하이퍼보이스·미래예지 · 랭크업 배수의진 · 특성 시너지 페어리스킨"
+ },
+ {
+  "name": "엘레이드",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 사이코블레이드·성스러운칼 · 랭크업 배수의진 · 특성 시너지 예리함"
+ },
+ {
+  "name": "메가엘레이드",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 사이코블레이드·성스러운칼 · 랭크업 배수의진 · 특성 시너지 예리함"
+ },
+ {
+  "name": "비나방",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 에어로블라스트·꽃가루경단 · 랭크업 나비춤 · 특성 시너지 수포"
+ },
+ {
+  "name": "버섯모",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 힘껏펀치·쑥쑥봄버 · 랭크업 성장 · 특성 시너지 근성·테크니션"
+ },
+ {
+  "name": "게을킹",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "boss",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 메가톤킥·힘껏펀치 · 랭크업 저주"
+ },
+ {
+  "name": "아이스크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 벌레먹기·제비반환 · 랭크업 껍질깨기 · 특성 시너지 테크니션"
+ },
+ {
+  "name": "껍질몬",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 그림자꿰매기·흡혈 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "폭음룡",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 폭음파·물거품아리아 · 랭크업 플레어송 · 특성 시너지 펑크록"
+ },
+ {
+  "name": "하리뭉",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 힘껏펀치·히트스탬프 · 랭크업 배북"
+ },
+ {
+  "name": "마릴리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "특수 능력치가 높지만 물리 기술 구성이 2.0배 강해 물리형으로 평가 · 물리 주력기 아쿠아테일·치근거리기 · 랭크업 벌크업 · 특성 시너지 천하장사"
+ },
+ {
+  "name": "대코파스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 파워젬·러스터캐논 · 랭크업 명상"
+ },
+ {
+  "name": "델케티",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 V제너레이트 · 랭크업 정리정돈 · 특성 시너지 노말스킨"
+ },
+ {
+  "name": "깜까미",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "fastPhys",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 깜짝베기·섀도클로 · 랭크업 벌크업"
+ },
+ {
+  "name": "메가깜까미",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 섀도볼·파워젬 · 랭크업 명상"
+ },
+ {
+  "name": "입치트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 매지컬액셀·아이언헤드 · 랭크업 칼춤 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "메가입치트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 매지컬액셀·지진 · 랭크업 칼춤 · 특성 시너지 천하장사"
+ },
+ {
+  "name": "보스로라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 양날박치기·헤비봄버 · 랭크업 저주"
+ },
+ {
+  "name": "메가보스로라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 헤비봄버·양날박치기 · 랭크업 저주 · 특성 시너지 바위나르기"
+ },
+ {
+  "name": "요가램",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 무릎차기·사념의박치기 · 랭크업 분발 · 특성 시너지 순수한힘"
+ },
+ {
+  "name": "메가요가램",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 포톤가이저·무릎차기 · 랭크업 분발 · 특성 시너지 순수한힘"
+ },
+ {
+  "name": "썬더볼트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 라이트닝드라이브·열풍 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "메가썬더볼트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 라이트닝드라이브·열풍 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "플러시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 방전·화염방사 · 랭크업 반딧불"
+ },
+ {
+  "name": "마이농",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 방전·반짝반짝스톰 · 랭크업 반딧불"
+ },
+ {
+  "name": "볼비트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 덤벼들기·이판사판태클 · 랭크업 승리의춤"
+ },
+ {
+  "name": "네오비트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 벌레의야단법석·콸콸오라 · 랭크업 나비춤"
+ },
+ {
+  "name": "꿀꺽몬",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "specTank",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 악독사슬·대지의힘 · 랭크업 명상"
+ },
+ {
+  "name": "샤크니아",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 아쿠아브레이크·깨물어부수기 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "메가샤크니아",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 깨물어부수기·아쿠아브레이크 · 특성 시너지 옹골찬턱"
+ },
+ {
+  "name": "고래왕",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 스팀버스트·파괴광선 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "폭타",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 푸른불꽃·대지의힘 · 겸용: 능력치 근접, 쓸 만한 물리기 3개, 물리 랭크업"
+ },
+ {
+  "name": "메가폭타",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 푸른불꽃·대지의힘 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "코터스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 화염방사·하이드로스팀 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "피그킹",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 와이드포스·트림 · 랭크업 반딧불"
+ },
+ {
+  "name": "얼루기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": null,
+  "roles": [],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 난동부리기·V제너레이트 · 랭크업 분발"
+ },
+ {
+  "name": "플라이곤",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 역린·사우전드애로 · 랭크업 용의춤"
+ },
+ {
+  "name": "밤선인",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 덩굴방망이·기어오르기 · 랭크업 성장"
+ },
+ {
+  "name": "파비코리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 에어로블라스트·폭음파 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "메가파비코리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 폭음파·용의파동 · 랭크업 브레이브차지 · 특성 시너지 페어리스킨"
+ },
+ {
+  "name": "쟝고",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 신속·들이받기 · 랭크업 칼춤 · 특성 시너지 독폭주"
+ },
+ {
+  "name": "세비퍼",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 트림·냉동빔 · 랭크업 배수의진 · 겸용: 능력치 근접, 쓸 만한 물리기 4개, 물리 랭크업"
+ },
+ {
+  "name": "루나톤",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 미래예지·섀도레이 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "솔록",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 파워풀에지·배리어러시 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "메깅",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "boss",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 지진·아쿠아테일 · 랭크업 용의춤"
+ },
+ {
+  "name": "가재장군",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 집게해머·기습 · 랭크업 칼춤 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "점토도리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 대지의힘·파괴광선 · 랭크업 신비의힘"
+ },
+ {
+  "name": "릴리요",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 파워젬·에너지볼 · 랭크업 메테오빔"
+ },
+ {
+  "name": "아말도",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 만나자마자·파워풀에지 · 랭크업 용의춤"
+ },
+ {
+  "name": "밀로틱",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 스팀버스트·문포스 · 랭크업 명상"
+ },
+ {
+  "name": "캐스퐁",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 폭음파·분화 · 랭크업 나비춤"
+ },
+ {
+  "name": "캐스퐁 (태양의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 분화·폭음파 · 랭크업 나비춤"
+ },
+ {
+  "name": "캐스퐁 (빗방울의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 하이드로스팀·폭음파 · 랭크업 나비춤"
+ },
+ {
+  "name": "캐스퐁 (설운의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 눈보라·폭음파 · 랭크업 나비춤"
+ },
+ {
+  "name": "켈리몬",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 멀티어택·파워휩 · 랭크업 똬리틀기"
+ },
+ {
+  "name": "다크펫",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 섀도스틸·업어후리기 · 랭크업 정리정돈"
+ },
+ {
+  "name": "메가다크펫",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 섀도스틸·업어후리기 · 랭크업 정리정돈"
+ },
+ {
+  "name": "야느와르몽",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 분노의주먹·드레인펀치 · 랭크업 벌크업"
+ },
+ {
+  "name": "트로피우스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 리프스톰·대지의힘 · 랭크업 성장"
+ },
+ {
+  "name": "앱솔",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 기습·성스러운칼 · 랭크업 칼춤 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "메가앱솔",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 기습·성스러운칼 · 랭크업 칼춤"
+ },
+ {
+  "name": "메가앱솔Z",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 깜짝베기·성스러운칼 · 랭크업 칼춤 · 특성 시너지 예리함"
+ },
+ {
+  "name": "마자용",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기"
+ },
+ {
+  "name": "얼음귀신",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 냉동빔·블러드문 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "메가얼음귀신",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 블러드문·반짝반짝스톰 · 랭크업 나쁜음모 · 특성 시너지 프리즈스킨"
+ },
+ {
+  "name": "눈여아",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 냉동빔·블러드문 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "메가눈여아",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 냉동빔·블러드문 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "씨카이저",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 스팀버스트·프리즈드라이"
+ },
+ {
+  "name": "헌테일",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 아쿠아테일·셸암즈 · 랭크업 똬리틀기"
+ },
+ {
+  "name": "분홍장이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 노려맞히기·셸암즈 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "시라칸",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 웨이브태클·다이아스톰 · 랭크업 용의춤"
+ },
+ {
+  "name": "사랑동이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": null,
+  "roles": [],
+  "focus": "balanced",
+  "note": "특수 주력기 하이드로펌프·콸콸오라"
+ },
+ {
+  "name": "보만다",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 역린·대격분 · 랭크업 용의춤"
+ },
+ {
+  "name": "메가보만다",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 이판사판태클·역린 · 랭크업 용의춤 · 특성 시너지 스카이스킨"
+ },
+ {
+  "name": "메타그로스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 배리어러시·코멧펀치 · 랭크업 기어체인지 · 특성 시너지 철주먹"
+ },
+ {
+  "name": "메가메타그로스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 배리어러시·코멧펀치 · 랭크업 기어체인지 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "레지락",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 스톤에지·엄청난힘 · 랭크업 저주"
+ },
+ {
+  "name": "레지아이스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 냉동빔·파괴광선 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "레지스틸",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 거대해머·엄청난힘 · 랭크업 저주 · 특성 시너지 강철정신"
+ },
+ {
+  "name": "라티아스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 코어퍼니셔·어시스트파워 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "메가라티아스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 코어퍼니셔·어시스트파워 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "라티오스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 코어퍼니셔·어시스트파워 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "메가라티오스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 코어퍼니셔·어시스트파워 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "가이오가",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 근원의파동·꽁꽁프로스트 · 랭크업 명상"
+ },
+ {
+  "name": "원시가이오가",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 근원의파동·꽁꽁프로스트 · 랭크업 명상"
+ },
+ {
+  "name": "그란돈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 단애의칼·솔라블레이드 · 랭크업 벌크업"
+ },
+ {
+  "name": "원시그란돈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 히트스탬프·솔라블레이드 · 랭크업 벌크업"
+ },
+ {
+  "name": "레쿠쟈",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 화룡점정·V제너레이트 · 랭크업 용의춤 · 겸용: 능력치 근접, 쓸 만한 특수기 4개, 특수 랭크업"
+ },
+ {
+  "name": "메가레쿠쟈",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 화룡점정·V제너레이트 · 랭크업 용의춤 · 겸용: 능력치 근접, 쓸 만한 특수기 4개, 특수 랭크업"
+ },
+ {
+  "name": "지라치",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 파멸의소원·미래예지 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "테오키스 (노말폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 사이코부스트·파괴광선 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "테오키스 (어택폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 사이코부스트·파괴광선 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "테오키스 (디펜스폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 사이코부스트·파괴광선 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "테오키스 (스피드폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 사이코부스트·파괴광선 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "토대부기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 쑥쑥봄버·들이받기 · 랭크업 껍질깨기 · 특성 시너지 심록"
+ },
+ {
+  "name": "초염몽",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 대격분·인파이트 · 랭크업 그로우펀치 · 특성 시너지 철주먹 · 겸용: 능력치 근접, 쓸 만한 특수기 4개, 특수 랭크업"
+ },
+ {
+  "name": "엠페르트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 스팀버스트·러스터캐논 · 랭크업 분발 · 특성 시너지 급류"
+ },
+ {
+  "name": "찌르호크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 아프로브레이크·브레이브버드 · 랭크업 벌크업 · 특성 시너지 이판사판"
+ },
+ {
+  "name": "메가찌르호크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 엄청난힘·브레이브버드 · 랭크업 벌크업"
+ },
+ {
+  "name": "비버통",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 신속·아쿠아스텝 · 랭크업 칼춤"
+ },
+ {
+  "name": "귀뚤톡크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 시저크로스·베어가르기 · 랭크업 승리의춤 · 특성 시너지 예리함·테크니션"
+ },
+ {
+  "name": "렌트라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 뇌격·천둥차기 · 특성 시너지 근성"
+ },
+ {
+  "name": "로즈레이드",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "specTank",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 꽃잎댄스·애시드봄 · 랭크업 나비춤 · 특성 시너지 테크니션"
+ },
+ {
+  "name": "램펄드",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 양날박치기·플레어드라이브 · 랭크업 용의춤"
+ },
+ {
+  "name": "바리톱스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 다이아스톰·아이언헤드 · 랭크업 저주"
+ },
+ {
+  "name": "나메일",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 벌레의야단법석·에어슬래시 · 랭크업 나비춤 · 특성 시너지 벌레의알림"
+ },
+ {
+  "name": "비퀸",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 둥실둥실폴·공격지령 · 랭크업 손톱갈기"
+ },
+ {
+  "name": "파치리스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 썬더프리즌·꽁꽁프로스트"
+ },
+ {
+  "name": "플로젤",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 웨이브태클·썬더다이브 · 랭크업 벌크업"
+ },
+ {
+  "name": "체리버",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [],
+  "focus": "offense",
+  "note": "특수 주력기 솔라빔·열풍 · 랭크업 성장"
+ },
+ {
+  "name": "깝질무 (동쪽바다의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 스팀버스트·꽁꽁프로스트"
+ },
+ {
+  "name": "둥실라이드",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "sweeperSpec",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 데스윙·깜짝헤드 · 랭크업 명상"
+ },
+ {
+  "name": "이어롭",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [],
+  "focus": "offense",
+  "note": "물리 주력기 박치기·무릎차기 · 랭크업 칼춤"
+ },
+ {
+  "name": "메가이어롭",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 무릎차기·박치기 · 랭크업 칼춤"
+ },
+ {
+  "name": "몬냥이",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 신속·10만마력 · 랭크업 칼춤"
+ },
+ {
+  "name": "치렁",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "sweeperSpec",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 섬뜩한주문·폭음파 · 랭크업 플레어송 · 특성 시너지 펑크록"
+ },
+ {
+  "name": "메가치렁",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "sweeperSpec",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 섬뜩한주문·폭음파 · 랭크업 플레어송 · 특성 시너지 펑크록"
+ },
+ {
+  "name": "스컹탱크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 페이탈클로·불꽃채찍 · 랭크업 손톱갈기"
+ },
+ {
+  "name": "동탁군",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 배리어러시·헤비봄버"
+ },
+ {
+  "name": "꼬지모",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 양날박치기·쑥쑥봄버 · 랭크업 칼춤"
+ },
+ {
+  "name": "마임맨",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "spread",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 문포스·루미나콜리전 · 랭크업 명상 · 특성 시너지 테크니션"
+ },
+ {
+  "name": "마임꽁꽁",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "physTank",
+   "support"
+  ],
+  "focus": "defense",
+  "secondary": [
+   "physTank"
+  ],
+  "note": "특수 주력기 루미나콜리전·문포스 · 랭크업 명상"
+ },
+ {
+  "name": "해피너스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 파괴광선·꿈먹기 · 랭크업 명상"
+ },
+ {
+  "name": "페라페",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 폭음파·물거품아리아 · 랭크업 플레어송 · 특성 시너지 펑크록"
+ },
+ {
+  "name": "화강돌",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 아그아그존·섀도볼 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "한카리아스",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 드래곤해머·그라운드포스 · 랭크업 용의춤 · 메가진화·폼 변화로 주 분류가 바뀜"
+ },
+ {
+  "name": "메가한카리아스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "boss",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 드래곤해머·그라운드포스 · 랭크업 용의춤 · 특성 시너지 모래의힘"
+ },
+ {
+  "name": "메가한카리아스Z",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수형 고정 (설정)"
+ },
+ {
+  "name": "잠만보",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 비장의무기·엄청난힘 · 랭크업 배북"
+ },
+ {
+  "name": "거다이맥스 잠만보",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 비장의무기·엄청난힘 · 랭크업 배북"
+ },
+ {
+  "name": "루카리오",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "특수 능력치가 높지만 물리 기술 구성이 1.3배 강해 물리형으로 평가 · 물리 주력기 인파이트·코멧펀치 · 랭크업 칼춤 · 메가진화·폼 변화로 주 분류가 바뀜"
+ },
+ {
+  "name": "메가루카리오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·코멧펀치 · 랭크업 칼춤"
+ },
+ {
+  "name": "메가루카리오Z",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 파동탄·타키온커터 · 랭크업 명상"
+ },
+ {
+  "name": "하마돈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 지진·이판사판태클 · 랭크업 벌크업"
+ },
+ {
+  "name": "드래피온",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 페이탈클로·암흑강타 · 랭크업 똬리틀기"
+ },
+ {
+  "name": "독개굴",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 인파이트·페이탈클로 · 랭크업 승리의춤"
+ },
+ {
+  "name": "무스틈니",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 쑥쑥봄버·불꽃채찍 · 랭크업 똬리틀기"
+ },
+ {
+  "name": "네오라이트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 참방참방서핑·데스윙 · 랭크업 나비춤 · 특성 시너지 수포"
+ },
+ {
+  "name": "만타인",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 참방참방서핑·꽁꽁프로스트 · 랭크업 명상"
+ },
+ {
+  "name": "눈설왕",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 쑥쑥봄버·아이스해머 · 랭크업 칼춤"
+ },
+ {
+  "name": "메가눈설왕",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 쑥쑥봄버·아이스해머 · 랭크업 칼춤"
+ },
+ {
+  "name": "로토무",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 라이트닝드라이브·섀도볼 · 랭크업 나쁜음모 · 특성 시너지 하드론엔진"
+ },
+ {
+  "name": "유크시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 미래예지·파동탄 · 랭크업 반딧불"
+ },
+ {
+  "name": "엠라이트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 포톤가이저·파동탄 · 랭크업 반딧불"
+ },
+ {
+  "name": "아그놈",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 사이코브레이크·냉동빔 · 랭크업 반딧불"
+ },
+ {
+  "name": "디아루가",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 시간의포효·러스터캐논 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "디아루가 (오리진폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 시간의포효·러스터캐논 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "펄기아",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 근원의파동·공간절단 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "펄기아 (오리진폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 근원의파동·공간절단 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "히드런",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 분화·러스터캐논"
+ },
+ {
+  "name": "메가히드런",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "boss",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 분화·러스터캐논"
+ },
+ {
+  "name": "레지기가스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 기가임팩트 · 랭크업 그로우펀치 · 특성 시너지 노말스킨"
+ },
+ {
+  "name": "기라티나 (어나더폼)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 섀도스틸·액셀브레이크 · 랭크업 용의춤"
+ },
+ {
+  "name": "기라티나 (오리진폼)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 섀도스틸·액셀브레이크 · 랭크업 용의춤"
+ },
+ {
+  "name": "크레세리아",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 미래예지·문포스 · 랭크업 명상"
+ },
+ {
+  "name": "피오네",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 근원의파동·어시스트파워 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "마나피",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 참방참방서핑·번개폭풍 · 랭크업 반딧불"
+ },
+ {
+  "name": "다크라이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 타오르는분노·파멸의소원 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "메가다크라이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 타오르는분노·파멸의소원 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "쉐이미 (랜드폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 시드플레어·에어로블라스트 · 랭크업 나비춤"
+ },
+ {
+  "name": "쉐이미 (스카이폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 에어로블라스트·리프스톰 · 랭크업 나비춤"
+ },
+ {
+  "name": "아르세우스 (노말)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·액셀브레이크 · 랭크업 배수의진 · 겸용: 능력치 근접, 쓸 만한 특수기 3개, 특수 랭크업 · 메가진화·폼 변화로 주 분류가 바뀜"
+ },
+ {
+  "name": "아르세우스 (격투)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 액셀브레이크·멀티어택 · 랭크업 배수의진 · 겸용: 능력치 근접, 쓸 만한 특수기 4개, 특수 랭크업"
+ },
+ {
+  "name": "아르세우스 (비행)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 심판의뭉치·아스트랄비트 · 랭크업 배수의진"
+ },
+ {
+  "name": "아르세우스 (독)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 심판의뭉치·아스트랄비트 · 랭크업 배수의진"
+ },
+ {
+  "name": "아르세우스 (땅)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 심판의뭉치·아스트랄비트 · 랭크업 배수의진"
+ },
+ {
+  "name": "아르세우스 (바위)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 심판의뭉치·아스트랄비트 · 랭크업 배수의진"
+ },
+ {
+  "name": "아르세우스 (벌레)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 심판의뭉치·아스트랄비트 · 랭크업 배수의진"
+ },
+ {
+  "name": "아르세우스 (고스트)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 아스트랄비트·파괴광선 · 랭크업 배수의진"
+ },
+ {
+  "name": "아르세우스 (강철)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 심판의뭉치·아스트랄비트 · 랭크업 배수의진"
+ },
+ {
+  "name": "아르세우스 (불꽃)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 심판의뭉치·아스트랄비트 · 랭크업 배수의진"
+ },
+ {
+  "name": "아르세우스 (물)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 심판의뭉치·아스트랄비트 · 랭크업 배수의진"
+ },
+ {
+  "name": "아르세우스 (풀)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 심판의뭉치·아스트랄비트 · 랭크업 배수의진"
+ },
+ {
+  "name": "아르세우스 (전기)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 심판의뭉치·아스트랄비트 · 랭크업 배수의진"
+ },
+ {
+  "name": "아르세우스 (에스퍼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 미래예지·아스트랄비트 · 랭크업 배수의진"
+ },
+ {
+  "name": "아르세우스 (얼음)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 심판의뭉치·아스트랄비트 · 랭크업 배수의진"
+ },
+ {
+  "name": "아르세우스 (드래곤)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 심판의뭉치·아스트랄비트 · 랭크업 배수의진"
+ },
+ {
+  "name": "아르세우스 (악)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 심판의뭉치·아스트랄비트 · 랭크업 배수의진"
+ },
+ {
+  "name": "아르세우스 (페어리)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 심판의뭉치·아스트랄비트 · 랭크업 배수의진"
+ },
+ {
+  "name": "비크티니",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 V제너레이트·뇌격 · 랭크업 승리의춤"
+ },
+ {
+  "name": "샤로다",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 리프스톰·용성군 · 랭크업 성장 · 특성 시너지 심록"
+ },
+ {
+  "name": "염무왕",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 발꿈치찍기·플레어드라이브 · 랭크업 배수의진 · 특성 시너지 이판사판"
+ },
+ {
+  "name": "메가염무왕",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 발꿈치찍기·플레어드라이브 · 랭크업 배수의진"
+ },
+ {
+  "name": "대검귀",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리형 고정 (설정)"
+ },
+ {
+  "name": "보르그",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 이판사판태클·깨물어부수기 · 랭크업 분발"
+ },
+ {
+  "name": "바랜드",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "sweeperPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 비장의무기·인파이트 · 랭크업 분발"
+ },
+ {
+  "name": "레파르다스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 암흑강타·치근거리기 · 랭크업 손톱갈기"
+ },
+ {
+  "name": "야나키",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 덩굴방망이·지진 · 랭크업 칼춤"
+ },
+ {
+  "name": "바오키",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 분화·대지의힘 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "앗차키",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 해수스파우팅·에너지볼 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "몽얌나",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 미래예지·파동탄 · 랭크업 신비의힘"
+ },
+ {
+  "name": "켄호로우",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 둥실둥실폴·베어가르기 · 랭크업 정리정돈"
+ },
+ {
+  "name": "제브라이카",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 뇌격·플레어드라이브 · 랭크업 칼춤"
+ },
+ {
+  "name": "기가이어스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "boss",
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 다이아스톰·박치기 · 랭크업 저주"
+ },
+ {
+  "name": "맘박쥐",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": null,
+  "roles": [],
+  "focus": "offense",
+  "note": "특수 주력기 어시스트파워·데스윙 · 랭크업 명상"
+ },
+ {
+  "name": "몰드류",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 들이받기·코멧펀치 · 랭크업 칼춤"
+ },
+ {
+  "name": "메가몰드류",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 들이받기·코멧펀치 · 랭크업 칼춤"
+ },
+ {
+  "name": "다부니",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 비장의무기·힘껏펀치 · 랭크업 분발"
+ },
+ {
+  "name": "메가다부니",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 문포스·하이퍼보이스 · 랭크업 브레이브차지 · 특성 시너지 페어리오라"
+ },
+ {
+  "name": "노보청",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 힘껏펀치·스톤샤워 · 랭크업 벌크업"
+ },
+ {
+  "name": "두빅굴",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 10만마력·제트펀치 · 랭크업 벌크업"
+ },
+ {
+  "name": "던지미",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 엄청난힘·역린 · 랭크업 벌크업"
+ },
+ {
+  "name": "타격귀",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·역린 · 랭크업 승리의춤"
+ },
+ {
+  "name": "모아머",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 시저크로스·리프블레이드 · 랭크업 정리정돈 · 특성 시너지 예리함·벌레의알림"
+ },
+ {
+  "name": "펜드라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 포이즌액셀·메가혼 · 랭크업 칼춤"
+ },
+ {
+  "name": "메가펜드라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 포이즌액셀·메가혼 · 랭크업 칼춤"
+ },
+ {
+  "name": "엘풍",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 시드플레어·문포스 · 랭크업 성장"
+ },
+ {
+  "name": "드레디어",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 꽃잎댄스·물거품아리아 · 랭크업 성장"
+ },
+ {
+  "name": "배쓰나이 (적색근의 모습)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 웨이브태클·인파이트 · 랭크업 배수의진"
+ },
+ {
+  "name": "악비아르",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 들이받기·기어오르기 · 랭크업 손톱갈기 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "불비달마",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 화염볼·들이받기 · 랭크업 배북 · 특성 시너지 우격다짐 · 메가진화·폼 변화로 주 분류가 바뀜"
+ },
+ {
+  "name": "불비달마 (달마모드)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 오버히트·소란피기 · 랭크업 분발"
+ },
+ {
+  "name": "마라카치",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 꽃잎댄스·대지의힘 · 랭크업 나비춤"
+ },
+ {
+  "name": "암팰리스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 암석포·흡혈 · 랭크업 껍질깨기 · 특성 시너지 바위나르기"
+ },
+ {
+  "name": "곤율거니",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 힘껏펀치·기습 · 랭크업 용의춤"
+ },
+ {
+  "name": "메가곤율거니",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 힘껏펀치·기습 · 랭크업 용의춤"
+ },
+ {
+  "name": "심보러",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 싱크로노이즈·데스윙 · 랭크업 명상 · 특성 시너지 열폭주"
+ },
+ {
+  "name": "데스니칸",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 아스트랄비트·파동탄 · 랭크업 명상"
+ },
+ {
+  "name": "늑골라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 파워풀에지·아쿠아스텝 · 랭크업 저주"
+ },
+ {
+  "name": "아케오스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 파워풀에지·둥실둥실폴 · 랭크업 손톱갈기"
+ },
+ {
+  "name": "더스트나",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "secondary": [
+   "support"
+  ],
+  "note": "물리 주력기 페이탈클로·거대해머 · 랭크업 저주"
+ },
+ {
+  "name": "거다이맥스 더스트나",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "secondary": [
+   "support"
+  ],
+  "note": "물리 주력기 거대해머·페이탈클로 · 랭크업 저주"
+ },
+ {
+  "name": "조로아크",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 타오르는분노·악독사슬 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "치라치노",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 비장의무기·잠깨움뺨치기 · 랭크업 정리정돈"
+ },
+ {
+  "name": "고디모아젤",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": null,
+  "roles": [],
+  "focus": "defense",
+  "note": "특수 주력기 미래예지·문포스 · 랭크업 명상"
+ },
+ {
+  "name": "란쿨루스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 미래예지·파멸의빛 · 랭크업 명상"
+ },
+ {
+  "name": "스완나",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 참방참방서핑·폭풍 · 랭크업 나비춤"
+ },
+ {
+  "name": "배바닐라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 냉동빔·반짝반짝스톰 · 랭크업 명상"
+ },
+ {
+  "name": "사철록 (봄의 모습)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 이판사판태클·발꿈치찍기 · 랭크업 정리정돈"
+ },
+ {
+  "name": "에몽가",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 둥실둥실폴·찌리리따끔따끔"
+ },
+ {
+  "name": "슈바르고",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 흡혈·기가임팩트 · 랭크업 칼춤 · 특성 시너지 벌레의알림"
+ },
+ {
+  "name": "뽀록나",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 쑥쑥봄버·기가임팩트 · 랭크업 성장"
+ },
+ {
+  "name": "탱탱겔",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 스팀버스트·섀도볼 · 랭크업 명상"
+ },
+ {
+  "name": "맘복치",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 퀵턴·잠깨움뺨치기"
+ },
+ {
+  "name": "전툴라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 번개폭풍·벌레의야단법석 · 랭크업 나비춤 · 특성 시너지 트랜지스터"
+ },
+ {
+  "name": "너트령",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 쑥쑥봄버·자이로볼 · 랭크업 저주"
+ },
+ {
+  "name": "기기기어르",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 아이언롤러·오라휠 · 랭크업 기어체인지 · 특성 시너지 강철정신"
+ },
+ {
+  "name": "저리더프",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 플라스마피스트·난동부리기 · 랭크업 똬리틀기"
+ },
+ {
+  "name": "메가저리더프",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 플라스마피스트·난동부리기 · 랭크업 똬리틀기"
+ },
+ {
+  "name": "벰크",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 포톤가이저·파동탄 · 랭크업 명상"
+ },
+ {
+  "name": "샹델라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [],
+  "focus": "offense",
+  "note": "특수 주력기 푸른불꽃·천추지한 · 랭크업 명상"
+ },
+ {
+  "name": "메가샹델라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 푸른불꽃·천추지한 · 랭크업 명상"
+ },
+ {
+  "name": "액스라이즈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 역린·원념의칼 · 랭크업 칼춤 · 특성 시너지 예리함"
+ },
+ {
+  "name": "툰베어",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 빙산바람·난동부리기 · 랭크업 칼춤"
+ },
+ {
+  "name": "프리지오",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "secondary": [
+   "support"
+  ],
+  "note": "특수 주력기 냉동빔·근원의파동 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "어지리더",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 벌레의야단법석·나이트버스트 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "메더",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 열사의폭풍·10만볼트"
+ },
+ {
+  "name": "비조도",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 무릎차기·빙산바람 · 랭크업 손톱갈기"
+ },
+ {
+  "name": "크리만",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 누르기·불꽃채찍 · 랭크업 소울비트 · 특성 시너지 우격다짐·드래곤스킨"
+ },
+ {
+  "name": "골루그",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 들이받기·힘껏펀치 · 랭크업 벌크업 · 특성 시너지 철주먹"
+ },
+ {
+  "name": "메가골루그",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 들이받기·힘껏펀치 · 랭크업 벌크업"
+ },
+ {
+  "name": "대도각참",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 기습·아이언헤드 · 랭크업 칼춤"
+ },
+ {
+  "name": "버프론",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 아프로브레이크·양날박치기 · 랭크업 칼춤 · 특성 시너지 이판사판"
+ },
+ {
+  "name": "워글",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 둥실둥실폴·난동부리기 · 랭크업 배수의진 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "버랜지나",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 브레이브버드·탁쳐서떨구기"
+ },
+ {
+  "name": "앤티골",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 화염방사·대지의힘 · 랭크업 배수의진 · 겸용: 능력치 근접, 쓸 만한 물리기 3개, 물리 랭크업"
+ },
+ {
+  "name": "아이앤트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 만나자마자·거수탄 · 랭크업 손톱갈기 · 특성 시너지 의욕"
+ },
+ {
+  "name": "삼삼드래",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 타오르는분노·변덕레이저 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "불카모스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 불대문자·벌레의야단법석 · 랭크업 나비춤"
+ },
+ {
+  "name": "코바르온",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 거수참·인파이트 · 랭크업 승리의춤"
+ },
+ {
+  "name": "테라키온",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 파워풀에지·인파이트 · 랭크업 승리의춤 · 특성 시너지 바위나르기"
+ },
+ {
+  "name": "비리디온",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 성스러운칼·리프블레이드 · 랭크업 승리의춤 · 특성 시너지 예리함"
+ },
+ {
+  "name": "토네로스 (화신폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 찬바람폭풍·열사의폭풍 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "토네로스 (영물폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 찬바람폭풍·열사의폭풍 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "볼트로스 (화신폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 폭풍·방전 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "볼트로스 (영물폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 폭풍·방전 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "레시라무",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 분화·변덕레이저 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "제크로무",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 드래곤해머·뇌격 · 랭크업 용의춤 · 겸용: 능력치 근접, 쓸 만한 특수기 3개, 특수 특성 시너지"
+ },
+ {
+  "name": "랜드로스 (화신폼)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 사우전드웨이브·둥실둥실폴 · 랭크업 칼춤 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "랜드로스 (영물폼)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 사우전드웨이브·둥실둥실폴 · 랭크업 칼춤"
+ },
+ {
+  "name": "큐레무",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 블리자드랜스·역린 · 랭크업 배수의진 · 메가진화·폼 변화로 주 분류가 바뀜"
+ },
+ {
+  "name": "큐레무 (블랙큐레무)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "boss",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 블리자드랜스·역린 · 랭크업 배수의진"
+ },
+ {
+  "name": "큐레무 (화이트큐레무)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "boss",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 능력치가 높지만 물리 기술 구성이 1.2배 강해 물리형으로 평가 · 물리 주력기 블리자드랜스·역린 · 랭크업 배수의진 · 특성 시너지 진홍빛고동"
+ },
+ {
+  "name": "케르디오 (평상시 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 참방참방서핑·신비의칼 · 랭크업 분발"
+ },
+ {
+  "name": "케르디오 (각오의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 참방참방서핑·신비의칼 · 랭크업 분발"
+ },
+ {
+  "name": "메로엣타 (보이스폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 사이코노이즈·하이퍼보이스 · 랭크업 플레어송 · 특성 시너지 펑크록"
+ },
+ {
+  "name": "게노세크트",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 벌레의야단법석·파괴광선 · 랭크업 나쁜음모 · 겸용: 능력치 근접, 쓸 만한 물리기 6개, 물리 랭크업"
+ },
+ {
+  "name": "게노세크트 (라이트닝폼)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 벌레의야단법석·파괴광선 · 랭크업 나쁜음모 · 겸용: 능력치 근접, 쓸 만한 물리기 6개, 물리 랭크업"
+ },
+ {
+  "name": "게노세크트 (블레이즈폼)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 벌레의야단법석·파괴광선 · 랭크업 나쁜음모 · 겸용: 능력치 근접, 쓸 만한 물리기 6개, 물리 랭크업"
+ },
+ {
+  "name": "게노세크트 (프리즈폼)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 벌레의야단법석·파괴광선 · 랭크업 나쁜음모 · 겸용: 능력치 근접, 쓸 만한 물리기 6개, 물리 랭크업"
+ },
+ {
+  "name": "게노세크트 (아쿠아폼)",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 벌레의야단법석·파괴광선 · 랭크업 나쁜음모 · 겸용: 능력치 근접, 쓸 만한 물리기 6개, 물리 랭크업"
+ },
+ {
+  "name": "브리가론",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 덩굴방망이·기가임팩트 · 랭크업 성장"
+ },
+ {
+  "name": "메가브리가론",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 덩굴방망이·기가임팩트 · 랭크업 성장"
+ },
+ {
+  "name": "마폭시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 불꽃춤·미래예지 · 랭크업 명상 · 특성 시너지 맹화"
+ },
+ {
+  "name": "메가마폭시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 미래예지·불꽃춤 · 랭크업 명상"
+ },
+ {
+  "name": "개굴닌자",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 스팀버스트·나이트버스트 · 랭크업 분발"
+ },
+ {
+  "name": "메가개굴닌자",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 스팀버스트·나이트버스트 · 랭크업 분발"
+ },
+ {
+  "name": "파르토",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 그라운드포스·신속 · 랭크업 정리정돈 · 특성 시너지 천하장사"
+ },
+ {
+  "name": "파이어로",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 브레이브버드·플레어드라이브 · 랭크업 칼춤"
+ },
+ {
+  "name": "분떠도리 (화원의 모양)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [],
+  "focus": "balanced",
+  "note": "특수 주력기 벌레의저항·기합구슬"
+ },
+ {
+  "name": "화염레오",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 폭음파·오버히트 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "메가화염레오",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 오버히트·폭음파 · 랭크업 브레이브차지 · 특성 시너지 불꽃의갈기"
+ },
+ {
+  "name": "플라베베 (빨간 꽃)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [],
+  "focus": "balanced",
+  "note": "특수 주력기 문포스·시드플레어 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "고고트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 쑥쑥봄버·10만마력 · 랭크업 성장"
+ },
+ {
+  "name": "부란다",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 암흑강타·들이받기 · 랭크업 분발 · 특성 시너지 철주먹"
+ },
+ {
+  "name": "트리미앙",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [],
+  "focus": "balanced",
+  "note": "물리 주력기 이판사판태클·깨물어부수기 · 랭크업 정리정돈"
+ },
+ {
+  "name": "냐오닉스 (수컷의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 러스터퍼지·문포스 · 랭크업 명상"
+ },
+ {
+  "name": "메가냐오닉스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 미래예지·문포스 · 랭크업 명상"
+ },
+ {
+  "name": "킬가르도 (실드폼)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 거수참·원념의칼 · 랭크업 칼춤"
+ },
+ {
+  "name": "킬가르도 (블레이드폼)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 거수참·원념의칼 · 랭크업 칼춤 · 특성 시너지 예리함"
+ },
+ {
+  "name": "프레프티르",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "secondary": [
+   "support"
+  ],
+  "note": "특수 주력기 문포스·플레어송 · 랭크업 플레어송"
+ },
+ {
+  "name": "나루림",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 능력치가 높지만 물리 기술 구성이 2.2배 강해 물리형으로 평가 · 물리 주력기 매지컬액셀·들이받기 · 랭크업 배북"
+ },
+ {
+  "name": "칼라마네로",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 깜짝베기·휠스핀"
+ },
+ {
+  "name": "메가칼라마네로",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 깜짝베기·휠스핀"
+ },
+ {
+  "name": "거북손데스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 파워풀에지·집게해머 · 랭크업 손톱갈기 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "메가거북손데스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·파워풀에지 · 랭크업 손톱갈기 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "드래캄",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 코어퍼니셔·오물폭탄 · 랭크업 명상"
+ },
+ {
+  "name": "메가드래캄",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 코어퍼니셔·오물폭탄 · 랭크업 명상"
+ },
+ {
+  "name": "블로스터",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 근원의파동·용의파동 · 랭크업 껍질깨기 · 특성 시너지 메가런처·용의턱"
+ },
+ {
+  "name": "일레도리자드",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "fastSpec",
+   "spread"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 폭음파·10만볼트 · 특성 시너지 열폭주"
+ },
+ {
+  "name": "견고라스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 이판사판태클·양날박치기 · 랭크업 용의춤 · 특성 시너지 드래곤스킨·옹골찬턱"
+ },
+ {
+  "name": "아마루르가",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "secondary": [
+   "support"
+  ],
+  "note": "특수 주력기 파괴광선·파워젬 · 랭크업 지오컨트롤 · 특성 시너지 프리즈스킨"
+ },
+ {
+  "name": "루차불",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 무릎차기·둥실둥실폴 · 랭크업 칼춤"
+ },
+ {
+  "name": "메가루차불",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 무릎차기·둥실둥실폴 · 랭크업 칼춤"
+ },
+ {
+  "name": "데덴네",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 폭음파·방전 · 랭크업 나쁜음모 · 특성 시너지 페어리스킨"
+ },
+ {
+  "name": "멜리시",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "support"
+  ],
+  "focus": "defense",
+  "secondary": [
+   "support"
+  ],
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 반짝반짝스톰·파워젬 · 랭크업 명상"
+ },
+ {
+  "name": "미끄래곤",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "specTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 용의파동·셸암즈 · 랭크업 명상 · 겸용: 능력치 근접, 쓸 만한 물리기 2개, 물리 랭크업"
+ },
+ {
+  "name": "클레피",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 러스터캐논·드레인키스 · 랭크업 명상"
+ },
+ {
+  "name": "대로트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "physTank",
+   "support"
+  ],
+  "focus": "defense",
+  "secondary": [
+   "physTank"
+  ],
+  "note": "물리 주력기 쑥쑥봄버·섀도클로 · 랭크업 벌크업"
+ },
+ {
+  "name": "펌킨인",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 쑥쑥봄버·그림자꿰매기"
+ },
+ {
+  "name": "크레베이스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 블리자드랜스·이판사판태클 · 랭크업 저주"
+ },
+ {
+  "name": "음번",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 스케일노이즈·폭음파 · 랭크업 나쁜음모 · 특성 시너지 펑크록"
+ },
+ {
+  "name": "제르네아스 (릴랙스모드)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 봄의폭풍·어시스트파워 · 랭크업 지오컨트롤 · 특성 시너지 페어리오라"
+ },
+ {
+  "name": "제르네아스 (액티브모드)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 봄의폭풍·어시스트파워 · 랭크업 지오컨트롤 · 특성 시너지 페어리오라"
+ },
+ {
+  "name": "이벨타르",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 타오르는분노·파멸의빛 · 특성 시너지 다크오라"
+ },
+ {
+  "name": "지가르데 (50%폼)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 역린·지진 · 랭크업 용의춤 · 메가진화·폼 변화로 주 분류가 바뀜"
+ },
+ {
+  "name": "지가르데 (퍼펙트폼)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 역린·지진 · 랭크업 용의춤 · 겸용: 능력치 근접, 쓸 만한 특수기 5개, 특수 랭크업"
+ },
+ {
+  "name": "지가르데 (10Complete)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 역린·지진 · 랭크업 용의춤 · 겸용: 능력치 근접, 쓸 만한 특수기 5개, 특수 랭크업"
+ },
+ {
+  "name": "메가지가르데",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 코어퍼니셔·아머캐논 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "지가르데 (스웜체인지 50%폼)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 역린·지진 · 랭크업 용의춤 · 메가진화·폼 변화로 주 분류가 바뀜"
+ },
+ {
+  "name": "디안시",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "secondary": [
+   "support"
+  ],
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 매지컬액셀·다이아스톰 · 겸용: 능력치 근접, 쓸 만한 특수기 4개, 특수 랭크업"
+ },
+ {
+  "name": "메가디안시",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "support",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 매지컬액셀·다이아스톰 · 겸용: 능력치 근접, 쓸 만한 특수기 4개, 특수 랭크업"
+ },
+ {
+  "name": "후파",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 포톤가이저·섀도볼 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "후파 (굴레를 벗어난 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 포톤가이저·타오르는분노 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "볼케니온",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 화염탄·스팀버스트 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "모크나이퍼",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 리프블레이드·그림자꿰매기 · 랭크업 승리의춤 · 특성 시너지 심록"
+ },
+ {
+  "name": "어흥염",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 플레어드라이브·기습 · 랭크업 벌크업 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "누리레느",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 물거품아리아·문포스 · 랭크업 플레어송 · 특성 시너지 급류·펑크록"
+ },
+ {
+  "name": "왕큰부리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 부리캐논·기가임팩트 · 랭크업 칼춤 · 특성 시너지 테크니션"
+ },
+ {
+  "name": "형사구스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 난동부리기·10만마력 · 랭크업 정리정돈 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "투구뿌논",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 10만볼트·벌레의야단법석 · 랭크업 명상"
+ },
+ {
+  "name": "모단단게",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·아이스해머 · 랭크업 그로우펀치 · 특성 시너지 철주먹·단단한발톱"
+ },
+ {
+  "name": "메가모단단게",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·아이스해머 · 랭크업 그로우펀치 · 특성 시너지 철주먹·단단한발톱"
+ },
+ {
+  "name": "춤추새 (이글이글스타일)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 데스윙·불꽃춤 · 랭크업 나비춤"
+ },
+ {
+  "name": "에리본",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 반짝반짝스톰·벌레의야단법석 · 랭크업 나비춤"
+ },
+ {
+  "name": "루가루암 (한낮의 모습)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 파워풀에지·10만마력 · 랭크업 정리정돈"
+ },
+ {
+  "name": "약어리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [],
+  "focus": "balanced",
+  "note": "특수 주력기 하이드로펌프·소란피기 · 랭크업 반딧불"
+ },
+ {
+  "name": "약어리 (군집의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 하이드로펌프·소란피기 · 랭크업 반딧불"
+ },
+ {
+  "name": "더시마사리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 아쿠아브레이크·독찌르기"
+ },
+ {
+  "name": "만마드",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 지진·히트스탬프 · 랭크업 저주"
+ },
+ {
+  "name": "깨비물거미",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 아쿠아브레이크·흡혈 · 랭크업 칼춤 · 특성 시너지 수포"
+ },
+ {
+  "name": "라란티스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 리프블레이드·원념의칼 · 랭크업 성장 · 특성 시너지 예리함"
+ },
+ {
+  "name": "마셰이드",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 문포스·휘적휘적포 · 랭크업 명상"
+ },
+ {
+  "name": "염뉴트",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 분화·악독사슬 · 랭크업 나쁜음모 · 특성 시너지 용의턱"
+ },
+ {
+  "name": "이븐곰",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 난동부리기·엄청난힘 · 랭크업 칼춤"
+ },
+ {
+  "name": "달코퀸",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [],
+  "focus": "offense",
+  "note": "물리 주력기 파워휩·만나자마자"
+ },
+ {
+  "name": "큐아링",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 드레인키스·꽃잎댄스 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "하랑우탄",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 미래예지·파괴광선 · 랭크업 명상"
+ },
+ {
+  "name": "내던숭이",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·기가임팩트 · 랭크업 승리의춤"
+ },
+ {
+  "name": "갑주무사",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 만나자마자·아쿠아브레이크 · 랭크업 칼춤"
+ },
+ {
+  "name": "메가갑주무사",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 만나자마자·아이언헤드 · 랭크업 칼춤 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "모래성이당",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 천추지한·대지의힘 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "해무기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "support"
+  ],
+  "focus": "defense",
+  "secondary": [
+   "support"
+  ],
+  "note": "물리 주력기 소금절이 · 랭크업 저주"
+ },
+ {
+  "name": "실버디 (노말)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (격투)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 파이트액셀·이판사판태클 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (비행)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (독)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (땅)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (바위)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (벌레)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (고스트)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (강철)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (불꽃)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (물)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (풀)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (전기)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (에스퍼)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (얼음)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (드래곤)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (악)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "실버디 (페어리)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 멀티어택·파이트액셀 · 랭크업 배수의진"
+ },
+ {
+  "name": "메테노 (빨간색 코어)",
+  "stat": "atk",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "fastSpec",
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 이판사판태클·다이아스톰 · 랭크업 껍질깨기 · 특성 시너지 스카이스킨 · 겸용: 능력치 근접, 쓸 만한 특수기 5개, 특수 특성 시너지"
+ },
+ {
+  "name": "자말라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 난동부리기·액셀브레이크 · 랭크업 칼춤 · 특성 시너지 근성"
+ },
+ {
+  "name": "폭거북스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 트랩셸·코어퍼니셔 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "토게데마루",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": null,
+  "roles": [],
+  "focus": "defense",
+  "note": "물리 주력기 오라휠·코멧펀치 · 랭크업 분발"
+ },
+ {
+  "name": "따라큐 (둔갑한 모습)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 섀도스틸·소울크래시 · 랭크업 정리정돈 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "따라큐 (들킨 모습)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 섀도스틸·소울크래시 · 랭크업 정리정돈 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "치갈기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 사이코팽·웨이브태클 · 랭크업 용의춤 · 특성 시너지 옹골찬턱"
+ },
+ {
+  "name": "할비롱",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 코어퍼니셔·하이퍼보이스 · 랭크업 명상"
+ },
+ {
+  "name": "메가할비롱",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 코어퍼니셔·하이퍼보이스 · 랭크업 명상"
+ },
+ {
+  "name": "타타륜",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 덩굴방망이·헤비봄버 · 랭크업 성장 · 특성 시너지 강철술사"
+ },
+ {
+  "name": "짜랑고우거",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 대검돌격·인파이트 · 랭크업 배북"
+ },
+ {
+  "name": "카푸꼬꼬꼭",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 치근거리기·찌리리따끔따끔 · 랭크업 칼춤"
+ },
+ {
+  "name": "카푸나비나",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 와이드포스·문포스 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "카푸브루루",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 우드해머·치근거리기 · 랭크업 승리의춤"
+ },
+ {
+  "name": "카푸느지느",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 봄의폭풍·파도타기 · 랭크업 나비춤 · 특성 시너지 페어리오라"
+ },
+ {
+  "name": "솔가레오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 포톤가이저·메테오드라이브 · 랭크업 분발"
+ },
+ {
+  "name": "루나아라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 아스트랄비트·포톤가이저 · 랭크업 명상"
+ },
+ {
+  "name": "텅비드",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 악독사슬·파워젬 · 랭크업 나비춤"
+ },
+ {
+  "name": "매시붕",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 힘껏펀치·만나자마자 · 랭크업 벌크업 · 특성 시너지 철주먹"
+ },
+ {
+  "name": "페로코체",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 무릎차기·공격지령 · 랭크업 승리의춤"
+ },
+ {
+  "name": "전수목",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 10만볼트·오버히트 · 랭크업 반딧불 · 특성 시너지 트랜지스터"
+ },
+ {
+  "name": "철화구야",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 데스윙·러스터캐논 · 랭크업 메테오빔"
+ },
+ {
+  "name": "종이신도",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 거수참·리프블레이드 · 랭크업 칼춤 · 특성 시너지 테크니션"
+ },
+ {
+  "name": "악식킹",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 드래곤해머·기가임팩트"
+ },
+ {
+  "name": "네크로즈마",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 프리즘레이저·아스트랄비트 · 랭크업 소울비트 · 메가진화·폼 변화로 주 분류가 바뀜"
+ },
+ {
+  "name": "네크로즈마 (황혼의 갈기)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 메테오드라이브·포톤가이저 · 랭크업 소울비트"
+ },
+ {
+  "name": "네크로즈마 (새벽의 날개)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 프리즘레이저·아스트랄비트 · 랭크업 소울비트"
+ },
+ {
+  "name": "네크로즈마 (울트라네크로즈마)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 프리즘레이저·니힐레이저 · 랭크업 소울비트"
+ },
+ {
+  "name": "마기아나",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 골드러시·문포스 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "메가마기아나",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 골드러시·문포스 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "마샤도",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·섀도펀치 · 랭크업 그로우펀치 · 특성 시너지 테크니션·철주먹"
+ },
+ {
+  "name": "아고용",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 스케일노이즈·악독사슬 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "차곡차곡",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "boss",
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 아이언헤드·이판사판태클 · 랭크업 저주"
+ },
+ {
+  "name": "두파팡",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 깜짝헤드·섀도레이 · 랭크업 명상"
+ },
+ {
+  "name": "제라오라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 플라스마피스트·액셀브레이크 · 랭크업 칼춤 · 특성 시너지 철주먹"
+ },
+ {
+  "name": "메가제라오라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 플라스마피스트·액셀브레이크 · 랭크업 칼춤 · 특성 시너지 철주먹"
+ },
+ {
+  "name": "멜메탈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 더블펀처·플라스마피스트 · 랭크업 벌크업 · 특성 시너지 철주먹"
+ },
+ {
+  "name": "거다이맥스 멜메탈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 더블펀처·플라스마피스트 · 랭크업 벌크업 · 특성 시너지 철주먹"
+ },
+ {
+  "name": "고릴타",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 우드해머·치근거리기 · 랭크업 소울비트 · 특성 시너지 심록"
+ },
+ {
+  "name": "거다이맥스 고릴타",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 우드해머·치근거리기 · 랭크업 소울비트"
+ },
+ {
+  "name": "에이스번",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 화염볼·무릎차기 · 랭크업 칼춤"
+ },
+ {
+  "name": "거다이맥스 에이스번",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 화염볼·무릎차기 · 랭크업 칼춤"
+ },
+ {
+  "name": "인텔리레온",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 하이드로펌프·에어로블라스트 · 랭크업 나쁜음모 · 특성 시너지 급류"
+ },
+ {
+  "name": "거다이맥스 인텔리레온",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 하이드로펌프·에어로블라스트 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "요씽리스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 누르기·쑥쑥봄버 · 랭크업 똬리틀기"
+ },
+ {
+  "name": "아머까오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 거수탄·브레이브버드 · 랭크업 손톱갈기"
+ },
+ {
+  "name": "거다이맥스 아머까오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 거수탄·브레이브버드 · 랭크업 손톱갈기"
+ },
+ {
+  "name": "이올브",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 러스터퍼지·벌레의야단법석 · 랭크업 반딧불 · 특성 시너지 벌레의알림"
+ },
+ {
+  "name": "거다이맥스 이올브",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 러스터퍼지·벌레의야단법석 · 랭크업 반딧불"
+ },
+ {
+  "name": "폭슬라이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [],
+  "focus": "offense",
+  "note": "특수 주력기 아그아그존·골드러시 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "백솜모카",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 리프스톰·하이퍼보이스"
+ },
+ {
+  "name": "배우르",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 멀티어택·와일드볼트 · 랭크업 칼춤"
+ },
+ {
+  "name": "갈가부기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 파워풀에지·사이코팽 · 랭크업 껍질깨기 · 특성 시너지 옹골찬턱"
+ },
+ {
+  "name": "거다이맥스 갈가부기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 파워풀에지·사이코팽 · 랭크업 껍질깨기 · 특성 시너지 옹골찬턱"
+ },
+ {
+  "name": "펄스멍",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 뇌격·깨물어부수기 · 랭크업 칼춤 · 특성 시너지 옹골찬턱·우격다짐"
+ },
+ {
+  "name": "석탄산",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "boss",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 히트스탬프·다이아스톰 · 랭크업 저주"
+ },
+ {
+  "name": "거다이맥스 석탄산",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 히트스탬프·다이아스톰 · 랭크업 저주"
+ },
+ {
+  "name": "애프룡",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 쑥쑥봄버·드래곤다이브 · 랭크업 성장 · 특성 시너지 의욕"
+ },
+ {
+  "name": "거다이맥스 애프룡",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 쑥쑥봄버·드래곤다이브 · 랭크업 성장 · 특성 시너지 의욕"
+ },
+ {
+  "name": "단지래플",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 코어퍼니셔·에너지볼 · 랭크업 성장"
+ },
+ {
+  "name": "거다이맥스 단지래플",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 코어퍼니셔·에너지볼 · 랭크업 성장"
+ },
+ {
+  "name": "과미드라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 코어퍼니셔·에너지볼 · 랭크업 성장"
+ },
+ {
+  "name": "사다이사",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 사우전드애로·더스트슈트 · 랭크업 똬리틀기"
+ },
+ {
+  "name": "거다이맥스 사다이사",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 사우전드애로·더스트슈트 · 랭크업 똬리틀기"
+ },
+ {
+  "name": "윽우지",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 에어로블라스트·파도타기"
+ },
+ {
+  "name": "윽우지 (그대로 삼킨 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 에어로블라스트·파도타기"
+ },
+ {
+  "name": "윽우지 (통째로 삼킨 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 에어로블라스트·파도타기"
+ },
+ {
+  "name": "꼬치조",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 아쿠아브레이크·썬더다이브 · 랭크업 칼춤"
+ },
+ {
+  "name": "스트린더 (하이한 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 찌릿찌릿일렉·트림 · 랭크업 플레어송 · 특성 시너지 테크니션"
+ },
+ {
+  "name": "거다이맥스 스트린더",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 트림·폭음파 · 랭크업 플레어송 · 특성 시너지 펑크록"
+ },
+ {
+  "name": "다태우지네",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 만나자마자·원념의칼 · 랭크업 똬리틀기 · 특성 시너지 의욕"
+ },
+ {
+  "name": "거다이맥스 다태우지네",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 만나자마자·원념의칼 · 랭크업 똬리틀기 · 특성 시너지 의욕"
+ },
+ {
+  "name": "케오퍼스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 엄청난힘·퀵턴 · 랭크업 벌크업 · 특성 시너지 테크니션·수포"
+ },
+ {
+  "name": "포트데스 (위작품)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 섀도레이·참방참방서핑 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "포트데스 (진작품)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 섀도레이·참방참방서핑 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "브리무음",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 문포스·사이코키네시스 · 랭크업 플레어송 · 특성 시너지 페어리오라"
+ },
+ {
+  "name": "거다이맥스 브리무음",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 문포스·사이코키네시스 · 랭크업 플레어송 · 특성 시너지 페어리오라"
+ },
+ {
+  "name": "오롱털",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 암흑강타·치근거리기 · 랭크업 벌크업"
+ },
+ {
+  "name": "거다이맥스 오롱털",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 암흑강타·치근거리기 · 랭크업 벌크업"
+ },
+ {
+  "name": "마휘핑 (밀키바닐라)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 반짝반짝스톰·매지컬플레임 · 랭크업 명상"
+ },
+ {
+  "name": "거다이맥스 마휘핑",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 반짝반짝스톰·매지컬플레임 · 랭크업 명상"
+ },
+ {
+  "name": "대여르",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·기어오르기 · 랭크업 벌크업"
+ },
+ {
+  "name": "메가대여르",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·기어오르기 · 랭크업 벌크업"
+ },
+ {
+  "name": "찌르성게",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 찌리리따끔따끔·독찌르기 · 랭크업 저주"
+ },
+ {
+  "name": "모스노우",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 벌레의야단법석·눈보라 · 랭크업 나비춤"
+ },
+ {
+  "name": "돌헨진",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 다이아스톰·발꿈치찍기 · 랭크업 저주"
+ },
+ {
+  "name": "빙큐보",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "boss",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 아이스스피너·발꿈치찍기 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "빙큐보 (나이스페이스)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 아이스스피너·발꿈치찍기 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "에써르 (수컷의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 어시스트파워·트라이어택 · 랭크업 명상"
+ },
+ {
+  "name": "모르페코 (배부른 모양)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 오라휠·액셀브레이크"
+ },
+ {
+  "name": "모르페코 (배고픈 모양)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 오라휠·액셀브레이크"
+ },
+ {
+  "name": "대왕끼리동",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 거대해머·아쿠아브레이크 · 랭크업 저주"
+ },
+ {
+  "name": "거다이맥스 대왕끼리동",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 거대해머·10만마력 · 랭크업 저주"
+ },
+ {
+  "name": "파치래곤",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 전격부리·더스트슈트 · 랭크업 용의춤 · 특성 시너지 의욕"
+ },
+ {
+  "name": "파치르돈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 빙산바람·전격부리"
+ },
+ {
+  "name": "어래곤",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 드래곤해머·아가미물기 · 랭크업 용의춤 · 특성 시너지 옹골찬턱"
+ },
+ {
+  "name": "어치르돈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 아가미물기·얼음엄니 · 랭크업 용의춤 · 특성 시너지 옹골찬턱"
+ },
+ {
+  "name": "브리두라스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 코어퍼니셔·파괴광선 · 랭크업 일렉트로빔 · 특성 시너지 트랜지스터"
+ },
+ {
+  "name": "드래펄트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 그림자꿰매기·비장의무기 · 랭크업 그로우펀치"
+ },
+ {
+  "name": "자시안 (역전의 용사)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 소울크래시·기가임팩트 · 랭크업 칼춤"
+ },
+ {
+  "name": "자시안 (검왕)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 거수참·소울크래시 · 랭크업 칼춤"
+ },
+ {
+  "name": "자마젠타 (역전의 용사)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 인파이트·기가임팩트 · 랭크업 벌크업"
+ },
+ {
+  "name": "자마젠타 (방패왕)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 인파이트·거수탄 · 랭크업 벌크업"
+ },
+ {
+  "name": "무한다이노",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 무한다이빔·악독사슬 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "무한다이맥스 무한다이노",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "fastSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 무한다이빔·악독사슬 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "우라오스 (일격의 태세)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 힘껏펀치·암흑강타 · 랭크업 용의춤 · 특성 시너지 철주먹"
+ },
+ {
+  "name": "거다이맥스 우라오스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 힘껏펀치·암흑강타 · 랭크업 용의춤 · 특성 시너지 철주먹"
+ },
+ {
+  "name": "자루도",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 리프블레이드·들이받기 · 랭크업 승리의춤 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "레지에레키",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 라이트닝드라이브·파괴광선 · 랭크업 나쁜음모 · 특성 시너지 트랜지스터"
+ },
+ {
+  "name": "레지드래고",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "specTank",
+  "roles": [
+   "sweeperPhys",
+   "sweeperSpec",
+   "spread",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 드래곤에너지·파괴광선 · 랭크업 브레이브차지 · 특성 시너지 용의턱 · 겸용: 능력치 근접, 쓸 만한 물리기 4개, 물리 랭크업, 물리 특성 시너지"
+ },
+ {
+  "name": "블리자포스",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 블리자드랜스·난동부리기 · 랭크업 칼춤"
+ },
+ {
+  "name": "레이스포스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 아스트랄비트·대지의힘 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "버드렉스",
+  "stat": "spa",
+  "hybrid": true,
+  "primary": "specTank",
+  "roles": [
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "secondary": [
+   "support"
+  ],
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 포톤가이저·에너지볼 · 랭크업 성장 · 메가진화·폼 변화로 주 분류가 바뀜"
+ },
+ {
+  "name": "버드렉스 (백마 탄 모습)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "secondary": [
+   "support"
+  ],
+  "note": "물리 주력기 포톤가이저·블리자드랜스 · 랭크업 칼춤"
+ },
+ {
+  "name": "버드렉스 (흑마 탄 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "specTank",
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 포톤가이저·아스트랄비트 · 랭크업 성장"
+ },
+ {
+  "name": "러브로스 (화신폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 플뢰르캐논·에어로블라스트 · 랭크업 명상"
+ },
+ {
+  "name": "러브로스 (영물폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 플뢰르캐논·에어로블라스트 · 랭크업 명상 · 특성 시너지 페어리오라"
+ },
+ {
+  "name": "마스카나",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 암흑강타·씨폭탄 · 랭크업 손톱갈기"
+ },
+ {
+  "name": "라우드본",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 오버히트·아스트랄비트 · 랭크업 플레어송 · 특성 시너지 맹화·펑크록"
+ },
+ {
+  "name": "웨이니발",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·웨이브태클 · 랭크업 용의춤"
+ },
+ {
+  "name": "퍼퓨돈 (수컷의 모습)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 이판사판태클·지진 · 랭크업 제살깎기"
+ },
+ {
+  "name": "트래피더",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [],
+  "focus": "balanced",
+  "note": "물리 주력기 흡혈·지옥찌르기"
+ },
+ {
+  "name": "엑스레그",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 공격지령·암흑강타 · 랭크업 칼춤 · 특성 시너지 근성·벌레의알림"
+ },
+ {
+  "name": "빠르모트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 플라스마피스트·인파이트 · 랭크업 벌크업 · 특성 시너지 철주먹·트랜지스터"
+ },
+ {
+  "name": "두리쥐",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 이판사판태클·치근거리기 · 랭크업 그로우펀치"
+ },
+ {
+  "name": "바우첼",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [],
+  "focus": "offense",
+  "note": "물리 주력기 치근거리기·비장의무기 · 랭크업 정리정돈"
+ },
+ {
+  "name": "올리르바",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 폭음파·꽃잎댄스 · 랭크업 명상"
+ },
+ {
+  "name": "시비꼬 (그린 페더)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 브레이브버드·신속 · 랭크업 벌크업 · 특성 시너지 의욕"
+ },
+ {
+  "name": "콜로솔트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "boss",
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 다이아스톰·헤비봄버 · 랭크업 저주"
+ },
+ {
+  "name": "카디나르마",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 포톤가이저·아머캐논 · 랭크업 명상"
+ },
+ {
+  "name": "파라블레이즈",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 섀도스틸·플레어드라이브 · 랭크업 칼춤"
+ },
+ {
+  "name": "찌리배리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 일렉트로빔·대지의힘 · 랭크업 일렉트로빔"
+ },
+ {
+  "name": "찌리비크",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 번개폭풍·폭풍 · 랭크업 나쁜음모 · 특성 시너지 우격다짐"
+ },
+ {
+  "name": "마피티프",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 깨물어부수기·사이코팽 · 랭크업 배수의진 · 특성 시너지 옹골찬턱"
+ },
+ {
+  "name": "태깅구르",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "boss",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 더스트슈트·베어가르기 · 랭크업 칼춤"
+ },
+ {
+  "name": "공푸리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "boss",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 파워휩·성묘"
+ },
+ {
+  "name": "육파리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [],
+  "focus": "offense",
+  "note": "특수 주력기 대지의힘·기가드레인 · 랭크업 반딧불"
+ },
+ {
+  "name": "절벼게",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "boss",
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 파워풀에지·집게해머 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "스코빌런",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 오버히트·사과산 · 랭크업 성장"
+ },
+ {
+  "name": "메가스코빌런",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 오버히트·사과산 · 랭크업 성장"
+ },
+ {
+  "name": "베라카스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [],
+  "focus": "balanced",
+  "note": "특수 주력기 루미나콜리전·벌레의야단법석 · 랭크업 명상"
+ },
+ {
+  "name": "클레스퍼트라",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 사이코키네시스·파동탄 · 랭크업 명상"
+ },
+ {
+  "name": "두드리짱",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [],
+  "focus": "offense",
+  "note": "물리 주력기 거대해머·화염볼 · 랭크업 칼춤 · 특성 시너지 강철술사"
+ },
+ {
+  "name": "바닥트리오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 아쿠아브레이크·씨폭탄 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "떨구새",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 둥실둥실폴·기습 · 랭크업 칼춤"
+ },
+ {
+  "name": "맨돌핀",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 물리형으로 평가 · 물리 주력기 아쿠아테일·들이받기"
+ },
+ {
+  "name": "부르르룸",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 포이즌액셀·휠스핀 · 랭크업 기어체인지"
+ },
+ {
+  "name": "모토마",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 이판사판태클·매지컬액셀 · 랭크업 기어체인지"
+ },
+ {
+  "name": "꿈트렁",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 아이언헤드·지진 · 랭크업 똬리틀기"
+ },
+ {
+  "name": "킬라플로르",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 악독사슬·파워젬 · 랭크업 메테오빔"
+ },
+ {
+  "name": "메가킬라플로르",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 악독사슬·파워젬 · 랭크업 메테오빔"
+ },
+ {
+  "name": "묘두기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 섀도본·액셀브레이크"
+ },
+ {
+  "name": "꼬이밍고",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "boss",
+  "roles": [
+   "boss"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 천둥차기·브레이브버드 · 랭크업 칼춤"
+ },
+ {
+  "name": "우락고래",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 누르기·찌리리따끔따끔 · 랭크업 용의춤 · 특성 시너지 우격다짐·프리즈스킨"
+ },
+ {
+  "name": "가비루사",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 사이코블레이드·아쿠아브레이크 · 랭크업 제살깎기"
+ },
+ {
+  "name": "어써러셔",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 웨이브태클·한판내기 · 랭크업 저주 · 특성 시너지 용의턱"
+ },
+ {
+  "name": "메가싸리용",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 코어퍼니셔·탁류 · 랭크업 제살깎기"
+ },
+ {
+  "name": "위대한엄니",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 액셀브레이크·들이받기 · 랭크업 벌크업"
+ },
+ {
+  "name": "우렁찬꼬리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 반짝반짝스톰·콸콸오라 · 랭크업 플레어송"
+ },
+ {
+  "name": "사나운버섯",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 쑥쑥봄버·암흑강타 · 랭크업 성장"
+ },
+ {
+  "name": "날개치는머리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 섀도레이·문포스 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "땅을기는날개",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 엄청난힘·만나자마자 · 랭크업 승리의춤"
+ },
+ {
+  "name": "모래털가죽",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 대지의힘·질풍신뢰 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "무쇠바퀴",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 아이언롤러·지진 · 랭크업 기어체인지"
+ },
+ {
+  "name": "무쇠보따리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 참방참방서핑·냉동빔 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "무쇠손",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 힘껏펀치·플라스마피스트 · 랭크업 벌크업 · 특성 시너지 철주먹"
+ },
+ {
+  "name": "무쇠머리",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 타오르는분노·데스윙 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "무쇠독나방",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 화염탄·오물폭탄 · 랭크업 나비춤"
+ },
+ {
+  "name": "무쇠가시",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "spread",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 플라스마피스트·다이아스톰 · 랭크업 기어체인지"
+ },
+ {
+  "name": "드닐레이브",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 빙산바람·대검돌격 · 랭크업 용의춤"
+ },
+ {
+  "name": "메가드닐레이브",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 빙산바람·대검돌격 · 랭크업 용의춤"
+ },
+ {
+  "name": "타부자고",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 아스트랄비트·골드러시 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "총지엔",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 리프스톰·타오르는분노 · 랭크업 성장"
+ },
+ {
+  "name": "파오젠",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 탁쳐서떨구기·고드름떨구기 · 랭크업 칼춤"
+ },
+ {
+  "name": "딩루",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 단애의칼·난동부리기 · 랭크업 저주"
+ },
+ {
+  "name": "위유이",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 푸른불꽃·타오르는분노 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "고동치는달",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 드래곤해머·화룡점정 · 랭크업 용의춤"
+ },
+ {
+  "name": "무쇠무인",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 매지컬액셀·인파이트 · 랭크업 배수의진"
+ },
+ {
+  "name": "코라이돈 (완전형태)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·역린 · 랭크업 칼춤 · 특성 시너지 진홍빛고동"
+ },
+ {
+  "name": "미라이돈 (컴플리트모드)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 공간절단·번개폭풍 · 랭크업 명상 · 특성 시너지 하드론엔진"
+ },
+ {
+  "name": "굽이치는물결",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 스팀버스트·코어퍼니셔"
+ },
+ {
+  "name": "무쇠잎새",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 리프블레이드·사이코블레이드 · 랭크업 승리의춤 · 특성 시너지 예리함"
+ },
+ {
+  "name": "차데스 (가짜배기의 모습)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [],
+  "focus": "defense",
+  "note": "특수 주력기 리프스톰·반짝반짝스톰 · 랭크업 명상"
+ },
+ {
+  "name": "조타구",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 파이트액셀·페이탈클로 · 랭크업 정리정돈 · 특성 시너지 다크오라"
+ },
+ {
+  "name": "이야후",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 악독사슬·미래예지 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "기로치",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "boss",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 기가임팩트·독침천발 · 랭크업 승리의춤 · 특성 시너지 테크니션·페어리스킨"
+ },
+ {
+  "name": "오거폰 (벽록의가면)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 우드해머·엄청난힘 · 랭크업 성장"
+ },
+ {
+  "name": "오거폰 (우물의가면)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 우드해머·덩굴방망이 · 랭크업 성장"
+ },
+ {
+  "name": "오거폰 (화덕의가면)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 우드해머·덩굴방망이 · 랭크업 성장"
+ },
+ {
+  "name": "오거폰 (주춧돌의가면)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 우드해머·덩굴방망이 · 랭크업 성장"
+ },
+ {
+  "name": "오거폰 (벽록의가면 테라스탈)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 우드해머·엄청난힘 · 랭크업 성장"
+ },
+ {
+  "name": "오거폰 (우물의가면 테라스탈)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 우드해머·덩굴방망이 · 랭크업 성장"
+ },
+ {
+  "name": "오거폰 (화덕의가면 테라스탈)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 우드해머·덩굴방망이 · 랭크업 성장"
+ },
+ {
+  "name": "오거폰 (주춧돌의가면 테라스탈)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 우드해머·덩굴방망이 · 랭크업 성장"
+ },
+ {
+  "name": "꿰뚫는화염",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 역린·대격분 · 랭크업 용의춤"
+ },
+ {
+  "name": "날뛰는우레",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "특수 주력기 라이트닝드라이브·용의파동 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "무쇠암석",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 사이코블레이드·파워풀에지 · 랭크업 칼춤 · 특성 시너지 예리함"
+ },
+ {
+  "name": "무쇠감투",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 사이코브레이크·신비의칼 · 랭크업 나쁜음모 · 특성 시너지 예리함"
+ },
+ {
+  "name": "테라파고스",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [],
+  "focus": "balanced",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 트라이어택·아스트랄비트 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "테라파고스 (테라스탈폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 트라이어택·아스트랄비트 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "테라파고스 (스텔라폼)",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 트라이어택·아스트랄비트 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "복숭악동",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 아스트랄비트·악독사슬 · 랭크업 브레이브차지"
+ },
+ {
+  "name": "알로라 레트라",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 이판사판태클·사죄의찌르기 · 랭크업 똬리틀기 · 특성 시너지 의욕"
+ },
+ {
+  "name": "알로라 고지",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "boss",
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 블리자드랜스·아이언헤드 · 랭크업 기어체인지"
+ },
+ {
+  "name": "알로라 나인테일",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 문포스·냉동빔 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "알로라 닥트리오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 사우전드웨이브·화염볼 · 랭크업 칼춤"
+ },
+ {
+  "name": "알로라 페르시온",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 아그아그존·골드러시 · 랭크업 나쁜음모 · 특성 시너지 테크니션"
+ },
+ {
+  "name": "알로라 딱구리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 이판사판태클·스톤에지 · 랭크업 저주 · 특성 시너지 일렉트릭스킨"
+ },
+ {
+  "name": "알로라 질뻐기",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "fastPhys",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 더스트슈트·기습 · 랭크업 저주"
+ },
+ {
+  "name": "유대변화 개굴닌자",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "fastSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 타오르는분노·하이드로펌프 · 랭크업 명상"
+ },
+ {
+  "name": "영원의 꽃 플라엣테",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 파멸의빛·클로로블라스트 · 랭크업 명상"
+ },
+ {
+  "name": "메가플라엣테",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec",
+   "specTank",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 파멸의빛·클로로블라스트 · 랭크업 명상 · 특성 시너지 페어리오라"
+ },
+ {
+  "name": "나이킹",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 거수탄·난동부리기 · 랭크업 손톱갈기 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "가라르 날쌩마",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 매지컬액셀·배리어러시 · 랭크업 칼춤"
+ },
+ {
+  "name": "가라르 야도란",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "note": "공격·특공이 같아 기술 구성이 더 강한 특수형으로 평가 · 특수 주력기 포톤가이저·셸암즈 · 랭크업 명상"
+ },
+ {
+  "name": "가라르 야도킹",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "physTank",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "secondary": [
+   "support"
+  ],
+  "note": "특수 주력기 포톤가이저·오물웨이브 · 랭크업 명상"
+ },
+ {
+  "name": "창파나이트",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 스타어설트·거수참 · 랭크업 칼춤"
+ },
+ {
+  "name": "가라르 프리져",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 미래예지·데스윙 · 랭크업 명상"
+ },
+ {
+  "name": "가라르 썬더",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·브레이브버드 · 랭크업 벌크업 · 특성 시너지 단단한발톱"
+ },
+ {
+  "name": "가라르 파이어",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank",
+   "specTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 에어로블라스트·타오르는분노 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "산호르곤",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "sweeperSpec",
+   "spread"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 아스트랄비트·파동탄 · 랭크업 껍질깨기"
+ },
+ {
+  "name": "가로막구리",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 이판사판태클·비검천중파 · 랭크업 손톱갈기 · 특성 시너지 근성"
+ },
+ {
+  "name": "가라르 불비달마",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 아이스스피너·화염볼 · 랭크업 배북"
+ },
+ {
+  "name": "데스판",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread"
+  ],
+  "focus": "balanced",
+  "note": "물리 주력기 사우전드웨이브·섀도스틸"
+ },
+ {
+  "name": "가라르 메더",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "spread",
+   "boss",
+   "physTank"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 사우전드애로·더블펀처 · 랭크업 저주"
+ },
+ {
+  "name": "히스이 윈디",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 양날박치기·플레어드라이브 · 랭크업 용의춤 · 특성 시너지 이판사판"
+ },
+ {
+  "name": "히스이 붐볼",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "spread",
+  "roles": [
+   "spread",
+   "support"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 클로로블라스트·깜짝헤드"
+ },
+ {
+  "name": "장침바루",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "support",
+  "roles": [
+   "support"
+  ],
+  "focus": "defense",
+  "note": "물리 주력기 더스트슈트·깨물어부수기 · 랭크업 칼춤"
+ },
+ {
+  "name": "포푸니크",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·독찌르기 · 랭크업 손톱갈기"
+ },
+ {
+  "name": "대쓰여너 (Male)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "sweeperPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 웨이브태클·성묘 · 랭크업 배수의진"
+ },
+ {
+  "name": "히스이 조로아크",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "sweeperSpec",
+  "roles": [
+   "fastSpec",
+   "sweeperSpec"
+  ],
+  "focus": "offense",
+  "note": "특수 주력기 블러드문·섀도볼 · 랭크업 나쁜음모"
+ },
+ {
+  "name": "켄타로스 (컴뱃종)",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "fastPhys",
+  "roles": [
+   "fastPhys",
+   "sweeperPhys",
+   "boss",
+   "physTank"
+  ],
+  "focus": "offense",
+  "note": "물리 주력기 인파이트·난동부리기 · 랭크업 분발"
+ },
+ {
+  "name": "토오",
+  "stat": "atk",
+  "hybrid": false,
+  "primary": "specTank",
+  "roles": [
+   "spread",
+   "specTank",
+   "support"
+  ],
+  "focus": "defense",
+  "secondary": [
+   "support"
+  ],
+  "note": "물리 주력기 지진·독찌르기 · 랭크업 저주"
+ },
+ {
+  "name": "붉은 달 다투곰",
+  "stat": "spa",
+  "hybrid": false,
+  "primary": "physTank",
+  "roles": [
+   "sweeperSpec",
+   "spread",
+   "physTank"
+  ],
+  "focus": "balanced",
+  "note": "특수 주력기 폭음파·열사의폭풍 · 랭크업 나쁜음모"
+ }
+]

@@ -10,6 +10,7 @@ import classicJson from "../../config/classic.json";
 import { resolveConfig } from "./config";
 import { ClassicRecommender, hasFormChange, type PartyRecommendation } from "./recommend";
 import { findings } from "./check";
+import { chargeSkipped } from "./usage";
 import { cleared, eligible, type ClearCriterion } from "../ribbons";
 import { Official, type OfficialData } from "../official";
 
@@ -156,12 +157,14 @@ describe.skipIf(!savePath)("실제 세이브로 클래식 추천", () => {
     for (const c of all) {
       const start = new Set(c.owned.eggMoves.filter((e) => e.unlocked).map((e) => e.fid));
       for (const [k, code] of Object.entries(c.owned.dex.moves)) if (code >= 1 && code <= 5) start.add(Number(k));
+      // Charging moves its own weather fires in one turn (Drought + Solar Beam) are allowed
+      const skip = chargeSkipped({ dex, cfg, form: c.form, abilities: c.activeAbilities });
       for (const b of [c.moveset, ...Object.values(c.builds).map((x) => x.moveset)]) {
         const fids = b.map((m) => m.fid);
         expect(fids.length).toBeLessThanOrEqual(4);
         expect(new Set(fids).size).toBe(fids.length);
         for (const f of fids) {
-          expect(cfg.movesetExclude.has(f)).toBe(false);
+          expect(cfg.movesetExclude.has(f) && !skip.has(f)).toBe(false);
           expect(start.has(f)).toBe(true);
         }
       }

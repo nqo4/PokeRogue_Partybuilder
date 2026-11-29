@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { typeStyle } from "../lib/color";
-import { typesInGameOrder, type Dex } from "../lib/dex";
+import { typesInGameOrder, type Dex, type DexSpecies } from "../lib/dex";
 import type { OwnedStarter } from "../lib/starters";
 import { ROLES, ROLE_NAMES, type Candidate, type Reason } from "../lib/classic/candidate";
 import { ClassicRecommender, hasFormChange, type PartyRecommendation } from "../lib/classic/recommend";
@@ -285,7 +285,7 @@ export function ClassicRecommenderView({ starters, dex, status, mode, onBuildFro
         </p>
       )}
       {results?.map((r, i) => (
-        <PartyCard key={r.key} index={i} rec={r} dex={dex} status={status} typeBadge={typeBadge} warn={warn} />
+        <PartyCard key={r.key} index={i} rec={r} dex={dex} status={status} typeBadge={typeBadge} warn={warn} recommender={recommender} />
       ))}
       </div>
     </section>
@@ -300,6 +300,7 @@ export function PartyCard({
   status,
   typeBadge,
   warn = () => null,
+  recommender,
 }: {
   index: number;
   /** 머리 제목 (없으면 "추천 n") */
@@ -310,8 +311,20 @@ export function PartyCard({
   typeBadge: (fid: number) => JSX.Element;
   /** 챌린지에서 못 쓰는 형태가 있는 포켓몬의 경고 문구 */
   warn?: (o: OwnedStarter) => string | null;
+  /** 있으면 멤버마다 최종 형태(진화 갈래·메가진화·거다이맥스 등)를 골라 그 형태 기준으로 다시 평가한다 */
+  recommender?: ClassicRecommender | null;
 }) {
-  const a = rec.analysis;
+  // 사용자가 고른 형태 (SpeciesId → Dex idx). 고르면 그 형태로 다시 평가하고 파티 분석도 새로 한다
+  const [chosen, setChosen] = useState<Record<number, number>>({});
+  const a = useMemo(() => {
+    if (!recommender || !Object.keys(chosen).length) return rec.analysis;
+    const members = rec.analysis.members.map((m) => {
+      const f = chosen[m.owned.speciesId];
+      return f == null ? m : (recommender.candidate(m.owned.speciesId, f) ?? m);
+    });
+    const fixed = rec.fixed && new Map([...rec.fixed].map(([c, p]) => [members.find((x) => x.owned.speciesId === c.owned.speciesId) ?? c, p]));
+    return recommender.analyze(members, fixed);
+  }, [rec, recommender, chosen]);
   const forms = a.members.filter(hasFormChange).length;
   // 근거는 기본으로 접어 두고, 요약 줄에서 누른 포켓몬(또는 전부)만 펼친다
   const [open, setOpen] = useState<Set<number>>(() => new Set());
@@ -354,6 +367,7 @@ export function PartyCard({
               </span>
               <span className={`strip-position${a.positions[i] ? ` role-${a.positions[i]}` : a.free[i] ? " free" : " unfit"}`}>
                 {a.positions[i] ? ROLE_NAMES[a.positions[i]!] : a.free[i] ? "역할 없음" : "포지션 겹침"}
+                {a.secondary[i] && ` + ${ROLE_NAMES[a.secondary[i]!]}`}
               </span>
             </button>
           </li>
@@ -386,7 +400,18 @@ export function PartyCard({
 
       <div id={detailId} className="members" hidden={open.size === 0}>
         {a.members.map((m, i) =>
-          open.has(i) ? <MemberCard key={m.owned.speciesId} m={m} roles={a.memberRoles[i]} position={a.positions[i]} typeBadge={typeBadge} warning={warn(m.owned)} /> : null,
+          open.has(i) ? (
+            <MemberCard
+              key={m.owned.speciesId}
+              m={m}
+              roles={a.memberRoles[i]}
+              position={a.positions[i]}
+              typeBadge={typeBadge}
+              warning={warn(m.owned)}
+              forms={recommender?.forms(m.owned.speciesId) ?? []}
+              onForm={(f) => setChosen((prev) => ({ ...prev, [m.owned.speciesId]: f }))}
+            />
+          ) : null,
         )}
       </div>
 
@@ -465,6 +490,8 @@ function MemberCard({
   position,
   typeBadge,
   warning,
+  forms = [],
+  onForm,
 }: {
   m: Candidate;
   roles: (typeof ROLES)[number][];
@@ -472,6 +499,9 @@ function MemberCard({
   position: (typeof ROLES)[number] | null;
   typeBadge: (fid: number) => JSX.Element;
   warning?: string | null;
+  /** 고를 수 있는 최종 형태 (2개 이상이면 고르는 버튼을 보여 준다) */
+  forms?: DexSpecies[];
+  onForm?: (formIdx: number) => void;
 }) {
   const o = m.owned;
   const basis = position ?? m.primaryRole;
@@ -501,6 +531,15 @@ function MemberCard({
             {o.luck > 0 && <span className={`luck luck-${o.luck}`}>럭 {o.luck}</span>}
             {hasFormChange(m) && <span className="form-badge">폼 변화</span>}
           </div>
+          {forms.length > 1 && onForm && (
+            <div className="view-toggle form-pick" role="group" aria-label={`${o.name} 쓸 형태`}>
+              {forms.map((f) => (
+                <button key={f.idx} className={f.idx === m.form.idx ? "active" : ""} aria-pressed={f.idx === m.form.idx} onClick={() => onForm(f.idx)}>
+                  {f.name}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
       </div>
       <div className="roles">
