@@ -243,9 +243,11 @@ describe.skipIf(!savePath)("물리·특수 역할", () => {
       // 특수 역할은 판정하지 않는다
       expect(swampert.roles.fastSpec.score).toBe(0);
       expect(swampert.roles.sweeperSpec.score).toBe(0);
-      // 추천 기술에 특수기(탁류 등)가 없다
-      for (const b of [swampert.moveset, ...Object.values(swampert.builds).map((x) => x.moveset)])
-        for (const m of b) expect(dex.move(m.fid)?.cat, dex.name(m.fid)).not.toBe(1);
+      // 주력 공격기는 물리기. 특수기는 물리기를 다 쓴 뒤 빈칸을 채울 때만 (자속 주력기 이유가 붙지 않는다)
+      for (const b of [swampert.moveset, ...Object.values(swampert.builds).map((x) => x.moveset)]) {
+        const firstAttack = b.find((m) => dex.move(m.fid)?.cat !== 2);
+        if (firstAttack) expect(dex.move(firstAttack.fid)?.cat, dex.name(firstAttack.fid)).toBe(0);
+      }
     }
   });
 

@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { typeStyle } from "../lib/color";
 import { typesInGameOrder, type Dex, type DexSpecies } from "../lib/dex";
 import type { OwnedStarter } from "../lib/starters";
-import { ROLES, ROLE_NAMES, type Candidate, type Reason } from "../lib/classic/candidate";
+import { ROLES, ROLE_NAMES, type Candidate, type MovePick, type Reason } from "../lib/classic/candidate";
 import { ClassicRecommender, hasFormChange, type PartyRecommendation } from "../lib/classic/recommend";
 import { ROLE_THRESHOLD, type FixedPosition, type PartyAnalysis } from "../lib/classic/party";
 import { Sprite } from "./Sprite";
@@ -469,6 +469,34 @@ export function PartyCard({
   );
 }
 
+/** 기술 4칸: 칸마다 추천 기술과 "또는" 대안. source 면 배우는 방법(알기술·Lv.·기술머신)을 모두 붙인다 */
+function MoveList({ picks, m, source = false }: { picks: MovePick[]; m: Candidate; source?: boolean }) {
+  const o = m.owned;
+  const tag = (fid: number) => {
+    const egg = o.eggMoves.findIndex((e) => e.fid === fid);
+    const label = egg >= 0 ? (egg === 3 ? "레어 알기술" : "알기술") : source ? m.moveSource[fid] : null;
+    if (!label) return null;
+    return <span className={egg >= 0 ? "egg-tag" : "src-tag"}>{label}</span>;
+  };
+  return (
+    <ol className="moveset">
+      {picks.map((p) => (
+        <li key={p.fid} className={o.eggMoves[3]?.fid === p.fid && o.eggMoves[3].unlocked ? "rare-egg" : undefined}>
+          <MoveLabel fid={p.fid} />
+          {tag(p.fid)}
+          {p.alts?.map((a) => (
+            <span key={a} className="move-alt">
+              <span className="muted">또는</span> <MoveLabel fid={a} />
+              {tag(a)}
+            </span>
+          ))}
+          <span className="build-why">{p.why}</span>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 /** 판정 이유: 글자 + 누를 수 있는 특성·기술 이름 */
 export function ReasonView({ r }: { r: Reason }) {
   return (
@@ -506,6 +534,7 @@ function MemberCard({
   const o = m.owned;
   const basis = position ?? m.primaryRole;
   const build = basis ? m.builds[basis] : { moveset: m.moveset, nature: m.nature };
+  const final = basis ? m.builds[basis].final : m.finalMoveset;
   const evolves = m.form.idx !== o.dex.idx;
   return (
     <div className="member">
@@ -532,7 +561,7 @@ function MemberCard({
             {hasFormChange(m) && <span className="form-badge">폼 변화</span>}
           </div>
           {forms.length > 1 && onForm && (
-            <div className="view-toggle form-pick" role="group" aria-label={`${o.name} 쓸 형태`}>
+            <div className="form-pick" role="group" aria-label={`${o.name} 쓸 형태`}>
               {forms.map((f) => (
                 <button key={f.idx} className={f.idx === m.form.idx ? "active" : ""} aria-pressed={f.idx === m.form.idx} onClick={() => onForm(f.idx)}>
                   {f.name}
@@ -593,21 +622,11 @@ function MemberCard({
           </dd>
           <dt title="스타터 화면에서 고를 수 있는 기술: 레벨 5 이하에 배우는 기술 + 해금한 알기술">시작 기술</dt>
           <dd>
-            {build.moveset.length ? (
-              <ol className="moveset">
-                {build.moveset.map((p) => (
-                  <li key={p.fid} className={o.eggMoves[3]?.fid === p.fid && o.eggMoves[3].unlocked ? "rare-egg" : undefined}>
-                    <MoveLabel fid={p.fid} />
-                    {o.eggMoves.some((e) => e.fid === p.fid) && (
-                      <span className="egg-tag">{o.eggMoves[3]?.fid === p.fid ? "레어 알기술" : "알기술"}</span>
-                    )}
-                    <span className="build-why">{p.why}</span>
-                  </li>
-                ))}
-              </ol>
-            ) : (
-              <span className="muted">고를 수 있는 시작 기술 없음</span>
-            )}
+            {build.moveset.length ? <MoveList picks={build.moveset} m={m} /> : <span className="muted">고를 수 있는 시작 기술 없음</span>}
+          </dd>
+          <dt title="여정 중에 쓸 기술: 레벨업·해금 알기술·기술머신. 칸마다 '또는' 뒤의 기술로 바꿔 써도 됩니다">최종 기술</dt>
+          <dd>
+            {final.length ? <MoveList picks={final} m={m} source /> : <span className="muted">추천할 기술 없음</span>}
           </dd>
         </dl>
       </section>

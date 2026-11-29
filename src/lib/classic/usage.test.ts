@@ -165,3 +165,42 @@ describe("type-dependent moves and build", () => {
     }
   });
 });
+
+describe("movesets", () => {
+  it("start moves fill 4 slots when 4+ start moves exist; alternatives never repeat a move", () => {
+    for (const s of dex.species.filter((x) => x.starter && x.form === 0).slice(0, 150)) {
+      const owned = fullyUnlocked(dex, s);
+      const start = new Set(owned.eggMoves.map((e) => e.fid));
+      for (const [k, code] of Object.entries(s.moves)) if (code >= 1 && code <= 5) start.add(Number(k));
+      const c = builder.build(owned);
+      for (const b of Object.values(c.builds)) {
+        for (const list of [b.moveset, b.final]) {
+          const all = list.flatMap((p) => [p.fid, ...(p.alts ?? [])]);
+          expect(new Set(all).size, c.form.name).toBe(all.length);
+        }
+        const usable = [...start].filter((f) => !cfg.movesetExclude.has(f) && dex.move(f)?.power !== 0);
+        if (usable.length >= 6) expect(b.moveset.length, c.form.name).toBe(4);
+        // final moves are learnable: level-up / egg / TM, each with a source label
+        for (const p of b.final) for (const f of [p.fid, ...(p.alts ?? [])]) expect(c.moveSource[f], `${c.form.name} ${dex.name(f)}`).toBeTruthy();
+      }
+    }
+  });
+
+  it("Mega Garchomp Z (special) gets 4 start moves with one setup move; the other setup is its alternative", () => {
+    const c = cand("메가한카리아스Z");
+    expect(c.moveset.length).toBe(4);
+    const setups = c.moveset.filter((p) => p.why === "랭크업");
+    expect(setups.length).toBe(1);
+    expect(setups[0].fid).toBe(mv("나쁜음모"));
+    expect(setups[0].alts).toContain(mv("용의춤"));
+  });
+
+  it("at most one setup move per moveset", () => {
+    for (const s of dex.species.filter((x) => x.starter && x.form === 0).slice(0, 200)) {
+      const c = builder.build(fullyUnlocked(dex, s));
+      for (const b of Object.values(c.builds))
+        for (const list of [b.moveset, b.final])
+          expect(list.filter((p) => /랭크업/.test(p.why)).length, c.form.name).toBeLessThanOrEqual(1);
+    }
+  });
+});

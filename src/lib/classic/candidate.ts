@@ -98,6 +98,8 @@ export interface AbilityPick {
 export interface MovePick {
   fid: number;
   why: string;
+  /** Moves that fit this slot about as well ("A or B") */
+  alts?: number[];
 }
 
 /** 특성 선택 기준: 기본은 화력, 막이·서포터가 주 역할이면 그 역할에 맞는 특성을 다시 고른다 */
@@ -138,7 +140,11 @@ export interface Candidate {
   /** 주 역할에 맞춘 추천 기술 (최대 4개) */
   moveset: MovePick[];
   /** 역할별 추천 기술·성격. 파티에서 다른 포지션을 맡으면 그 포지션 것을 쓴다 */
-  builds: Record<Role, { moveset: MovePick[]; nature: Candidate["nature"] }>;
+  builds: Record<Role, { moveset: MovePick[]; nature: Candidate["nature"]; final: MovePick[] }>;
+  /** Final moveset for the main role: level-up, egg moves and TMs (moves learned during the run) */
+  finalMoveset: MovePick[];
+  /** How each recommended move is learned ("알기술", "레어 알기술", "Lv.48", "진화", "기술머신") */
+  moveSource: Record<number, string>;
   /** 개별 평가 점수 */
   value: number;
   /** 해금 상태·성격 등 품질 관련 설명 */
@@ -347,8 +353,15 @@ export class CandidateBuilder {
         f.form === 0 &&
         (f === owned.dex || f === form || (f.id === form.id && f.img === String(f.id)) || (!f.starter && !f.final)),
     );
+    const levelOf = new Map<number, number>();
     for (const f of lineage) {
-      for (const [k, code] of Object.entries(f.moves)) if (code <= 200) addMove(src, Number(k), "level");
+      for (const [k, code] of Object.entries(f.moves)) {
+        if (code > 200) continue;
+        addMove(src, Number(k), "level");
+        const prev = levelOf.get(Number(k));
+        // evolution (0) over levels, the lowest level otherwise, relearn (-1) only if nothing else
+        if (prev == null || prev === -1 || (code !== -1 && code < prev)) levelOf.set(Number(k), code);
+      }
     }
     owned.eggMoves.forEach((m) => m.unlocked && addMove(src, m.fid, "egg"));
     const rolePool = toPool(src, dex);
@@ -645,7 +658,33 @@ export class CandidateBuilder {
     const startSet = new Set(owned.eggMoves.filter((m) => m.unlocked).map((m) => m.fid));
     for (const [k, code] of Object.entries(owned.dex.moves)) if (code >= 1 && code <= 5) startSet.add(Number(k));
     const onlyStart = (l: MoveEntry[]) => l.filter(([f]) => startSet.has(f));
-    const startList = onlyStart(usableList);
+    // Every category: off-category attacks only fill slots the main category cannot (scored ×0.6)
+    const startList = onlyStart(moveList);
+    // Final moveset: everything learned during the run (level-up, unlocked egg moves) plus TMs
+    const inMoves = new Set(moveList.map(([f]) => f));
+    const tmList: MoveEntry[] = learnable
+      .filter((p) => p.source === "tm" && !inMoves.has(p.fid))
+      .map((p) => [p.fid, adjust(p.fid, p.m)] as const);
+    const finalList = [...moveList, ...tmList];
+    const moveSource: Record<number, string> = {};
+    const eggIdx = new Map(owned.eggMoves.map((e, i) => [e.fid, i]));
+    for (const [f] of finalList) {
+      const lv = levelOf.get(f);
+      moveSource[f] = eggIdx.has(f)
+        ? eggIdx.get(f) === 3 ? "레어 알기술" : "알기술"
+        : lv != null ? lv === 0 ? "진화" : lv === -1 ? "기억버섯" : `Lv.${lv}` : "기술머신";
+    }
+    const fullLists = (k: "atk" | "spa") => ({
+      prio: prioMoves[k],
+      setup: setupList[k],
+      defSetup,
+      spdSetup,
+      spread: spreadMoves,
+      multiHit: multiHitMoves,
+      rec: recMoves,
+      sup: supMoves,
+      statAttacks,
+    });
     const listsFor = (k: "atk" | "spa") => ({
       prio: onlyStart(prioMoves[k]),
       setup: onlyStart(setupList[k]),
@@ -668,6 +707,7 @@ export class CandidateBuilder {
           {
             moveset: this.pickMoveset(r, types, st, activeAbilities, startList, listsFor(st), hybrid, skipCharge, form.stats),
             nature: this.pickNature(owned.natures, st, r, bodyPressUser && build.focus === "defense"),
+            final: this.pickMoveset(r, types, st, activeAbilities, finalList, fullLists(st), hybrid, skipCharge, form.stats),
           },
         ];
       }),
@@ -675,6 +715,9 @@ export class CandidateBuilder {
     const moveset = primaryRole
       ? builds[primaryRole].moveset
       : this.pickMoveset(null, types, offenseStat, activeAbilities, startList, listsFor(offenseStat), hybrid, skipCharge, form.stats);
+    const finalMoveset = primaryRole
+      ? builds[primaryRole].final
+      : this.pickMoveset(null, types, offenseStat, activeAbilities, finalList, fullLists(offenseStat), hybrid, skipCharge, form.stats);
     const abilityWhy =
       isTank(focus)
         ? `${ROLE_NAMES[focus]} 역할: 받는 피해를 줄이는 특성`
@@ -745,6 +788,8 @@ export class CandidateBuilder {
       notes,
       typeChange,
       usage: { category: kind.category, build, secondaryRoles },
+      finalMoveset,
+      moveSource,
     };
   }
 
@@ -1002,14 +1047,17 @@ export class CandidateBuilder {
     const clash = (fid: number) =>
       (fid === cfg.bodyPurge && [...used].some((u) => cfg.weightMoves.has(u))) ||
       (cfg.weightMoves.has(fid) && used.has(cfg.bodyPurge));
+    // One setup move per moveset (Nasty Plot or Dragon Dance, not both): the others are offered as alternatives
+    const setupFids = new Set([...lists.setup, ...lists.defSetup, ...lists.spdSetup].map(([f]) => f));
+    const secondSetup = (fid: number) => setupFids.has(fid) && [...used].some((u) => setupFids.has(u));
     const add = (fid: number | undefined, why: string, cover = true) => {
-      if (fid == null || picks.length >= 4 || used.has(fid) || clash(fid)) return;
+      if (fid == null || picks.length >= 4 || used.has(fid) || clash(fid) || secondSetup(fid)) return;
       used.add(fid);
       const m = dex.move(fid);
       if (cover && m && m.cat !== 2) covered.add(m.type);
       picks.push({ fid, why });
     };
-    const first = (l: MoveEntry[]) => l.find(([fid]) => ok(fid) && !used.has(fid) && !clash(fid))?.[0];
+    const first = (l: MoveEntry[]) => l.find(([fid]) => ok(fid) && !used.has(fid) && !clash(fid) && !secondSetup(fid))?.[0];
     // Body Press (defense) / Foul Play (target's attack) as a defensive build's attack, best first
     const statAttack = () => {
       const def = stats?.[2] ?? 0;
@@ -1078,8 +1126,25 @@ export class CandidateBuilder {
       if (picks.length === before) add(first(lists.rec), "회복기");
       if (picks.length === before) add(first(lists.sup), "보조기");
       if (picks.length === before) add(attacks.find((a) => !used.has(a.fid))?.fid, "공격기");
-      if (picks.length === before) add(moveList.find(([f]) => ok(f) && !used.has(f))?.[0], "남은 시작 기술");
+      if (picks.length === before) add(moveList.find(([f]) => ok(f) && !used.has(f) && !secondSetup(f))?.[0], "남은 시작 기술");
       if (picks.length === before) break;
+    }
+    // Alternatives per slot: attacks scoring at least 80% of the pick, or other moves of the same kind
+    // (setup, recovery, support). Each alternative is offered once.
+    const offered = new Set(used);
+    const kinds = [lists.setup, lists.defSetup, lists.spdSetup, lists.rec, lists.sup, lists.statAttacks];
+    for (const p of picks) {
+      const m = dex.move(p.fid);
+      let pool: number[] = [];
+      if (m && m.cat !== 2 && !lists.statAttacks.some(([f]) => f === p.fid)) {
+        const v = attacks.find((a) => a.fid === p.fid)?.v ?? 0;
+        pool = attacks.filter((a) => a.v >= v * 0.8 && a.m.cat === m.cat).map((a) => a.fid);
+      } else {
+        pool = (kinds.find((l) => l.some(([f]) => f === p.fid)) ?? []).map(([f]) => f);
+      }
+      const alts = pool.filter((f) => !offered.has(f) && ok(f) && !clash(f)).slice(0, 2);
+      alts.forEach((f) => offered.add(f));
+      if (alts.length) p.alts = alts;
     }
     return picks;
   }
