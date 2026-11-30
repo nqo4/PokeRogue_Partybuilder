@@ -825,3 +825,18 @@ tr.current > td { background: var(--hover); }
 /* 기술 칸의 "또는" 대안과 배우는 방법 */
 .move-alt { display: inline-flex; align-items: center; gap: 4px; margin-left: 6px; }
 .src-tag { margin-left: 4px; padding: 0 5px; border: 1px solid var(--border); border-radius: 4px; color: var(--muted); font-size: 0.72rem; white-space: nowrap; }
+/* Final moveset: one numbered box per slot; the first line is the pick, "또는" lines are swaps */
+.moveset.slots { gap: 6px; }
+.moveset.slots .slot {
+  display: grid; grid-template-columns: auto 1fr; align-items: start; gap: 8px;
+  padding: 5px 8px; border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 6px; background: var(--hover);
+}
+.slot-no {
+  display: inline-grid; place-items: center; width: 20px; height: 20px; margin-top: 1px; border-radius: 50%;
+  background: var(--accent); color: var(--on-accent); font-size: 0.75rem; font-weight: 700;
+}
+.slot-body { display: grid; gap: 3px; min-width: 0; }
+.slot-main, .slot-alt { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 0; }
+.slot-main { font-weight: 600; }
+.slot-main .build-why { font-weight: 400; }
+.slot-alt { gap: 2px 4px; padding-left: 10px; border-left: 1px dashed var(--border); font-size: 0.85rem; }

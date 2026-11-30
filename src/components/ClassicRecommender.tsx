@@ -485,10 +485,43 @@ function MoveList({ picks, m, source = false }: { picks: MovePick[]; m: Candidat
     if (!label) return null;
     return <span className={egg >= 0 ? "egg-tag" : "src-tag"}>{label}</span>;
   };
+  const rare = (fid: number) => (o.eggMoves[3]?.fid === fid && o.eggMoves[3].unlocked ? "rare-egg" : undefined);
+  if (source) {
+    // Final moveset: one box per slot; the pick and its alternatives ordered egg move > level-up > TM
+    const rank = (fid: number) => {
+      const s = m.moveSource[fid] ?? "";
+      return s.includes("알기술") ? 0 : s.startsWith("Lv.") || s === "진화" ? 1 : s === "기억버섯" ? 2 : 3;
+    };
+    return (
+      <ol className="moveset slots">
+        {picks.map((p, i) => {
+          const [main, ...alts] = [p.fid, ...(p.alts ?? [])].map((f, j) => [f, j] as const).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([f]) => f);
+          return (
+            <li key={p.fid} className="slot">
+              <span className="slot-no" aria-label={`${i + 1}번 칸`}>{i + 1}</span>
+              <div className="slot-body">
+                <div className={`slot-main ${rare(main) ?? ""}`}>
+                  <MoveLabel fid={main} />
+                  {tag(main)}
+                  <span className="build-why">{p.why}</span>
+                </div>
+                {alts.map((a) => (
+                  <div key={a} className={`slot-alt ${rare(a) ?? ""}`}>
+                    <span className="muted">또는</span> <MoveLabel fid={a} />
+                    {tag(a)}
+                  </div>
+                ))}
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+    );
+  }
   return (
     <ol className="moveset">
       {picks.map((p) => (
-        <li key={p.fid} className={o.eggMoves[3]?.fid === p.fid && o.eggMoves[3].unlocked ? "rare-egg" : undefined}>
+        <li key={p.fid} className={rare(p.fid)}>
           <MoveLabel fid={p.fid} />
           {tag(p.fid)}
           {p.alts?.map((a) => (
