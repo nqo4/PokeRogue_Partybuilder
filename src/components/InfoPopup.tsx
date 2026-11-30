@@ -3,6 +3,7 @@ import { createContext, useContext, useEffect, useRef, useState, type ReactNode 
 import { typeStyle } from "../lib/color";
 import { TYPE_KEYS, type Dex } from "../lib/dex";
 import { ItemIcon } from "./ItemIcon";
+import { variablePower } from "../lib/movePower";
 
 interface Open {
   fid: number;
@@ -89,6 +90,7 @@ export function InfoBody({ dex, fid }: { dex: Dex; fid: number }) {
     return `${pre}${d.procNames[eff] ?? `효과 ${eff}`}${amount}`;
   });
   const tags = move.tags.map((t) => d.tagNames[t]).filter(Boolean);
+  const vp = move.cat !== 2 ? variablePower(dex.name(fid), move.power) : null;
   return (
     <>
       <div className="info-title">
@@ -107,7 +109,7 @@ export function InfoBody({ dex, fid }: { dex: Dex; fid: number }) {
       <dl className="move-stats">
         <div>
           <dt>위력</dt>
-          <dd>{val(move.power)}</dd>
+          <dd>{vp ? vp.range : val(move.power)}</dd>
         </div>
         <div>
           <dt>명중률</dt>
@@ -122,6 +124,7 @@ export function InfoBody({ dex, fid }: { dex: Dex; fid: number }) {
           <dd>{move.priority > 0 ? `+${move.priority}` : move.priority}</dd>
         </div>
       </dl>
+      {vp && <p className="small muted">위력 변동: {vp.note}</p>}
       {desc && <p>{desc}</p>}
       {(procs.length > 0 || tags.length > 0) && (
         <ul className="small muted info-tags">

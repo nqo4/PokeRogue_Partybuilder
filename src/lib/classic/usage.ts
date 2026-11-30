@@ -189,6 +189,23 @@ export function effectiveMove(ctx: MoveCtx, fid: number, m: MoveInfo, hasSetup =
     case "typeLoss":
       mult *= vc.typeLoss;
       break;
+    case "targetHpScaled":
+      // Crush Grip / Wring Out / Hard Press: max power × target HP ratio; foes start each wave at full HP
+      power = (vc.targetHpMaxPower as Record<string, number>)[dex.name(fid)] ?? 0;
+      mult *= vc.targetHpScaled;
+      break;
+    case "lowHpStronger":
+      // Flail / Reversal: strong only at low HP, which the player has to set up on purpose
+      power = vc.lowHpPower;
+      break;
+    case "friendship":
+      // Return, Pika Papow, Veevee Volley: friendship / 2.5. Starters reach max friendship only ~65 waves in
+      power = vc.friendshipPower;
+      mult *= vc.friendship;
+      break;
+    case "fixedLevel":
+      // Seismic Toss / Night Shade: damage = level, not an attack-stat move (tank / support filler only)
+      return null;
     case "userType":
       type = form.types[0];
       break;

@@ -11,6 +11,7 @@ import type { FormStatus, OwnedStarter } from "../lib/starters";
 import { Sprite, SpriteSelectContext, nationalDex } from "./Sprite";
 import { ShinyTiers } from "./ShinyTiers";
 import { InfoLink, MoveLabel } from "./InfoPopup";
+import { variablePower } from "../lib/movePower";
 import { useOfficial } from "./OfficialContext";
 import { howToGet } from "../lib/obtain";
 import { ItemIcon, ItemText } from "./ItemIcon";
@@ -493,6 +494,7 @@ function MovesPanel({ species, dex }: { species: DexSpecies; dex: Dex }) {
             <tbody>
               {rows.map((e) => {
                 const m = dex.move(e.fid);
+                const vp = m && m.cat !== 2 ? variablePower(dex.name(e.fid), m.power) : null;
                 return (
                   <tr key={e.fid}>
                     <td className="small">
@@ -511,7 +513,7 @@ function MovesPanel({ species, dex }: { species: DexSpecies; dex: Dex }) {
                       {"tier" in e && e.code <= 207 && <span className="muted small"> {e.code >= 205 ? "레어 알기술" : "알기술"}</span>}
                     </td>
                     <td className="small muted">{m ? CAT_NAMES[m.cat] : ""}</td>
-                    <td className="num small">{m && m.power > 0 ? m.power : "—"}</td>
+                    <td className="num small" title={vp?.note}>{vp ? vp.range : m && m.power > 0 ? m.power : "—"}</td>
                     <td className="num small">{m && m.acc > 0 ? m.acc : "—"}</td>
                   </tr>
                 );

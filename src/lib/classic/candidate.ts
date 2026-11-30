@@ -1127,6 +1127,11 @@ export class CandidateBuilder {
       const a = attacks.find((x) => !used.has(x.fid) && !covered.has(x.m.type) && x.v >= minCoverage);
       if (a) add(a.fid, `${dex.name(a.m.type)} 타입 견제`);
     };
+    // Seismic Toss / Night Shade (damage = level): only for a tank / support that has no other attack yet
+    const fixedFiller = () => {
+      const hasAttack = picks.some((p) => attacks.some((a) => a.fid === p.fid) || lists.statAttacks.some(([f]) => f === p.fid));
+      if (!hasAttack) add(first(moveList.filter(([f]) => cfg.variableCalc.get(f) === "fixedLevel")), "고정 피해 (레벨만큼)");
+    };
 
     switch (role) {
       case "fastPhys":
@@ -1158,6 +1163,7 @@ export class CandidateBuilder {
         add(first(role === "physTank" ? lists.defSetup : lists.spdSetup), role === "physTank" ? "방어 랭크업" : "특방 랭크업");
         statAttack();
         stab();
+        fixedFiller();
         add(first(lists.sup), "보조기");
         break;
       case "support":
@@ -1165,6 +1171,7 @@ export class CandidateBuilder {
         add(first(lists.sup), "보조기");
         add(first(lists.rec), "회복기");
         stab();
+        fixedFiller();
         break;
     }
     // 남은 칸: 자속기 → 견제기 → 랭크업 → 회복·보조기 → 아무 공격기

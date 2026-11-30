@@ -72,7 +72,11 @@ export type VariableCalc =
   | "fasterStronger"
   | "typeLoss"
   | "userType"
-  | "hiddenPower";
+  | "hiddenPower"
+  | "targetHpScaled"
+  | "lowHpStronger"
+  | "friendship"
+  | "fixedLevel";
 
 /** An ability that boosts some attacks (abilityMoveBoosts in classic.json) */
 export interface AbilityBoost {

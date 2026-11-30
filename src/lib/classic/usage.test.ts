@@ -69,6 +69,21 @@ describe("physical / special / hybrid by usage", () => {
 });
 
 describe("special calculations", () => {
+  it("HP / friendship moves get a discounted power; fixed level damage is not an attack", () => {
+    const grip = eff("레지기가스", [], "묵사발")!;
+    expect(grip.power).toBe(120);
+    expect(grip.mult).toBeCloseTo(0.75);
+    expect(eff("대왕끼리동", [], "하드프레스")!.power).toBe(100);
+    expect(eff("루카리오", [], "기사회생")!.power).toBe(40);
+    const flail = eff("잉어킹", [], "바둥바둥")!;
+    expect(flail.power).toBe(40);
+    const ret = eff("망나뇽", [], "은혜갚기")!;
+    expect(ret.power).toBe(102);
+    expect(ret.mult).toBeCloseTo(0.75);
+    expect(eff("망나뇽", [], "화풀이")).toBeNull();
+    expect(eff("해피너스", [], "지구던지기")).toBeNull();
+  });
+
   it("Photon Geyser is physical when attack is higher", () => {
     const e = eff("솔가레오", [], "포톤가이저")!;
     expect(e.cat).toBe(0);
