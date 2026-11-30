@@ -182,6 +182,19 @@ describe("type-dependent moves and build", () => {
 });
 
 describe("movesets", () => {
+  it("Lucario: all 4 egg moves start (Triple Axel counts its 3 hits); same-type alternatives, TMs only as alternatives", () => {
+    const f = form("루카리오");
+    const owned = fullyUnlocked(dex, dex.family(f.family).find((s) => s.starter && s.form === 0)!);
+    const eggs = owned.eggMoves.map((e) => e.fid);
+    expect(eggs).toContain(mv("트리플악셀"));
+    const phys = builder.build(owned, f, "atk");
+    expect(phys.moveset.map((p) => p.fid).sort()).toEqual([...eggs].sort());
+    const spec = builder.build(owned, f, "spa");
+    const steel = spec.finalMoveset.find((p) => p.fid === mv("타키온커터"))!;
+    expect(steel.alts).toContain(mv("철제광선"));
+    for (const a of steel.alts!) expect(dex.move(a)!.type).toBe(dex.move(mv("타키온커터"))!.type);
+  });
+
   it("start moves fill 4 slots when 4+ start moves exist; alternatives never repeat a move", () => {
     for (const s of dex.species.filter((x) => x.starter && x.form === 0).slice(0, 150)) {
       const owned = fullyUnlocked(dex, s);
@@ -197,6 +210,9 @@ describe("movesets", () => {
         if (usable.length >= 6) expect(b.moveset.length, c.form.name).toBe(4);
         // final moves are learnable: level-up / egg / TM, each with a source label
         for (const p of b.final) for (const f of [p.fid, ...(p.alts ?? [])]) expect(c.moveSource[f], `${c.form.name} ${dex.name(f)}`).toBeTruthy();
+        // a TM is only an alternative (it may never show up in the shop); Focus Punch is never suggested
+        for (const p of b.final) expect(c.moveSource[p.fid], `${c.form.name} ${dex.name(p.fid)}`).not.toBe("기술머신");
+        for (const list of [b.moveset, b.final]) expect(list.flatMap((p) => [p.fid, ...(p.alts ?? [])])).not.toContain(mv("힘껏펀치"));
       }
     }
   });

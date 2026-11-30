@@ -234,6 +234,8 @@ export function offenseKind(
 /** Learn-code → move source (egg moves 201-208, TMs 209-211, everything else level-up / evolution / relearn) */
 const sourceOfCode = (code: number): MoveSource => (code >= 209 ? "tm" : code >= 201 ? "egg" : "level");
 const SOURCE_RANK: Record<MoveSource, number> = { tm: 0, level: 1, egg: 2 };
+/** Three-hit moves whose hits grow 1x / 2x / 3x (each hit checks accuracy) */
+const ESCALATING_HITS = new Set(["트리플악셀", "트리플킥"]);
 
 function addMove(out: Map<number, MoveSource>, fid: number, s: MoveSource) {
   const cur = out.get(fid);
@@ -705,6 +707,11 @@ export class CandidateBuilder {
         ? eggIdx.get(f) === 3 ? "레어 알기술" : "알기술"
         : lv != null ? lv === 0 ? "진화" : lv === -1 ? "기억버섯" : `Lv.${lv}` : "기술머신";
     }
+    // Egg moves are there from the start, level-up moves surely come, Memory Mushroom moves need the item, TMs may never show up
+    const srcRank = (f: number) => {
+      const s = moveSource[f] ?? "기술머신";
+      return s.includes("알기술") ? 0 : s === "기억버섯" ? 2 : s === "기술머신" ? 3 : 1;
+    };
     const fullLists = (k: "atk" | "spa") => ({
       prio: prioMoves[k],
       setup: setupList[k],
@@ -736,19 +743,19 @@ export class CandidateBuilder {
         return [
           r,
           {
-            moveset: this.pickMoveset(r, types, st, activeAbilities, startList, listsFor(st), hybrid, skipCharge, form.stats),
+            moveset: this.pickMoveset(r, types, st, activeAbilities, startList, listsFor(st), hybrid, skipCharge, form.stats, srcRank),
             nature: this.pickNature(owned.natures, st, r, bodyPressUser && build.focus === "defense", hybrid ? form.stats : undefined),
-            final: this.pickMoveset(r, types, st, activeAbilities, finalList, fullLists(st), hybrid, skipCharge, form.stats),
+            final: this.pickMoveset(r, types, st, activeAbilities, finalList, fullLists(st), hybrid, skipCharge, form.stats, srcRank),
           },
         ];
       }),
     ) as Candidate["builds"];
     const moveset = primaryRole
       ? builds[primaryRole].moveset
-      : this.pickMoveset(null, types, offenseStat, activeAbilities, startList, listsFor(offenseStat), hybrid, skipCharge, form.stats);
+      : this.pickMoveset(null, types, offenseStat, activeAbilities, startList, listsFor(offenseStat), hybrid, skipCharge, form.stats, srcRank);
     const finalMoveset = primaryRole
       ? builds[primaryRole].final
-      : this.pickMoveset(null, types, offenseStat, activeAbilities, finalList, fullLists(offenseStat), hybrid, skipCharge, form.stats);
+      : this.pickMoveset(null, types, offenseStat, activeAbilities, finalList, fullLists(offenseStat), hybrid, skipCharge, form.stats, srcRank);
     const abilityWhy =
       isTank(focus)
         ? `${ROLE_NAMES[focus]} 역할: 받는 피해를 줄이는 특성`
@@ -1068,30 +1075,48 @@ export class CandidateBuilder {
     /** Charging moves this Pokemon's own weather fires in one turn (not excluded) */
     skipCharge: Set<number> = new Set(),
     stats?: readonly number[],
+    /** How easy a move is to have: 0 egg move, 1 level-up / evolution, 2 Memory Mushroom, 3 TM (never a default pick) */
+    srcRank: (fid: number) => number = () => 0,
   ): MovePick[] {
     const { cfg, dex } = this;
     const mainCat = offenseStat === "atk" ? 0 : 1;
     const noRecoil = abilities.some((a) => cfg.recoilImmuneAbilities.has(a));
+    const skillLink = abilities.includes(dex.fid("ability", "스킬링크"));
+    // Average hits of a multi-hit move (Triple Axel / Triple Kick: 1x + 2x + 3x power, each hit can miss)
+    const hits = (fid: number, m: MoveInfo) =>
+      m.tags.includes(TAG.HIT_2) ? 2
+        : m.tags.includes(TAG.HIT_3) ? (ESCALATING_HITS.has(dex.name(fid)) ? (skillLink ? 6 : 5) : 3)
+          : m.tags.includes(TAG.HIT_2_5) ? (skillLink ? 5 : 3)
+            : m.tags.includes(TAG.HIT_10) ? (skillLink ? 10 : 6) : 1;
     // Config exclusions plus every two-turn charging move (Sky Attack, Skull Bash, Bounce...)
     const ok = (fid: number) =>
       skipCharge.has(fid) || (!cfg.movesetExclude.has(fid) && !this.dex.move(fid)?.tags.includes(TAG.CHARGING));
-    const value = (m: MoveInfo) => {
+    const value = (m: MoveInfo, fid: number) => {
       if (m.cat === 2 || m.power <= 0 || m.tags.includes(OHKO_TAG)) return 0;
-      let v = m.power * (m.acc > 0 ? m.acc / 100 : 1) * (types.includes(m.type) ? 1.5 : 1) * (m.cat === mainCat ? 1 : hybrid ? 0.9 : 0.6);
+      let v = m.power * hits(fid, m) * (m.acc > 0 ? m.acc / 100 : 1) * (types.includes(m.type) ? 1.5 : 1) * (m.cat === mainCat ? 1 : hybrid ? 0.9 : 0.6);
       if (!noRecoil && isRecoil(m)) v *= 0.85;
       if (m.procs.some(([c, e, st]) => st < 0 && e <= SELF_STAT_MAX && (c === -1 || c >= 100))) v *= 0.85;
       return v;
     };
     const attacks = moveList
       .filter(([fid]) => ok(fid))
-      .map(([fid, m]) => ({ fid, m, v: value(m) }))
+      .map(([fid, m]) => ({ fid, m, v: value(m, fid) }))
       .filter((x) => x.v > 0)
       .sort((a, b) => b.v - a.v);
-    const byValue = (l: MoveEntry[]) => l.filter(([fid]) => ok(fid)).sort((a, b) => value(b[1]) - value(a[1]));
+    const vOf = new Map(attacks.map((a) => [a.fid, a.v]));
+    /** Type a move really has for this Pokemon (skins and the like) */
+    const typeOf = (fid: number) => attacks.find((a) => a.fid === fid)?.m.type ?? dex.move(fid)?.type;
+    const byValue = (l: MoveEntry[]) => l.filter(([fid]) => ok(fid)).sort((a, b) => value(b[1], b[0]) - value(a[1], a[0]));
+    const isStatAttack = (fid: number) => lists.statAttacks.some(([f]) => f === fid);
+    const TM = 3;
 
     const picks: MovePick[] = [];
     const used = new Set<number>();
     const covered = new Set<number>();
+    /** Same-kind list a pick came from (priority / spread / multi-hit): its alternatives come from that list */
+    const slotList = new Map<number, number[]>();
+    /** TMs better than a pick that could not be the pick: offered first as its alternatives */
+    const skippedTm = new Map<number, number[]>();
     // cover=false: 선공기는 타입을 "채운" 것으로 치지 않는다 (주력 자속기를 따로 넣기 위해)
     // Body Purge lowers weight: never with Heavy Slam / Heat Crash
     const clash = (fid: number) =>
@@ -1100,14 +1125,37 @@ export class CandidateBuilder {
     // One setup move per moveset (Nasty Plot or Dragon Dance, not both): the others are offered as alternatives
     const setupFids = new Set([...lists.setup, ...lists.defSetup, ...lists.spdSetup].map(([f]) => f));
     const secondSetup = (fid: number) => setupFids.has(fid) && [...used].some((u) => setupFids.has(u));
-    const add = (fid: number | undefined, why: string, cover = true) => {
+    const free = (fid: number) => ok(fid) && !used.has(fid) && !clash(fid) && !secondSetup(fid);
+    /**
+     * The pick among candidates (best first). Never a TM (found only if the shop sells it): those become alternatives.
+     * Among attacks within 75% of the best one, the easiest to have wins (egg move > level-up > Memory Mushroom).
+     */
+    let lastSkipped: number[] = [];
+    const choose = (cands: number[]): number | undefined => {
+      const c = cands.filter(free);
+      const own = c.filter((f) => srcRank(f) < TM);
+      if (!own.length) {
+        lastSkipped = [];
+        return undefined;
+      }
+      const top = vOf.get(own[0]);
+      const pool = top ? own.filter((f) => (vOf.get(f) ?? 0) >= top * 0.75) : own.slice(0, 1);
+      const pick = pool.reduce((b, f) => (srcRank(f) < srcRank(b) ? f : b));
+      lastSkipped = c.slice(0, c.indexOf(pick)).filter((f) => srcRank(f) >= TM);
+      return pick;
+    };
+    const add = (fid: number | undefined, why: string, cover = true, from?: MoveEntry[]) => {
+      const skipped = lastSkipped;
+      lastSkipped = [];
       if (fid == null || picks.length >= 4 || used.has(fid) || clash(fid) || secondSetup(fid)) return;
       used.add(fid);
       const m = dex.move(fid);
-      if (cover && m && m.cat !== 2) covered.add(m.type);
+      if (cover && m && m.cat !== 2) covered.add(typeOf(fid)!);
+      if (from) slotList.set(fid, from.map(([f]) => f));
+      if (skipped.length) skippedTm.set(fid, skipped);
       picks.push({ fid, why });
     };
-    const first = (l: MoveEntry[]) => l.find(([fid]) => ok(fid) && !used.has(fid) && !clash(fid) && !secondSetup(fid))?.[0];
+    const first = (l: MoveEntry[]) => choose(l.map(([f]) => f));
     // Body Press (defense) / Foul Play (target's attack) as a defensive build's attack, best first
     const statAttack = () => {
       const def = stats?.[2] ?? 0;
@@ -1119,41 +1167,56 @@ export class CandidateBuilder {
       const press = cfg.variableCalc.get(f) === "userDefense";
       add(f, press ? `방어로 공격 (방어 ${def})` : "상대 공격으로 공격");
     };
-    const stab = () =>
-      add(attacks.find((a) => !used.has(a.fid) && types.includes(a.m.type) && !covered.has(a.m.type))?.fid, "자속 주력기");
+    /** Pick of the best type among allowed types (the type is the one of the best move the Pokemon can have) */
+    const bestOfType = (typeOk: (t: number) => boolean, min = 0) => {
+      const own = attacks.find((a) => typeOk(a.m.type) && a.v >= min && free(a.fid) && srcRank(a.fid) < TM);
+      if (!own) return undefined;
+      return choose(attacks.filter((a) => a.m.type === own.m.type && a.v >= min).map((a) => a.fid));
+    };
+    const stab = () => add(bestOfType((t) => types.includes(t) && !covered.has(t)), "자속 주력기");
     // 견제기는 가장 센 공격기의 절반 이상 위력일 때만 (할퀴기 같은 약한 기술로 칸을 채우지 않는다)
-    const minCoverage = (attacks[0]?.v ?? 0) * 0.5;
+    const minCoverage = (attacks.find((a) => srcRank(a.fid) < TM)?.v ?? 0) * 0.5;
     const coverage = () => {
-      const a = attacks.find((x) => !used.has(x.fid) && !covered.has(x.m.type) && x.v >= minCoverage);
-      if (a) add(a.fid, `${dex.name(a.m.type)} 타입 견제`);
+      const f = bestOfType((t) => !covered.has(t), minCoverage);
+      const t = f != null ? typeOf(f) : undefined;
+      if (f != null && t != null) add(f, types.includes(t) ? "자속 주력기" : `${dex.name(t)} 타입 견제`);
     };
     // Seismic Toss / Night Shade (damage = level): only for a tank / support that has no other attack yet
     const fixedFiller = () => {
-      const hasAttack = picks.some((p) => attacks.some((a) => a.fid === p.fid) || lists.statAttacks.some(([f]) => f === p.fid));
+      const hasAttack = picks.some((p) => vOf.has(p.fid) || isStatAttack(p.fid));
       if (!hasAttack) add(first(moveList.filter(([f]) => cfg.variableCalc.get(f) === "fixedLevel")), "고정 피해 (레벨만큼)");
     };
+    const prio = byValue(lists.prio);
+    const spread = byValue(lists.spread);
+    const multiHit = byValue(lists.multiHit);
 
+    // Role moves, then STAB moves and setup, then other types
     switch (role) {
       case "fastPhys":
       case "fastSpec":
-        add(first(byValue(lists.prio)), "자속 선공기", false);
+        add(first(prio), "자속 선공기", false, prio);
         stab();
+        stab();
+        add(first(lists.setup), "랭크업");
         coverage();
         break;
       case "sweeperPhys":
       case "sweeperSpec":
         add(first(lists.setup), "랭크업");
         stab();
+        stab();
         coverage();
-        add(first(byValue(lists.prio)), "선공기", false);
+        add(first(prio), "선공기", false, prio);
         break;
       case "spread":
-        add(first(byValue(lists.spread)), "광역기 (더블배틀)");
+        add(first(spread), "광역기 (더블배틀)", true, spread);
+        stab();
         stab();
         coverage();
         break;
       case "boss":
-        add(first(byValue(lists.multiHit)), "연속기 (보스 실드)");
+        add(first(multiHit), "연속기 (보스 실드)", true, multiHit);
+        stab();
         stab();
         coverage();
         break;
@@ -1182,24 +1245,31 @@ export class CandidateBuilder {
       if (picks.length === before) add(first(lists.setup), "랭크업");
       if (picks.length === before) add(first(lists.rec), "회복기");
       if (picks.length === before) add(first(lists.sup), "보조기");
-      if (picks.length === before) add(attacks.find((a) => !used.has(a.fid))?.fid, "공격기");
-      if (picks.length === before) add(moveList.find(([f]) => ok(f) && !used.has(f) && !secondSetup(f))?.[0], "남은 시작 기술");
+      if (picks.length === before) add(choose(attacks.map((a) => a.fid)), "공격기");
+      if (picks.length === before) add(choose(moveList.map(([f]) => f)), "남은 시작 기술");
       if (picks.length === before) break;
     }
-    // Alternatives per slot: attacks scoring at least 80% of the pick, or other moves of the same kind
-    // (setup, recovery, support). Each alternative is offered once.
+    // Alternatives per slot (up to 3, each offered once): TMs that beat the pick, then moves of the same kind —
+    // attacks of the same type (any attack of the category within 80% if none), other priority / spread /
+    // multi-hit moves, or other setup / recovery / support moves.
     const offered = new Set(used);
     const kinds = [lists.setup, lists.defSetup, lists.spdSetup, lists.rec, lists.sup, lists.statAttacks];
+    const open = (f: number) => !offered.has(f) && ok(f) && !clash(f);
     for (const p of picks) {
       const m = dex.move(p.fid);
       let pool: number[] = [];
-      if (m && m.cat !== 2 && !lists.statAttacks.some(([f]) => f === p.fid)) {
-        const v = attacks.find((a) => a.fid === p.fid)?.v ?? 0;
-        pool = attacks.filter((a) => a.v >= v * 0.8 && a.m.cat === m.cat).map((a) => a.fid);
+      const from = slotList.get(p.fid);
+      if (from) pool = from;
+      else if (m && m.cat !== 2 && !isStatAttack(p.fid)) {
+        const v = vOf.get(p.fid) ?? 0;
+        const t = typeOf(p.fid);
+        const cat = attacks.find((a) => a.fid === p.fid)?.m.cat ?? m.cat;
+        pool = attacks.filter((a) => a.m.type === t && a.v >= v * 0.5).map((a) => a.fid);
+        if (!pool.some(open)) pool = attacks.filter((a) => a.v >= v * 0.8 && a.m.cat === cat).map((a) => a.fid);
       } else {
         pool = (kinds.find((l) => l.some(([f]) => f === p.fid)) ?? []).map(([f]) => f);
       }
-      const alts = pool.filter((f) => !offered.has(f) && ok(f) && !clash(f)).slice(0, 2);
+      const alts = [...new Set([...(skippedTm.get(p.fid) ?? []), ...pool])].filter(open).slice(0, 3);
       alts.forEach((f) => offered.add(f));
       if (alts.length) p.alts = alts;
     }

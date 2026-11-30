@@ -487,7 +487,8 @@ function MoveList({ picks, m, source = false }: { picks: MovePick[]; m: Candidat
   };
   const rare = (fid: number) => (o.eggMoves[3]?.fid === fid && o.eggMoves[3].unlocked ? "rare-egg" : undefined);
   if (source) {
-    // Final moveset: one bordered box per slot; the pick and its alternatives ordered egg move > level-up > TM
+    // Final moveset: one bordered box per slot; the pick (never a TM) first, its alternatives ordered
+    // egg move > level-up > Memory Mushroom > TM
     const rank = (fid: number) => {
       const s = m.moveSource[fid] ?? "";
       return s.includes("알기술") ? 0 : s.startsWith("Lv.") || s === "진화" ? 1 : s === "기억버섯" ? 2 : 3;
@@ -495,7 +496,8 @@ function MoveList({ picks, m, source = false }: { picks: MovePick[]; m: Candidat
     return (
       <ol className="moveset slots">
         {picks.map((p) => {
-          const [main, ...alts] = [p.fid, ...(p.alts ?? [])].map((f, j) => [f, j] as const).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([f]) => f);
+          const main = p.fid;
+          const alts = (p.alts ?? []).map((f, j) => [f, j] as const).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([f]) => f);
           return (
             <li key={p.fid} className="slot">
               <div className="slot-body">
