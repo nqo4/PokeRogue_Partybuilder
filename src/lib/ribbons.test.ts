@@ -6,7 +6,7 @@ import { RIBBONS, cleared, eligible, hasRibbon, parseRibbons, ribbonStates, type
 import { decryptSave } from "./save";
 import { buildSummary, type SaveSummary } from "./starters";
 import { Official, type OfficialData } from "./official";
-import { challengeWarning } from "./challengeForms";
+import { challengeWarning, lineMatchWarning, lineMatches } from "./challengeForms";
 
 const root = path.resolve(import.meta.dirname, "../..");
 const dex = new Dex(JSON.parse(fs.readFileSync(path.join(root, "public/data/dex.json"), "utf8")) as DexData);
@@ -105,5 +105,28 @@ describe.skipIf(!savePath)("실제 세이브 리본", () => {
 
   it("클래식 리본이 있으면 클래식 클리어 횟수도 있다", () => {
     for (const s of summary.starters) if (hasRibbon(s.ribbons, 27)) expect(s.classicWins, s.name).toBeGreaterThan(0);
+  });
+});
+
+describe("진화체 기준 필터 (lineMatches)", () => {
+  const ownedOf = (id: number) => {
+    const sp = dex.starter(id)!;
+    return { speciesId: id, dex: sp, gen: sp.gen, family: dex.family(sp.family), formStatus: {} } as unknown as Parameters<typeof lineMatches>[0];
+  };
+
+  it("먹고자(4세대)는 노말 챌린지 + 1세대 필터에서 잠만보로 걸리고, 경고 문구에 잠만보가 나온다", () => {
+    const munchlax = ownedOf(446);
+    expect(munchlax.gen).toBe(4);
+    const normal: ClearCriterion = { mode: "type", type: dex.fid("type", "노말") };
+    const m = lineMatches(munchlax, normal, dex, null, (f) => f.gen === 1);
+    expect(m.map((f) => f.name)).toContain("잠만보");
+    expect(lineMatchWarning(m, "1세대")).toContain("잠만보만 1세대");
+    // 2세대인 형태는 없다
+    expect(lineMatches(munchlax, normal, dex, null, (f) => f.gen === 2)).toEqual([]);
+  });
+
+  it("챌린지에서 못 쓰는 형태는 세지 않는다 (불꽃 챌린지에서 잠만보 계열은 없음)", () => {
+    const fire: ClearCriterion = { mode: "type", type: dex.fid("type", "불꽃") };
+    expect(lineMatches(ownedOf(446), fire, dex, null, (f) => f.gen === 1)).toEqual([]);
   });
 });

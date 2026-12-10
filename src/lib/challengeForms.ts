@@ -40,6 +40,26 @@ export function usableForms(owned: OwnedStarter, dex: Dex, official: Official | 
   );
 }
 
+/**
+ * 진화체 기준 필터: 이 스타터의 진화 계열(진화 전·후 단계, 메가진화·폼 변화 포함) 중
+ * 챌린지에서 쓸 수 있고 조건(세대·타입 등)에 맞는 형태. 먹고자는 4세대지만 잠만보가 1세대라 1세대 필터에 걸린다.
+ */
+export function lineMatches(
+  owned: OwnedStarter,
+  c: ClearCriterion,
+  dex: Dex,
+  official: Official | null,
+  match: (f: DexSpecies) => boolean,
+): DexSpecies[] {
+  return usableForms(owned, dex, official).filter((f) => formAllowed(f, c) && match(f));
+}
+
+/** 진화체 기준으로만 필터에 걸린 스타터의 경고 문구 (what: "1세대", "노말 타입" 등) */
+export function lineMatchWarning(forms: DexSpecies[], what: string): string {
+  const names = [...new Set(forms.map((f) => f.name))];
+  return `주의: 진화체 기준으로 포함됨. ${names.join("/")}만 ${what}입니다!`;
+}
+
 /** 챌린지에서 못 쓰는 형태가 있으면 경고 문구, 없으면 null */
 export function challengeWarning(
   owned: OwnedStarter,

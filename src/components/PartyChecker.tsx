@@ -7,6 +7,7 @@ import { useOfficial } from "./OfficialContext";
 import type { FormStatus, OwnedStarter } from "../lib/starters";
 import { CLASSIC, cleared, type ClearCriterion } from "../lib/ribbons";
 import { GameKindButton, useChallengeWarning } from "./ClearCriterionDialog";
+import { lineMatchWarning, lineMatches } from "../lib/challengeForms";
 import type { Candidate } from "../lib/classic/candidate";
 import { findings } from "../lib/classic/check";
 import { partyKey, type PartyRecommendation } from "../lib/classic/recommend";
@@ -70,6 +71,8 @@ export function PartyChecker({
   const [query, setQuery] = useState("");
   const [gen, setGen] = useState(0);
   const [type, setType] = useState(-1);
+  /** 챌린지에서 세대·타입 필터를 진화 계열 전체(진화 전·후 단계, 폼 변화)로 판정 (먹고자 → 잠만보 1세대) */
+  const [lineFilter, setLineFilter] = useState(false);
   const [shiny, setShiny] = useState<ShinyFilter>("all");
   const [unlock, setUnlock] = useState<Record<UnlockKey, Tri>>({ passive: "all", reduced: "all", hidden: "all" });
   const [form, setForm] = useState<FormFilter>("all");
@@ -106,13 +109,19 @@ export function PartyChecker({
     };
     const clearOk = (c: Candidate) => clear === "all" || (clear === "cleared") === cleared(c.owned, criterion, dex);
     const etcOk = (c: Candidate) => etc === "all" || pokerus.includes(c.owned.speciesId);
+    const lineOn = lineFilter && criterion.mode !== "classic";
+    const genOk = (c: Candidate) =>
+      !gen ||
+      criterion.mode === "gen" ||
+      c.owned.gen === gen ||
+      (lineOn && lineMatches(c.owned, criterion, dex, official, (f) => f.gen === gen).length > 0);
     const dir = desc ? -1 : 1;
     const value = (c: Candidate) => (sort === "cost" ? c.owned.cost : c.owned.speciesId);
     return [...recommender.candidates]
       .filter(
         (c) =>
           // 세대·타입 챌린지를 고르면 같은 종류의 필터는 숨기고 적용하지 않는다
-          (!gen || criterion.mode === "gen" || c.owned.gen === gen) &&
+          genOk(c) &&
           clearOk(c) &&
           shinyOk(c.owned.shinyTiers) &&
           unlockOk(c) &&
@@ -126,13 +135,32 @@ export function PartyChecker({
           ? a.owned.name.localeCompare(b.owned.name, "ko") * dir
           : (value(a) - value(b)) * dir || a.owned.speciesId - b.owned.speciesId,
       );
-  }, [recommender, dex, criterion, clear, query, gen, shiny, unlock, form, dexState, etc, sort, desc, pokerus]);
+  }, [recommender, dex, criterion, clear, query, gen, lineFilter, official, shiny, unlock, form, dexState, etc, sort, desc, pokerus]);
 
-  /** 카드는 스타터 기준. 타입은 진화형·폼 변화까지 포함해서 거른다 */
-  const tiles = useMemo(
-    () => list.filter((c) => type < 0 || criterion.mode === "type" || recommender.forms(c.owned.speciesId).some((f) => f.types.includes(type))),
-    [list, recommender, criterion, type],
-  );
+  /**
+   * 카드는 스타터 기준. 타입은 진화형·폼 변화까지 포함해서 거른다.
+   * 진화체 기준 필터를 켜면 진화 전 단계까지 보고, 진화체 기준으로만 걸린 스타터는 경고(lineWarn)를 단다.
+   */
+  const { tiles, lineWarn } = useMemo(() => {
+    const lineOn = lineFilter && criterion.mode !== "classic";
+    const lineWarn = new Map<number, string>();
+    const tiles = list.filter((c) => {
+      const msgs: string[] = [];
+      // list 에서 진화체 기준으로만 통과한 세대 필터
+      if (gen && criterion.mode !== "gen" && c.owned.gen !== gen) {
+        msgs.push(lineMatchWarning(lineMatches(c.owned, criterion, dex, official, (f) => f.gen === gen), `${gen}세대`));
+      }
+      if (type >= 0 && criterion.mode !== "type" && !recommender.forms(c.owned.speciesId).some((f) => f.types.includes(type))) {
+        if (!lineOn) return false;
+        const m = lineMatches(c.owned, criterion, dex, official, (f) => f.types.includes(type));
+        if (!m.length) return false;
+        msgs.push(lineMatchWarning(m, `${dex.name(type)} 타입`));
+      }
+      if (msgs.length) lineWarn.set(c.owned.speciesId, msgs.join("\n"));
+      return true;
+    });
+    return { tiles, lineWarn };
+  }, [list, recommender, criterion, type, gen, lineFilter, dex, official]);
   /** 진화형을 고르는 중인 스타터 */
   const [choosing, setChoosing] = useState<Candidate | null>(null);
   const add = (c: Candidate, form: number) => change([...picks, { id: c.owned.speciesId, form }]);
@@ -278,6 +306,15 @@ export function PartyChecker({
             ))}
           </select>
         )}
+        {criterion.mode !== "classic" && (
+          <label
+            className="line-filter"
+            title="진화 전·후 단계와 폼 변화 중 하나라도 맞으면 함께 보여 줍니다 (예: 먹고자는 4세대지만 잠만보가 1세대). 이렇게 포함된 포켓몬에는 경고가 표시됩니다"
+          >
+            <input type="checkbox" checked={lineFilter} onChange={(e) => setLineFilter(e.target.checked)} />
+            진화체 {criterion.mode === "type" ? "세대" : "타입"} 포함
+          </label>
+        )}
         <select value={shiny} onChange={(e) => setShiny(e.target.value as ShinyFilter)} aria-label="포획 (이로치)">
           <option value="all">포획: 전체</option>
           <option value="t3">3럭 보유</option>
@@ -375,7 +412,11 @@ export function PartyChecker({
                 else setChoosing(c);
               }}
             >
-              <Sprite species={c.owned.dex} size={48} warning={warn(c.owned)} />
+              <Sprite
+                species={c.owned.dex}
+                size={48}
+                warning={[warn(c.owned), lineWarn.get(id)].filter(Boolean).join("\n") || null}
+              />
               <span className="tile-name">{c.owned.name}</span>
               {picked && picked !== c.owned.dex && <span className="small">→ {picked.name}</span>}
               {pokerus.includes(c.owned.speciesId) && (
