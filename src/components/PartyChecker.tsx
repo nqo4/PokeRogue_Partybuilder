@@ -5,7 +5,7 @@ import { typesInGameOrder, type Dex, type DexSpecies } from "../lib/dex";
 import { pokerusStarters } from "../lib/pokerus";
 import { useOfficial } from "./OfficialContext";
 import type { FormStatus, OwnedStarter } from "../lib/starters";
-import { CLASSIC, cleared, type ClearCriterion } from "../lib/ribbons";
+import { CLASSIC, cleared, criterionGen, criterionType, type ClearCriterion } from "../lib/ribbons";
 import { GameKindButton, useChallengeWarning } from "./ClearCriterionDialog";
 import { lineMatchWarning, lineMatches } from "../lib/challengeForms";
 import type { Candidate } from "../lib/classic/candidate";
@@ -109,10 +109,10 @@ export function PartyChecker({
     };
     const clearOk = (c: Candidate) => clear === "all" || (clear === "cleared") === cleared(c.owned, criterion, dex);
     const etcOk = (c: Candidate) => etc === "all" || pokerus.includes(c.owned.speciesId);
-    const lineOn = lineFilter && criterion.mode !== "classic";
+    const lineOn = lineFilter && (criterion.mode === "gen" || criterion.mode === "type");
     const genOk = (c: Candidate) =>
       !gen ||
-      criterion.mode === "gen" ||
+      criterionGen(criterion) != null ||
       c.owned.gen === gen ||
       (lineOn && lineMatches(c.owned, criterion, dex, official, (f) => f.gen === gen).length > 0);
     const dir = desc ? -1 : 1;
@@ -142,15 +142,15 @@ export function PartyChecker({
    * 진화체 기준 필터를 켜면 진화 전 단계까지 보고, 진화체 기준으로만 걸린 스타터는 경고(lineWarn)를 단다.
    */
   const { tiles, lineWarn } = useMemo(() => {
-    const lineOn = lineFilter && criterion.mode !== "classic";
+    const lineOn = lineFilter && (criterion.mode === "gen" || criterion.mode === "type");
     const lineWarn = new Map<number, string>();
     const tiles = list.filter((c) => {
       const msgs: string[] = [];
       // list 에서 진화체 기준으로만 통과한 세대 필터
-      if (gen && criterion.mode !== "gen" && c.owned.gen !== gen) {
+      if (gen && criterionGen(criterion) == null && c.owned.gen !== gen) {
         msgs.push(lineMatchWarning(lineMatches(c.owned, criterion, dex, official, (f) => f.gen === gen), `${gen}세대`));
       }
-      if (type >= 0 && criterion.mode !== "type" && !recommender.forms(c.owned.speciesId).some((f) => f.types.includes(type))) {
+      if (type >= 0 && criterionType(criterion) == null && !recommender.forms(c.owned.speciesId).some((f) => f.types.includes(type))) {
         if (!lineOn) return false;
         const m = lineMatches(c.owned, criterion, dex, official, (f) => f.types.includes(type));
         if (!m.length) return false;
@@ -286,7 +286,7 @@ export function PartyChecker({
           <option value="uncleared">미클리어</option>
         </select>
         <GameKindButton dex={dex} starters={starters} value={criterion} onChange={changeCriterion} />
-        {criterion.mode !== "gen" && (
+        {criterionGen(criterion) == null && (
           <select value={gen} onChange={(e) => setGen(Number(e.target.value))} aria-label="세대">
             <option value={0}>세대: 전체</option>
             {Array.from({ length: 9 }, (_, i) => (
@@ -296,7 +296,7 @@ export function PartyChecker({
             ))}
           </select>
         )}
-        {criterion.mode !== "type" && (
+        {criterionType(criterion) == null && (
           <select value={type} onChange={(e) => setType(Number(e.target.value))} aria-label="타입">
             <option value={-1}>타입: 전체</option>
             {typesInGameOrder(dex).map((t) => (
@@ -306,7 +306,7 @@ export function PartyChecker({
             ))}
           </select>
         )}
-        {criterion.mode !== "classic" && (
+        {(criterion.mode === "gen" || criterion.mode === "type") && (
           <label
             className="line-filter"
             title="진화 전·후 단계와 폼 변화 중 하나라도 맞으면 함께 보여 줍니다 (예: 먹고자는 4세대지만 잠만보가 1세대). 이렇게 포함된 포켓몬에는 경고가 표시됩니다"

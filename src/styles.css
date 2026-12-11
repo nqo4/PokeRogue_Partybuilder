@@ -837,3 +837,11 @@ tr.current > td { background: var(--hover); }
 .slot-alt { gap: 2px 4px; padding-left: 10px; border-left: 1px dashed var(--border); font-size: 0.85rem; }
 .line-filter { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; cursor: pointer; }
 .line-filter input { accent-color: var(--accent); margin: 0; }
+.criterion-section { display: flex; flex-direction: column; gap: 6px; }
+.criterion-section + .criterion-section { margin-top: 6px; padding-top: 10px; border-top: 1px solid var(--border); }
+.criterion-section-head { display: flex; align-items: center; justify-content: space-between; }
+.criterion-add {
+  align-self: flex-start; padding: 6px 12px; border: 1px dashed var(--border); border-radius: 8px;
+  background: none; color: var(--text); font: inherit; cursor: pointer;
+}
+.criterion-add:hover { border-color: var(--accent); background: var(--hover); }

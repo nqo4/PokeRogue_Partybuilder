@@ -66,14 +66,25 @@ export const hasRibbon = (ribbons: bigint, bit: number) => (ribbons & (1n << Big
 export const monoGenBit = (gen: number) => 17 + gen;
 
 /** 클리어 여부를 따지는 기준. 엔드리스는 클리어 리본이 없어서 넣지 않는다 */
-export type ClearCriterion = { mode: "classic" } | { mode: "gen"; gen: number } | { mode: "type"; type: number };
+/** combo: 단일 세대 + 단일 타입 챌린지를 함께 켠 게임 */
+export type ClearCriterion =
+  | { mode: "classic" }
+  | { mode: "gen"; gen: number }
+  | { mode: "type"; type: number }
+  | { mode: "combo"; gen: number; type: number };
 
 export const CLASSIC: ClearCriterion = { mode: "classic" };
+
+/** 이 기준에 걸린 단일 세대 (없으면 null) */
+export const criterionGen = (c: ClearCriterion): number | null => (c.mode === "gen" || c.mode === "combo" ? c.gen : null);
+/** 이 기준에 걸린 단일 타입 fid (없으면 null) */
+export const criterionType = (c: ClearCriterion): number | null => (c.mode === "type" || c.mode === "combo" ? c.type : null);
 
 export function criterionLabel(c: ClearCriterion, dex: Dex): string {
   if (c.mode === "classic") return "클래식";
   if (c.mode === "gen") return `챌린지 · 단일 ${c.gen}세대`;
-  return `챌린지 · 단일 ${dex.name(c.type)}`;
+  if (c.mode === "type") return `챌린지 · 단일 ${dex.name(c.type)}`;
+  return `챌린지 · 단일 ${c.gen}세대 + 단일 ${dex.name(c.type)}`;
 }
 
 /** 플레이어가 쓸 수 있는 형태 (스타모빌처럼 상대 전용인 별도 폼은 빼고, 진화형·폼 변화·스타팅 형태) */
@@ -86,9 +97,9 @@ export function eligible(s: OwnedStarter, c: ClearCriterion): boolean {
 
 /** 챌린지 배틀에 나갈 수 있는 형태인가 (게임: 단일 타입은 그 타입, 단일 세대는 그 세대인 형태만 싸울 수 있다) */
 export function formAllowed(f: DexSpecies, c: ClearCriterion): boolean {
-  if (c.mode === "classic") return true;
-  if (c.mode === "gen") return f.gen === c.gen;
-  return f.types.includes(c.type);
+  const gen = criterionGen(c);
+  const type = criterionType(c);
+  return (gen == null || f.gen === gen) && (type == null || f.types.includes(type));
 }
 
 /** 같은 기준인가 */
@@ -97,13 +108,14 @@ export const sameCriterion = (a: ClearCriterion, b: ClearCriterion) => JSON.stri
 /**
  * 이 기준으로 클리어했는가.
  * 클래식은 클리어 횟수($wc)로 본다: 리본이 생기기 전에 깬 기록은 리본이 없고 횟수에만 남아 있다.
- * 챌린지는 해당 리본으로 본다.
+ * 챌린지는 해당 리본으로 본다. 세대+타입은 두 리본이 모두 있어야 한다.
  */
 export function cleared(s: OwnedStarter, c: ClearCriterion, dex: Dex): boolean {
   if (c.mode === "classic") return s.classicWins > 0;
-  if (c.mode === "gen") return hasRibbon(s.ribbons, monoGenBit(c.gen));
-  const i = gameTypeIndex(dex, c.type);
-  return i >= 0 && hasRibbon(s.ribbons, i);
+  const gen = criterionGen(c);
+  const type = criterionType(c);
+  const typeBit = type == null ? -1 : gameTypeIndex(dex, type);
+  return (gen == null || hasRibbon(s.ribbons, monoGenBit(gen))) && (type == null || (typeBit >= 0 && hasRibbon(s.ribbons, typeBit)));
 }
 
 export interface RibbonState {

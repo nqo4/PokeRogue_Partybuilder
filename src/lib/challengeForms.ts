@@ -72,5 +72,12 @@ export function challengeWarning(
   const ok = forms.filter((f) => formAllowed(f, c));
   if (!ok.length || ok.length === forms.length) return null;
   const names = [...new Set(ok.map((f) => f.name))];
-  return `주의: 해당 챌린지에서는 ${names.map((n) => `${n} 폼`).join("/")}만 사용 가능합니다!`;
+  // 못 쓰는 진화 단계(폴리곤 1세대 → 폴리곤2·폴리곤Z)는 이름을 밝힌다. 메가·거다이 같은 폼 변화는 너무 길어져 뺀다
+  const blocked = [...new Set(forms.filter((f) => !ok.includes(f) && f.form === 0).map((f) => f.name))].filter(
+    (n) => !names.includes(n),
+  );
+  return (
+    `주의: 해당 챌린지에서는 ${names.map((n) => `${n} 폼`).join("/")}만 사용 가능합니다!` +
+    (blocked.length ? `\n사용 불가: ${blocked.join("/")}` : "")
+  );
 }

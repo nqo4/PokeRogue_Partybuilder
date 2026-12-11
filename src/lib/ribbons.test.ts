@@ -90,17 +90,37 @@ describe.skipIf(!savePath)("실제 세이브 리본", () => {
     const w = (id: number, c: ClearCriterion) => challengeWarning(get(id), c, dex, official);
     expect(w(4, fire)).toBeNull(); // 파이리 계열은 전부 불꽃
     expect(w(4, { mode: "classic" })).toBeNull();
-    expect(w(133, fire)).toBe("주의: 해당 챌린지에서는 부스터 폼만 사용 가능합니다!");
+    expect(w(133, fire)).toMatch(/^주의: 해당 챌린지에서는 부스터 폼만 사용 가능합니다!\n사용 불가: .*샤미드/);
     // 브케인: 블레이범(2세대)과 히스이 블레이범(8세대)
-    expect(w(155, { mode: "gen", gen: 8 })).toBe("주의: 해당 챌린지에서는 히스이 블레이범 폼만 사용 가능합니다!");
+    expect(w(155, { mode: "gen", gen: 8 })).toMatch(/^주의: 해당 챌린지에서는 히스이 블레이범 폼만 사용 가능합니다!/);
     expect(w(155, { mode: "gen", gen: 2 })).toContain("블레이범 폼만");
-    expect(w(155, { mode: "gen", gen: 2 })).not.toContain("히스이");
+    expect(w(155, { mode: "gen", gen: 2 })!.split("\n")[0]).not.toContain("히스이");
+    expect(w(155, { mode: "gen", gen: 2 })).toContain("사용 불가: 히스이 블레이범");
     // 피츄의 1세대: 피카츄·라이츄(메가·거다이 포함)만, 피카츄 코스튬 같은 다른 스타터의 형태는 넣지 않는다
-    const pichu = w(172, { mode: "gen", gen: 1 })!;
+    const pichu = w(172, { mode: "gen", gen: 1 })!.split("\n")[0];
     expect(pichu).toContain("피카츄 폼");
     expect(pichu).toContain("라이츄 폼");
     expect(pichu).not.toContain("파트너");
     expect(pichu).not.toContain("알로라");
+    // 폴리곤(1세대)의 진화체 폴리곤2(2세대)·폴리곤Z(4세대)는 1세대 챌린지에서 못 쓴다
+    const porygon = w(137, { mode: "gen", gen: 1 })!;
+    expect(porygon).toContain("폴리곤 폼만");
+    expect(porygon).toContain("사용 불가: 폴리곤2/폴리곤Z");
+    // 세대+타입: 먹고자 계열은 1세대 노말이면 잠만보만
+    const normal = dex.fid("type", "노말");
+    expect(w(446, { mode: "combo", gen: 1, type: normal })).toContain("사용 불가: 먹고자");
+  });
+
+  it("세대+타입 챌린지: 두 조건을 모두 만족하는 형태가 있어야 도전할 수 있고, 두 리본이 다 있어야 클리어", () => {
+    const normal = dex.fid("type", "노말");
+    const combo: ClearCriterion = { mode: "combo", gen: 1, type: normal };
+    const get = (id: number) => summary.starters.find((s) => s.speciesId === id)!;
+    expect(eligible(get(446), combo)).toBe(true); // 잠만보 1세대 노말
+    expect(eligible(get(4), combo)).toBe(false); // 파이리 계열은 노말이 없다
+    expect(eligible(get(172), combo)).toBe(false); // 피츄 계열 1세대는 전기
+    for (const s of summary.starters) {
+      expect(cleared(s, combo, dex)).toBe(cleared(s, { mode: "gen", gen: 1 }, dex) && cleared(s, { mode: "type", type: normal }, dex));
+    }
   });
 
   it("클래식 리본이 있으면 클래식 클리어 횟수도 있다", () => {

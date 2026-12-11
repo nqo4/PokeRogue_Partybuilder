@@ -2,7 +2,7 @@
 // 단계마다 라디오 버튼으로 고르고, 뒤로 가기로 앞 단계로 돌아간다.
 import { useEffect, useMemo, useState } from "react";
 import { typesInGameOrder, type Dex } from "../lib/dex";
-import { cleared, criterionLabel, eligible, type ClearCriterion } from "../lib/ribbons";
+import { cleared, criterionGen, criterionLabel, criterionType, eligible, type ClearCriterion } from "../lib/ribbons";
 import type { OwnedStarter } from "../lib/starters";
 import { challengeWarning } from "../lib/challengeForms";
 import { useOfficial } from "./OfficialContext";
@@ -23,9 +23,14 @@ export function ClearCriterionDialog({ dex, starters, value, onApply, onClose }:
   const [step, setStep] = useState<Step>("mode");
   const [mode, setMode] = useState<Mode>(value.mode === "classic" ? "classic" : "challenge");
   const [challenge, setChallenge] = useState<Challenge>(value.mode === "type" ? "type" : "gen");
-  const [gen, setGen] = useState(value.mode === "gen" ? value.gen : 1);
+  /** 다른 종류의 챌린지(세대 ↔ 타입)도 함께 켰는가 */
+  const [extra, setExtra] = useState(value.mode === "combo");
+  const [gen, setGen] = useState(criterionGen(value) ?? 1);
   const types = typesInGameOrder(dex);
-  const [type, setType] = useState(value.mode === "type" ? value.type : types[0]);
+  const [type, setType] = useState(criterionType(value) ?? types[0]);
+  /** 지금 고른 값으로 만든 챌린지 (g·t 를 주면 그 값으로 바꿔서) */
+  const build = (g = gen, t = type): ClearCriterion =>
+    extra ? { mode: "combo", gen: g, type: t } : challenge === "gen" ? { mode: "gen", gen: g } : { mode: "type", type: t };
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
@@ -49,7 +54,7 @@ export function ClearCriterionDialog({ dex, starters, value, onApply, onClose }:
       if (mode === "classic") onApply({ mode: "classic" });
       else setStep("challenge");
     } else if (step === "challenge") setStep("option");
-    else onApply(challenge === "gen" ? { mode: "gen", gen } : { mode: "type", type });
+    else onApply(build());
   };
   const last = step === "option" || (step === "mode" && mode === "classic");
 
@@ -86,18 +91,34 @@ export function ClearCriterionDialog({ dex, starters, value, onApply, onClose }:
           )}
           {step === "challenge" && (
             <>
-              {radio("challenge", "gen", challenge, setChallenge, "단일 세대")}
-              {radio("challenge", "type", challenge, setChallenge, "단일 타입")}
+              {radio("challenge", "gen", challenge, (v) => { setChallenge(v); setExtra(false); }, "단일 세대")}
+              {radio("challenge", "type", challenge, (v) => { setChallenge(v); setExtra(false); }, "단일 타입")}
             </>
           )}
-          {step === "option" && (
-            <div className={`criterion-grid${challenge === "type" ? " types" : ""}`}>
-              {challenge === "gen"
-                ? Array.from({ length: 9 }, (_, i) => i + 1).map((g) =>
-                    radio("gen", g, gen, setGen, `${g}세대`, count({ mode: "gen", gen: g })),
-                  )
-                : types.map((t) => radio("type", t, type, setType, dex.name(t), count({ mode: "type", type: t })))}
-            </div>
+          {step === "option" &&
+            (extra ? (challenge === "gen" ? ["gen", "type"] : ["type", "gen"]) : [challenge]).map((k, i) => (
+              <div key={k} className="criterion-section">
+                {extra && (
+                  <div className="criterion-section-head">
+                    <b>{k === "gen" ? "단일 세대" : "단일 타입"}</b>
+                    {i === 1 && (
+                      <button className="link-button" onClick={() => setExtra(false)}>
+                        ✕ 빼기
+                      </button>
+                    )}
+                  </div>
+                )}
+                <div className={`criterion-grid${k === "type" ? " types" : ""}`}>
+                  {k === "gen"
+                    ? Array.from({ length: 9 }, (_, i) => i + 1).map((g) => radio("gen", g, gen, setGen, `${g}세대`, count(build(g))))
+                    : types.map((t) => radio("type", t, type, setType, dex.name(t), count(build(gen, t))))}
+                </div>
+              </div>
+            ))}
+          {step === "option" && !extra && (
+            <button className="criterion-add" onClick={() => setExtra(true)}>
+              ＋ 챌린지 추가 ({challenge === "gen" ? "단일 타입" : "단일 세대"})
+            </button>
           )}
         </div>
 

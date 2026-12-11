@@ -8,7 +8,7 @@ import { ShinyTiers } from "./ShinyTiers";
 import { SearchInput } from "./SearchInput";
 import { CostValue } from "./CostValue";
 import { GameKindButton, useChallengeWarning } from "./ClearCriterionDialog";
-import { CLASSIC, cleared, eligible, type ClearCriterion } from "../lib/ribbons";
+import { CLASSIC, cleared, criterionGen, criterionType, eligible, type ClearCriterion } from "../lib/ribbons";
 
 /** 이 형태에서 잡을 수 있는 이로치 단계를 다 모았는가 */
 const shinyComplete = (mask: number, variants: 1 | 3) => (mask & (variants === 3 ? 7 : 1)) === (variants === 3 ? 7 : 1);
@@ -101,9 +101,9 @@ export function StarterTable({ starters, dex, onOpen }: Props) {
           (catchState === "missingForm" && s.family.some((f) => s.formStatus[f.idx] !== "caught")) ||
           (catchState === "missingShiny" && !shinyComplete(s.shinyTiers, s.dex.variants))) &&
         // 세대·타입 챌린지를 고르면 같은 종류의 필터는 숨기고 적용하지 않는다 (챌린지가 이미 거른다)
-        (!gen || criterion.mode === "gen" || s.gen === gen) &&
+        (!gen || criterionGen(criterion) != null || s.gen === gen) &&
         // 단일 타입 챌린지처럼, 진화·폼 변화로 얻는 타입까지 포함해서 거른다
-        (type < 0 || criterion.mode === "type" || s.family.some((f) => f.types.includes(type))) &&
+        (type < 0 || criterionType(criterion) != null || s.family.some((f) => f.types.includes(type))) &&
         formMatch(s.family, form) &&
         (!q || s.name.includes(q) || s.family.some((f) => f.name.includes(q))),
     );
@@ -136,7 +136,7 @@ export function StarterTable({ starters, dex, onOpen }: Props) {
             </option>
           ))}
         </select>
-        {criterion.mode !== "gen" && (
+        {criterionGen(criterion) == null && (
           <select value={gen} onChange={(e) => setGen(Number(e.target.value))}>
             <option value={0}>전체 세대</option>
             {Array.from({ length: 9 }, (_, i) => (
@@ -146,7 +146,7 @@ export function StarterTable({ starters, dex, onOpen }: Props) {
             ))}
           </select>
         )}
-        {criterion.mode !== "type" && (
+        {criterionType(criterion) == null && (
           <select value={type} onChange={(e) => setType(Number(e.target.value))}>
             <option value={-1}>전체 타입</option>
             {typesInGameOrder(dex).map((t) => (
